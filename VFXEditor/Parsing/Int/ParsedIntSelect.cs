@@ -32,9 +32,9 @@ namespace VfxEditor.Parsing.Int {
 
         protected override void DrawBody() {
             ImGui.SetNextItemWidth( UiUtils.GetOffsetInputSize( FontAwesomeIcon.Share ) );
-            using( var combo = ImRaii.Combo( $"##{Name}", Selected == null ? $"[NONE]: {Value}" : GetText( Selected, View.Items.IndexOf( Selected ) ) ) ) {
+            using( var combo = ImRaii.Combo( $"##{Name}", Selected == null ? Loc.F( "[NONE]: {0}", Value ) : GetText( Selected, View.Items.IndexOf( Selected ) ) ) ) {
                 if( combo ) {
-                    if( ImGui.Selectable( $"[NONE]: {DefaultValue}", Selected == null ) ) CommandManager.Add( new ParsedSimpleCommand<int>( this, DefaultValue ) );
+                    if( ImGui.Selectable( Loc.F( "[NONE]: {0}", DefaultValue ), Selected == null ) ) CommandManager.Add( new ParsedSimpleCommand<int>( this, DefaultValue ) );
                     foreach( var (item, idx) in View.Items.WithIndex() ) {
                         using var _ = ImRaii.PushId( idx );
                         if( ImGui.Selectable( GetText( item, idx ), item == Selected ) ) Update( ToValue == null ? idx : ToValue( item ) );

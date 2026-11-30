@@ -40,7 +40,7 @@ namespace VfxEditor.Select.Tabs.Character {
 
         protected override void DrawSelected() {
             if( Dalamud.DataManager.FileExists( Loaded.BodyPath ) )
-                Dialog.DrawPaths( Loaded.BodyPath, $"{Selected.Name} Body", SelectResultType.GameCharacter );
+                Dialog.DrawPaths( Loaded.BodyPath, Loc.F( "{0} Body", Selected.Name ), SelectResultType.GameCharacter );
 
             if( !HairFace ) return;
 

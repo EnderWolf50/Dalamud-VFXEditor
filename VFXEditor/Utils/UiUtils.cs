@@ -170,7 +170,7 @@ namespace VfxEditor.Utils {
                 VerifiedStatus.WORKSPACE => Loc.T( "Workspace" ),
                 VerifiedStatus.UNKNOWN => Loc.T( "Unknown" ),
                 VerifiedStatus.UNSUPPORTED => Loc.T( "Unsupported" ),
-                _ => "[OTHER]"
+                _ => Loc.T( "[OTHER]" )
             };
 
             using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {

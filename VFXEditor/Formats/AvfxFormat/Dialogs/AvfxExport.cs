@@ -29,7 +29,7 @@ namespace VfxEditor.AvfxFormat.Dialogs {
             ImGui.Checkbox( Loc.T( "Export Dependencies" ), ref ExportDependencies );
 
             ImGui.SameLine();
-            UiUtils.HelpMarker( @"Exports the selected items, as well as any dependencies they have (such as particles depending on textures). It is recommended to leave this selected." );
+            UiUtils.HelpMarker( Loc.T( @"Exports the selected items, as well as any dependencies they have (such as particles depending on textures). It is recommended to leave this selected." ) );
 
             ImGui.SameLine();
             if( ImGui.Button( Loc.T( "Reset" ) ) ) Reset();

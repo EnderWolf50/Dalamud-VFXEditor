@@ -14,7 +14,7 @@ namespace VfxEditor.Select.Tabs.Items {
 
             // Motion animation
             if( item is not ItemRowWeapon weapon ) return;
-            if( Dalamud.DataManager.FileExists( weapon.PapPath ) ) loaded.Add( ("Motion", weapon.PapPath) );
+            if( Dalamud.DataManager.FileExists( weapon.PapPath ) ) loaded.Add( (Loc.T( "Motion" ), weapon.PapPath) );
 
             // Material animation
             var imcPath = item.ImcPath;
@@ -26,7 +26,7 @@ namespace VfxEditor.Select.Tabs.Items {
                     .Select( x => x.Variants[item.Variant - 1] )
                     .Where( x => x.MaterialAnimationId != 0 )
                     .Select( x => ( int )x.MaterialAnimationId ) ) {
-                    loaded.Add( ($"Material {id}", weapon.GetMaterialPap( id )) );
+                    loaded.Add( (Loc.F( "Material {0}", id ), weapon.GetMaterialPap( id )) );
                 }
             }
             catch( Exception e ) {

@@ -27,24 +27,24 @@ namespace VfxEditor.Select {
         // https://github.com/imchillin/CMTool/blob/master/ConceptMatrix/Views/SpecialControl.xaml.cs#L365
 
         public static readonly List<RacialData> CharacterRaces = [
-            new RacialData( "Midlander M", "c0101", 0 ),
-            new RacialData( "Midlander F","c0201", 1 ),
-            new RacialData( "Highlander M", "c0301", 2 ),
-            new RacialData( "Highlander F", "c0401", 3 ),
-            new RacialData( "Elezen M", "c0501", 4 ),
-            new RacialData( "Elezen F", "c0601", 5 ),
-            new RacialData( "Miqo'te M", "c0701", 12 ),
-            new RacialData( "Miqo'te F", "c0801", 13 ),
-            new RacialData( "Roegadyn M", "c0901", 16 ),
-            new RacialData( "Roegadyn F", "c1001", 17 ),
-            new RacialData( "Lalafell M", "c1101",8 ),
-            new RacialData( "Lalafell F", "c1201", 9 ),
-            new RacialData( "Au Ra M", "c1301", 20 ),
-            new RacialData( "Au Ra F", "c1401", 21 ),
-            new RacialData( "Hrothgar M", "c1501", 24 ),
-            new RacialData( "Hrothgar F", "c1601", 25 ),
-            new RacialData( "Viera M", "c1701", 28 ),
-            new RacialData( "Viera F", "c1801", 29 )
+            new RacialData( Loc.T( "Midlander M" ), "c0101", 0 ),
+            new RacialData( Loc.T( "Midlander F" ),"c0201", 1 ),
+            new RacialData( Loc.T( "Highlander M" ), "c0301", 2 ),
+            new RacialData( Loc.T( "Highlander F" ), "c0401", 3 ),
+            new RacialData( Loc.T( "Elezen M" ), "c0501", 4 ),
+            new RacialData( Loc.T( "Elezen F" ), "c0601", 5 ),
+            new RacialData( Loc.T( "Miqo'te M" ), "c0701", 12 ),
+            new RacialData( Loc.T( "Miqo'te F" ), "c0801", 13 ),
+            new RacialData( Loc.T( "Roegadyn M" ), "c0901", 16 ),
+            new RacialData( Loc.T( "Roegadyn F" ), "c1001", 17 ),
+            new RacialData( Loc.T( "Lalafell M" ), "c1101",8 ),
+            new RacialData( Loc.T( "Lalafell F" ), "c1201", 9 ),
+            new RacialData( Loc.T( "Au Ra M" ), "c1301", 20 ),
+            new RacialData( Loc.T( "Au Ra F" ), "c1401", 21 ),
+            new RacialData( Loc.T( "Hrothgar M" ), "c1501", 24 ),
+            new RacialData( Loc.T( "Hrothgar F" ), "c1601", 25 ),
+            new RacialData( Loc.T( "Viera M" ), "c1701", 28 ),
+            new RacialData( Loc.T( "Viera F" ), "c1801", 29 )
         ];
 
         public static readonly Dictionary<string, string> JobAnimationIds = new() {

@@ -130,7 +130,7 @@ namespace VfxEditor.ScdFormat {
             ImGui.SameLine();
             ImGui.Text( Loc.T( "Loop Time" ) );
 
-            ImGui.TextDisabled( $"{Entry.Format} / {Entry.NumChannels} Ch / {Entry.SampleRate}Hz / 0x{Entry.DataLength:X8} bytes" );
+            ImGui.TextDisabled( Loc.F( "{0} / {1} Ch / {2}Hz / 0x{3:X8} bytes", Entry.Format, Entry.NumChannels, Entry.SampleRate, Entry.DataLength ) );
         }
 
         private void DrawChannels() {
@@ -141,7 +141,7 @@ namespace VfxEditor.ScdFormat {
 
             using var _ = ImRaii.PushId( "Channels" );
 
-            ImGui.TextDisabled( "Which channels to play when previewing the audio file. Does not affect the .scd file" );
+            ImGui.TextDisabled( Loc.T( "Which channels to play when previewing the audio file. Does not affect the .scd file" ) );
 
             if( ImGui.BeginCombo( "Preview Channel 1", $"Channel #{Channel1}" ) ) {
                 for( var i = 0; i < Entry.NumChannels; i++ ) {

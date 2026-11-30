@@ -532,7 +532,7 @@ namespace VfxEditor.FileManager {
             var style = ImGui.GetStyle();
             var iconSize = UiUtils.GetIconSize( FontAwesomeIcon.Globe ) + 2 * style.FramePadding;
             var textWidth = ImGui.GetContentRegionAvail().X - ( 2 * style.WindowPadding.X ) - ( 2 * style.ItemSpacing.X ) - iconSize.X;
-            var textSize = ImGui.CalcTextSize( WarningText, wrapWidth: textWidth );
+            var textSize = ImGui.CalcTextSize( Loc.T( WarningText ), wrapWidth: textWidth );
 
             using var child = ImRaii.Child( "Warning", new Vector2( -1, Math.Max( textSize.Y, iconSize.Y ) + ( 2 * style.WindowPadding.Y ) ), true, ImGuiWindowFlags.NoScrollbar );
             using( var _ = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, new Vector2( 0 ) ) ) {
@@ -541,7 +541,7 @@ namespace VfxEditor.FileManager {
             }
 
             using( var textColor = ImRaii.PushColor( ImGuiCol.Text, 0xFF4A67FF ) ) {
-                ImGui.TextWrapped( WarningText );
+                ImGui.TextWrapped( Loc.T( WarningText ) );
             }
 
             ImGui.NextColumn();

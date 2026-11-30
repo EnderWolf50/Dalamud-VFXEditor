@@ -65,7 +65,7 @@ namespace VfxEditor.Select.Tabs.Items {
         // ===== DRAWING ======
 
         protected override void DrawSelected() {
-            ImGui.Text( $"Variant: {Selected.Variant}" );
+            ImGui.Text( Loc.F( "Variant: {0}", Selected.Variant ) );
 
             if( string.IsNullOrEmpty( Selected.ImcPath ) ) return;
             ImGui.Text( "IMC: " );

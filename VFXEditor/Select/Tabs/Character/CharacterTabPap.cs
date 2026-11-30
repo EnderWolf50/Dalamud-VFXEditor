@@ -34,16 +34,16 @@ namespace VfxEditor.Select.Tabs.Character {
             var idlePath = item.GetPap( "resident/idle" );
             var movePathA = item.GetPap( "resident/move_a" );
             var movePathB = item.GetPap( "resident/move_b" );
-            if( Dalamud.DataManager.FileExists( idlePath ) ) general.Add( "Idle", idlePath );
-            if( Dalamud.DataManager.FileExists( movePathA ) ) general.Add( "Move A", movePathA );
-            if( Dalamud.DataManager.FileExists( movePathB ) ) general.Add( "Move B", movePathB );
+            if( Dalamud.DataManager.FileExists( idlePath ) ) general.Add( Loc.T( "Idle" ), idlePath );
+            if( Dalamud.DataManager.FileExists( movePathA ) ) general.Add( Loc.T( "Move A" ), movePathA );
+            if( Dalamud.DataManager.FileExists( movePathB ) ) general.Add( Loc.T( "Move B" ), movePathB );
 
             var poses = new Dictionary<string, Dictionary<string, string>>();
             for( var i = 1; i <= SelectDataUtils.MaxChangePoses; i++ ) {
                 var start = item.GetStartPap( i, "" );
                 var loop = item.GetLoopPap( i, "" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
-                    poses.Add( $"Pose {i}", new Dictionary<string, string>() {
+                    poses.Add( Loc.F( "Pose {0}", i ), new Dictionary<string, string>() {
                         { "Start", start },
                         { "Loop", loop }
                     } );
@@ -55,7 +55,7 @@ namespace VfxEditor.Select.Tabs.Character {
                 var start = item.GetStartPap( i, "j_" );
                 var loop = item.GetLoopPap( i, "j_" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
-                    groundSitPoses.Add( $"Ground Sit Pose {i}", new Dictionary<string, string>() {
+                    groundSitPoses.Add( Loc.F( "Ground Sit Pose {0}", i ), new Dictionary<string, string>() {
                         { "Start", start },
                         { "Loop", loop }
                     } );
@@ -67,7 +67,7 @@ namespace VfxEditor.Select.Tabs.Character {
                 var start = item.GetStartPap( i, "s_" );
                 var loop = item.GetLoopPap( i, "s_" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
-                    chairSitPoses.Add( $"Chair Sit Pose {i}", new Dictionary<string, string>() {
+                    chairSitPoses.Add( Loc.F( "Chair Sit Pose {0}", i ), new Dictionary<string, string>() {
                         { "Start", start },
                         { "Loop", loop }
                     } );
@@ -79,7 +79,7 @@ namespace VfxEditor.Select.Tabs.Character {
                 var start = item.GetOrnamentStartPap( i, "onm_" );
                 var loop = item.GetOrnamentLoopPap( i, "onm_" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
-                    ornamentPoses.Add( $"Fashion Accessory Pose {i}", new Dictionary<string, string>() {
+                    ornamentPoses.Add( Loc.F( "Fashion Accessory Pose {0}", i ), new Dictionary<string, string>() {
                         { "Start", start },
                         { "Loop", loop }
                     } );
@@ -94,7 +94,7 @@ namespace VfxEditor.Select.Tabs.Character {
             var facePaths = item.Data.FaceOptions
                 .Select( id => (id, $"chara/human/{item.SkeletonId}/animation/f{id:D4}/resident/face.pap") )
                 .Where( x => Dalamud.DataManager.FileExists( x.Item2 ) )
-                .Select( x => ($"Face {x.id}", item.Data.FaceToIcon.TryGetValue( x.id, out var icon ) ? icon : 0, x.Item2) )
+                .Select( x => (Loc.F( "Face {0}", x.id ), item.Data.FaceToIcon.TryGetValue( x.id, out var icon ) ? icon : 0, x.Item2) )
                 .ToList();
 
             loaded = new SelectedPap {

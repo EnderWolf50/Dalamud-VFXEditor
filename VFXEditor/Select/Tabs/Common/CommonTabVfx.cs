@@ -10,22 +10,22 @@ namespace VfxEditor.Select.Tabs.Common {
 
         public override void LoadData() {
             Items.AddRange( [
-                new( 0, "vfx/action/ab_swd_abl020/eff/abi_swd020c1t.avfx", "Passage of Arms", 2515 ),
-                new( 1, "vfx/action/ab_2gn026/eff/ab_2gn026c0c.avfx", "Flamethrower", 3038 ),
-                new( 2, "vfx/action/ab_2kt008/eff/ab_2kt008c1t.avfx", "Meditate", 3172 ),
-                new( 3, "vfx/aoz/mgc_rod084/eff/mgc_rod084c0d1.avfx", "Chelonian Gate", 3340 ),
-                new( 4, "vfx/common/eff/2sw_dd_field01s.avfx", "Salted Earth", 3066 ),
-                new( 5, "vfx/common/eff/mgc_dg05d1d0t.avfx", "Doton", 2911 ),
-                new( 6, "vfx/common/eff/ab_dgr025c1t.avfx", "Ten Chi Jin", 2922 ),
-                new( 7, "vfx/action/ab_clw_abl026/eff/ab_clw026c0t.avfx", "Anatman", 2546 ),
-                new( 8, "vfx/monster/m7103/eff/m7103sp_01c0h.avfx", "Stellar Explosion", 405 ),
-                new( 9, "chara/monster/m7103/obj/body/b0001/vfx/eff/vm0001.avfx", "Earthly Star", 3143 ),
-                new( 10, "vfx/common/eff/abi_bari1c0h.avfx", "Collective Unconscious", 3140 ),
-                new( 11, "vfx/common/eff/abi_cnj022g.avfx", "Asylum", 2632 ),
-                new( 12, "vfx/common/eff/abi_swl053g.avfx", "Sacred Soil", 2804 ),
-                new( 13, "vfx/common/eff/m7004sp_05d0t.avfx", "Earthen Fury", 2705 ),
-                new( 14, "vfx/common/eff/m7005sp_32d0t.avfx", "Slipstream", 2716 ),
-                new( 15, "vfx/common/eff/ab_chk012c0c.avfx", "Improvisation", 3477 ),
+                new( 0, "vfx/action/ab_swd_abl020/eff/abi_swd020c1t.avfx", Loc.T( "Passage of Arms" ), 2515 ),
+                new( 1, "vfx/action/ab_2gn026/eff/ab_2gn026c0c.avfx", Loc.T( "Flamethrower" ), 3038 ),
+                new( 2, "vfx/action/ab_2kt008/eff/ab_2kt008c1t.avfx", Loc.T( "Meditate" ), 3172 ),
+                new( 3, "vfx/aoz/mgc_rod084/eff/mgc_rod084c0d1.avfx", Loc.T( "Chelonian Gate" ), 3340 ),
+                new( 4, "vfx/common/eff/2sw_dd_field01s.avfx", Loc.T( "Salted Earth" ), 3066 ),
+                new( 5, "vfx/common/eff/mgc_dg05d1d0t.avfx", Loc.T( "Doton" ), 2911 ),
+                new( 6, "vfx/common/eff/ab_dgr025c1t.avfx", Loc.T( "Ten Chi Jin" ), 2922 ),
+                new( 7, "vfx/action/ab_clw_abl026/eff/ab_clw026c0t.avfx", Loc.T( "Anatman" ), 2546 ),
+                new( 8, "vfx/monster/m7103/eff/m7103sp_01c0h.avfx", Loc.T( "Stellar Explosion" ), 405 ),
+                new( 9, "chara/monster/m7103/obj/body/b0001/vfx/eff/vm0001.avfx", Loc.T( "Earthly Star" ), 3143 ),
+                new( 10, "vfx/common/eff/abi_bari1c0h.avfx", Loc.T( "Collective Unconscious" ), 3140 ),
+                new( 11, "vfx/common/eff/abi_cnj022g.avfx", Loc.T( "Asylum" ), 2632 ),
+                new( 12, "vfx/common/eff/abi_swl053g.avfx", Loc.T( "Sacred Soil" ), 2804 ),
+                new( 13, "vfx/common/eff/m7004sp_05d0t.avfx", Loc.T( "Earthen Fury" ), 2705 ),
+                new( 14, "vfx/common/eff/m7005sp_32d0t.avfx", Loc.T( "Slipstream" ), 2716 ),
+                new( 15, "vfx/common/eff/ab_chk012c0c.avfx", Loc.T( "Improvisation" ), 3477 ),
             ] );
 
             var sheet = Dalamud.DataManager.GetExcelSheet<Lumina.Excel.Sheets.VFX>().Where( x => !string.IsNullOrEmpty( x.Location.ExtractText() ) );

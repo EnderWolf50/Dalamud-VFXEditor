@@ -47,7 +47,7 @@ namespace VfxEditor.Formats.ShpkFormat.Utils {
                     }
                 }
 
-                UiUtils.Tooltip( "Manually enter a string value to be converted to Crc32" );
+                UiUtils.Tooltip( Loc.T( "Manually enter a string value to be converted to Crc32" ) );
 
                 if( !Name.StartsWith( "##" ) ) {
                     ImGui.SameLine();

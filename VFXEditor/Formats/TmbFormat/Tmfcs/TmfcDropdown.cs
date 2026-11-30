@@ -27,7 +27,7 @@ namespace VfxEditor.TmbFormat.Tmfcs {
         private void OnDelete( Tmfc item ) {
             Plugin.AddModal( new TextModal(
                 "Delete F-Curve",
-                "Are you sure you want to delete this item? This change is potentially detectable, so make sure you know what you're doing.",
+                Loc.T( "Are you sure you want to delete this item? This change is potentially detectable, so make sure you know what you're doing." ),
                 () => {
                     var commands = new List<ICommand> {
                         new ListRemoveCommand<Tmfc>( Items, item ),

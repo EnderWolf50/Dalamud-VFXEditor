@@ -216,6 +216,6 @@ namespace VfxEditor.AvfxFormat {
             }
         }
 
-        public string GetText() => Selected == null ? "[NONE]" : Selected.GetText();
+        public string GetText() => Selected == null ? Loc.T( "[NONE]" ) : Selected.GetText();
     }
 }

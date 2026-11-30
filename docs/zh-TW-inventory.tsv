@@ -11,7 +11,7 @@ e51da874ee	VFXEditor/Data/Configuration.cs	63	preserve	-	pluginConfigs
 14690ae155	VFXEditor/Data/Configuration.cs	64	preserve	-	VFXEditor			
 ccbb3fd81c	VFXEditor/Data/Configuration.cs	67	preserve	-				
 8e041ef752	VFXEditor/Data/Configuration.cs	165	internal-id	-	vfx/custom/			
-f1c3be892c	VFXEditor/Data/Configuration.cs	170	translate	P1	Settings			left English: Configuration is the Dalamud-serialized config object, so a translated WindowName would persist across a language switch
+f1c3be892c	VFXEditor/Data/Configuration.cs	170	preserve	-	Settings			left English: Configuration is the Dalamud-serialized config object, so a translated WindowName would persist across a language switch
 f0a006b934	VFXEditor/Data/Configuration.cs	178	log	-	Write location: {0}			
 df852efa52	VFXEditor/Data/Configuration.cs	258	internal-id	-	Settings			
 a830938ded	VFXEditor/Data/Configuration.cs	260	internal-id	-	Tabs			
@@ -427,7 +427,7 @@ b3a08d2645	VFXEditor/FileManager/FileManagerDocument.cs	512	translate	P1	Report 
 370958ea87	VFXEditor/FileManager/FileManagerDocument.cs	513	preserve	-	https://github.com/0ceal0t/Dalamud-VFXEditor/issues			
 df6129c84a	VFXEditor/FileManager/FileManagerDocument.cs	520	translate	P1	XIVLauncher Discord		XIVLauncher Discord	
 353a4fb4d6	VFXEditor/FileManager/FileManagerDocument.cs	521	preserve	-	https://discord.gg/3NMcUV5			
-3516629fd8	VFXEditor/FileManager/FileManagerDocument.cs	526	translate	P1	DO NOT modify movement abilities (dashes, backflips). Please read a guide before attempting to modify a .tmb or .pap file			
+3516629fd8	VFXEditor/FileManager/FileManagerDocument.cs	526	translate	P1	DO NOT modify movement abilities (dashes, backflips). Please read a guide before attempting to modify a .tmb or .pap file		請勿修改位移技能（突進、後跳）。修改 .tmb 或 .pap 檔案前請先閱讀教學	wrapped at use: FileManagerDocument.cs Loc.T( WarningText ) in CalcTextSize and TextWrapped
 77a415c8c0	VFXEditor/FileManager/FileManagerDocument.cs	537	internal-id	-	Warning			
 b58290d2e1	VFXEditor/FileManager/FileManagerDocument.cs	539	internal-id	-				
 970f248bfc	VFXEditor/FileManager/FileManagerDocument.cs	551	preserve	-	https://github.com/0ceal0t/Dalamud-VFXEditor/wiki			
@@ -620,7 +620,7 @@ ccb8a87091	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	78	internal-id	-	SpawnPo
 7d4d1da611	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	104	translate	P1	Loop		循環	
 38bbbae513	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	106	translate	P1	Delay		延遲	
 04c86fcd2a	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	113	preserve	-				
-b9f2aea732	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	114	translate	P1	Timeline [{0}] is Missing a Value			
+b9f2aea732	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	114	translate	P1	Timeline [{0}] is Missing a Value		時間軸 [{0}] 缺少數值	
 09d3becf13	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	132	translate	P1	Import missing textures		匯入遺失的貼圖	
 5e6516105d	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	12	translate	P0	Saved item to library		已將項目儲存至資料庫	
 6f3c61b5d5	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	47	preserve	-				
@@ -793,7 +793,7 @@ f7256a6d15	VFXEditor/Formats/AvfxFormat/AvfxMain.cs	284	preserve	-	MdCn
 696be76533	VFXEditor/Formats/AvfxFormat/AvfxMain.cs	302	internal-id	-	Child			
 4b64fceb49	VFXEditor/Formats/AvfxFormat/AvfxMain.cs	304	translate	P1	Version {0}.{1}.{2}.{3}		版本 {0}.{1}.{2}.{3}	
 15afe462ff	VFXEditor/Formats/AvfxFormat/AvfxMain.cs	306	translate	P1	Revised Scale (Combined)		修正縮放（合併）	
-fb53d95f07	VFXEditor/Formats/AvfxFormat/AvfxMain.cs	314	translate	P1	"Revised scale, position, and rotation only work on effects which are not attached to a binder. See the ""Binders"" tab for more information."			
+fb53d95f07	VFXEditor/Formats/AvfxFormat/AvfxMain.cs	314	translate	P1	"Revised scale, position, and rotation only work on effects which are not attached to a binder. See the ""Binders"" tab for more information."		修正後的縮放、位置與旋轉只對未附加到綁定器的特效有效。詳情請見「Binders」分頁。	
 241649d0c5	VFXEditor/Formats/AvfxFormat/AvfxManager.cs	14	preserve	-	VFXEditor			
 54684eaa67	VFXEditor/Formats/AvfxFormat/AvfxManager.cs	14	preserve	-	Vfx			
 e45b784028	VFXEditor/Formats/AvfxFormat/AvfxManager.cs	14	internal-id	-	avfx			
@@ -819,9 +819,9 @@ e47662a80f	VFXEditor/Formats/AvfxFormat/Base/AvfxBase.Ui.cs	35	internal-id	-	Tab
 f82fd3ce50	VFXEditor/Formats/AvfxFormat/Base/AvfxBase.cs	55	preserve	-	+ {0}			
 913e775fb0	VFXEditor/Formats/AvfxFormat/Base/AvfxBase.cs	65	preserve	-	- {0}			
 89889f7dff	VFXEditor/Formats/AvfxFormat/Base/AvfxBase.cs	77	preserve	-	+ {0}			
-8cedafd590	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	17	translate	P1	Data			
+8cedafd590	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	17	internal-id	-	Data			
 032f3c528b	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	19	internal-id	-	Data			
-88d16123ca	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	30	translate	P1	Data			
+88d16123ca	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	30	internal-id	-	Data			
 5529bf037e	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	34	internal-id	-	Child			
 e380baebd9	VFXEditor/Formats/AvfxFormat/Base/AvfxData.cs	47	translate	P1	Enable Data		啟用資料	
 2d4a8236df	VFXEditor/Formats/AvfxFormat/Base/AvfxDataWithParameters.cs	3	internal-id	-	Parameters	Parameters=狀態參數#Addon:9373:0		
@@ -865,7 +865,7 @@ e123bb66e2	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	29	internal-id	-	Pr
 f14e9e052f	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	30	internal-id	-	Properties Goal			
 fcb7db5c1c	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	30	preserve	-	PrpG			
 2cdd4b4c54	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	37	preserve	-	BnVr			
-844df1340e	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	61	translate	P1	Parameters	Parameters=狀態參數#Addon:9373:0		
+844df1340e	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	61	internal-id	-	Parameters	Parameters=狀態參數#Addon:9373:0		
 324723fb12	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	80	internal-id	-	Properties			
 49099b9fd6	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	92	parser	-	Data			
 cf62f51ea8	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinder.cs	122	internal-id	-	Binder			
@@ -940,8 +940,8 @@ f2316e23ab	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderProperties.cs	68	intern
 17fa258e88	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderProperties.cs	94	internal-id	-	Parameters	Parameters=狀態參數#Addon:9373:0		
 ed8650174d	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderProperties.cs	102	internal-id	-	Bind Point Id	Bind=束縛#Addon:12479:0		
 e108af8a37	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderProperties.cs	107	internal-id	-	Ring Position	Ring=戒指#Addon:14640:0		
-0c9c5d24fd	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderPropertiesName.cs	7	translate	P1	Name			
-b73f57eb5e	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderPropertiesName.cs	7	translate	P1	Name			
+0c9c5d24fd	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderPropertiesName.cs	7	internal-id	-	Name			
+b73f57eb5e	VFXEditor/Formats/AvfxFormat/Binder/AvfxBinderPropertiesName.cs	7	internal-id	-	Name			
 fe1e0dfd43	VFXEditor/Formats/AvfxFormat/Binder/Data/AvfxBinderDataCamera.cs	5	internal-id	-	Distance	Distance=距離#Addon:6691:0		
 c80303da6d	VFXEditor/Formats/AvfxFormat/Binder/Data/AvfxBinderDataCamera.cs	5	internal-id	-	Dst			
 0c432ed241	VFXEditor/Formats/AvfxFormat/Binder/Data/AvfxBinderDataCamera.cs	6	internal-id	-	Distance Random	Distance=距離#Addon:6691:0		
@@ -969,7 +969,7 @@ a98fa722db	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiFloat2.cs	19	p
 8a8f25217d	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiFloat3.cs	18	preserve	-	{0}_1			
 dc3d70af68	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiFloat3.cs	19	preserve	-	{0}_2			
 6022a24367	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiFloat3.cs	20	preserve	-	{0}_3			
-055b698ca1	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiIntCombo.cs	14	translate	P1	[UNKNOWN]			
+055b698ca1	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiIntCombo.cs	14	translate	P1	[UNKNOWN]		[未知]	
 3cd9c4ff47	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiIntCombo.cs	37	internal-id	-				
 ae08961ae5	VFXEditor/Formats/AvfxFormat/Components/UiComponents/UiIntCombo.cs	55	preserve	-	{0}			
 d9598070b1	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurve2Axis.cs	10	internal-id	-	Axis Connect			
@@ -1053,7 +1053,7 @@ d847f52e51	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	14	internal-i
 7ec43ed559	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	14	preserve	-	SclB			
 c193a22406	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	15	internal-id	-	Brightness	Brightness=亮度#Addon:6706:0		
 a7788cee0d	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	15	internal-id	-	Bri			
-538e3f46a9	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	36	translate	P1	Parameters	Parameters=狀態參數#Addon:9373:0		
+538e3f46a9	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	36	internal-id	-	Parameters	Parameters=狀態參數#Addon:9373:0		
 2f997ec865	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveDissolve.cs	37	internal-id	-	Scale			file-format structure name, kept in English
 32430dbddc	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveKey.cs	27	internal-id	-	Type			
 18b5bd3423	VFXEditor/Formats/AvfxFormat/Curve/AvfxCurveKey.cs	28	internal-id	-	Time			
@@ -1128,11 +1128,11 @@ d7dca6afc0	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	15	internal-id	-	E
 f4f9dee2f1	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	16	internal-id	-	Particles			file-format structure name, kept in English
 916a68ca8d	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	17	internal-id	-	Effectors			file-format structure name, kept in English
 abe3e02fd8	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	18	internal-id	-	Binders			file-format structure name, kept in English
-2c81f96a40	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	19	translate	P1	Textures			
+2c81f96a40	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	19	internal-id	-	Textures			
 75c16ecf27	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	20	internal-id	-	Models			file-format structure name, kept in English
 3e92e8362d	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	27	internal-id	-				
 985eaee334	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	29	translate	P1	Export Dependencies		匯出相依項目	
-e48fcbf0c1	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	32	translate	P1	Exports the selected items, as well as any dependencies they have (such as particles depending on textures). It is recommended to leave this selected.	Exports=出口#Addon:15263:0		
+e48fcbf0c1	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	32	translate	P1	Exports the selected items, as well as any dependencies they have (such as particles depending on textures). It is recommended to leave this selected.	!Exports=出口#Addon:15263:0	匯出所選項目，以及它們的所有相依項目（例如粒子所依賴的貼圖）。建議保持勾選。	
 30d73d071d	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	35	translate	P1	Reset		重設	
 34104c0e65	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	38	translate	P1	Export		匯出	
 04439d10a4	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	40	internal-id	-	Child			
@@ -1157,7 +1157,7 @@ be07035717	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	16	internal-id	
 88ae9ed1bd	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	17	internal-id	-	Loop End			
 eb0af8b725	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	17	preserve	-	LpEd			
 d164223017	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	23	preserve	-	EfVT			
-3f6d2798d1	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	34	translate	P1	Parameters	Parameters=狀態參數#Addon:9373:0		
+3f6d2798d1	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	34	internal-id	-	Parameters	Parameters=狀態參數#Addon:9373:0		
 0a8a696e1a	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	49	parser	-	Data			
 8617e1dbe1	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	82	internal-id	-	Effector			
 c739c10d5e	VFXEditor/Formats/AvfxFormat/Effector/AvfxEffector.cs	87	internal-id	-	Tabs			
@@ -1348,7 +1348,7 @@ b01f145193	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	49	internal-id	-	
 3ab0284afe	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	53	internal-id	-	Velocity Random Z			
 fb1e8215cf	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	53	internal-id	-	VRZ			
 5717eca2f0	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	71	internal-id	-	EVT			
-846e77d705	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	113	translate	P1	Animation			
+846e77d705	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	113	internal-id	-	Animation			
 99eb192cde	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	138	internal-id	-	Effector Select			file-format structure name, kept in English
 b966c43449	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	139	internal-id	-	Create Emitters			file-format structure name, kept in English
 62b225faaa	VFXEditor/Formats/AvfxFormat/Emitter/AvfxEmitter.cs	140	internal-id	-	Create Particles			file-format structure name, kept in English
@@ -1578,7 +1578,7 @@ f5d30f8698	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	49	internal-id	-	Numb
 c87dacd832	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	53	internal-id	-	Emit			
 7318824ef5	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	54	internal-id	-	Position			file-format structure name, kept in English
 3137ac4503	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	55	internal-id	-	Normal			file-format structure name, kept in English
-e7307a3afd	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	56	translate	P1	Color			
+e7307a3afd	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	56	internal-id	-	Color			
 457ebc6dc2	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	65	log	-	Mismatched emit vertex counts {0} {1}			
 bbe7f50440	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	110	internal-id	-	Model			
 cf38239dd7	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	114	internal-id	-	Vertices: {0} Indexes: {1}			file-format structure name, kept in English
@@ -1632,13 +1632,13 @@ a0b67f2f8a	VFXEditor/Formats/AvfxFormat/Model/UiModelUvView.cs	76	preserve	-	V
 a240ebccbc	VFXEditor/Formats/AvfxFormat/Model/UiModelUvView.cs	90	internal-id	-	UV			
 a0c2d15018	VFXEditor/Formats/AvfxFormat/Model/UiModelView.cs	5	internal-id	-	Model			file-format structure name, kept in English
 d4de750bc3	VFXEditor/Formats/AvfxFormat/Model/UiModelView.cs	5	preserve	-	default_model.vfxedit2			
-6f602ea4ee	VFXEditor/Formats/AvfxFormat/Nodes/AvfxNodeWithData.cs	12	translate	P1	Type			
+6f602ea4ee	VFXEditor/Formats/AvfxFormat/Nodes/AvfxNodeWithData.cs	12	internal-id	-	Type			
 2ed27174aa	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	169	internal-id	-	Node{0}			
 5dd4acc189	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	197	translate	P1	Navigate to selected node	!node=採集點#glossary	前往選取的節點	
 d20b6d43d3	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	199	parser	-	##			
 a28c1b54e5	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	206	internal-id	-				
 eae10a93fc	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	209	translate	P1	[NONE]		[無]	
-b4e431d953	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	219	translate	P1	[NONE]			
+b4e431d953	VFXEditor/Formats/AvfxFormat/Nodes/Select/AvfxNodeSelect.cs	219	translate	P1	[NONE]		[無]	
 d41f926ea1	VFXEditor/Formats/AvfxFormat/Nodes/SelectList/AvfxNodeSelectList.cs	133	internal-id	-	Node{0}			
 f88f7ddb53	VFXEditor/Formats/AvfxFormat/Nodes/SelectList/AvfxNodeSelectList.cs	141	preserve	-	{0}_{1}			
 8f85a45142	VFXEditor/Formats/AvfxFormat/Nodes/SelectList/AvfxNodeSelectList.cs	145	preserve	-	{0}_{1}			
@@ -1766,11 +1766,11 @@ b9471d74eb	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	98	internal-id	
 c7d5ce6fec	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	99	internal-id	-	TC3			
 697f3c7305	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	100	internal-id	-	Texture Color 4			
 bc67db646f	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	100	internal-id	-	TC4			
-0cb8638d5e	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	180	translate	P1	Parameters	Parameters=狀態參數#Addon:9373:0		
+0cb8638d5e	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	180	internal-id	-	Parameters	Parameters=狀態參數#Addon:9373:0		
 77b918c30d	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	209	internal-id	-	Clip Near	clip=卡 GCD#glossary		
 13e40b6385	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	210	internal-id	-	Clip Far	clip=卡 GCD#glossary		
-5b8c0c7b88	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	219	translate	P1	Animation			
-bd6c1404be	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	240	translate	P1	Textures			
+5b8c0c7b88	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	219	internal-id	-	Animation			
+bd6c1404be	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	240	internal-id	-	Textures			
 794f15f4ba	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	259	parser	-	Data			
 26951b47de	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	262	parser	-	UvSt			
 3066590a4a	VFXEditor/Formats/AvfxFormat/Particle/AvfxParticle.cs	312	internal-id	-	Particle			
@@ -2348,7 +2348,7 @@ e6ea57c08b	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	12	preserve	-
 c99acb246e	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	23	internal-id	-	Enabled			file-format structure name, kept in English
 9f168aeccf	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	24	internal-id	-	Start Time	Start Time=開始時間#Action:23955:0		file-format structure name, kept in English
 4f22676b3f	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	35	preserve	-	ItEm			
-90552bde77	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	35	translate	P1	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+90552bde77	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	35	internal-id	-	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 4eb10bfb46	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	41	internal-id	-	Trgr			
 5b5eb605b1	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	41	internal-id	-	Trgr			
 be7804be6e	VFXEditor/Formats/AvfxFormat/Scheduler/AvfxScheduler.cs	50	parser	-	Item			
@@ -2444,9 +2444,9 @@ bceaa03f5a	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	61	in
 6a1a8f2f25	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	69	internal-id	-	Item			
 11dcc99bea	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	78	internal-id	-	Clip Enabled	clip=卡 GCD#glossary		file-format structure name, kept in English
 4c5deb0ea0	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	89	internal-id	-	Clip {0}	clip=卡 GCD#glossary		file-format structure name, kept in English
-9e91d82230	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	96	translate	P1	[NONE]			
+9e91d82230	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	96	translate	P1	[NONE]		[無]	
 ef40057d9a	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItem.cs	99	internal-id	-	{0}/Item{1}	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
-a79b276e1a	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItemContainer.cs	9	translate	P1	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+a79b276e1a	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItemContainer.cs	9	internal-id	-	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 8821d4f2e9	VFXEditor/Formats/AvfxFormat/Timeline/Items/AvfxTimelineItemContainer.cs	26	parser	-	bEna			
 1a25b70527	VFXEditor/Formats/AvfxFormat/Timeline/UiTimelineView.cs	5	internal-id	-	Timeline			file-format structure name, kept in English
 6e78c115b9	VFXEditor/Formats/AvfxFormat/Timeline/UiTimelineView.cs	5	preserve	-	default_timeline.vfxedit			
@@ -2514,10 +2514,10 @@ f48c5d4720	VFXEditor/Formats/KdbFormat/KdbFile.cs	40	internal-id	-	Files
 f0992ad6ec	VFXEditor/Formats/KdbFormat/KdbFile.cs	52	internal-id	-	Unknown 2			
 c183fbf126	VFXEditor/Formats/KdbFormat/KdbFile.cs	60	internal-id	-	Unknown Operation			
 2b22c190a2	VFXEditor/Formats/KdbFormat/KdbFile.cs	67	internal-id	-	Rows			file-format structure name, kept in English
-6be19b8127	VFXEditor/Formats/KdbFormat/KdbFile.cs	68	translate	P1	Index			
+6be19b8127	VFXEditor/Formats/KdbFormat/KdbFile.cs	68	internal-id	-	Index			
 741235e128	VFXEditor/Formats/KdbFormat/KdbFile.cs	69	preserve	-	X			
 c61bde28ca	VFXEditor/Formats/KdbFormat/KdbFile.cs	70	preserve	-	Y			
-554365aebc	VFXEditor/Formats/KdbFormat/KdbFile.cs	73	translate	P1	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+554365aebc	VFXEditor/Formats/KdbFormat/KdbFile.cs	73	internal-id	-	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 6ed4c2229c	VFXEditor/Formats/KdbFormat/KdbFile.cs	88	log	-	Data array count is {0}			
 7871883f6a	VFXEditor/Formats/KdbFormat/KdbFile.cs	98	log	-	Value is {0}			
 4aa8b7d18c	VFXEditor/Formats/KdbFormat/KdbFile.cs	137	log	-	Unknown node type {0}	node=採集點#glossary		
@@ -2660,7 +2660,7 @@ fce76ff03c	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTarge
 b9747cfa52	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraint.cs	15	internal-id	-	Bone	bone=骨骼#glossary		file-format structure name, kept in English
 3ed2cba5b0	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraint.cs	16	internal-id	-	Bone	bone=骨骼#glossary		file-format structure name, kept in English
 248fecae78	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraint.cs	17	internal-id	-	Weight	Weight=體積#Addon:13887:0		file-format structure name, kept in English
-2168b5b660	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraint.cs	18	translate	P1	Unknown			
+2168b5b660	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraint.cs	18	internal-id	-	Unknown			
 e195278049	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraintBoneRow.cs	8	internal-id	-	##Bone			
 40824be34b	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraintBoneRow.cs	9	internal-id	-	##Weight			
 ea24e08786	VFXEditor/Formats/KdbFormat/Nodes/Types/TargetConstraint/KdbNodeTargetConstraintBoneRow.cs	10	internal-id	-	##Unknown			
@@ -2858,10 +2858,10 @@ aceb42feb2	VFXEditor/Formats/MtrlFormat/Data/Color/MtrlColorRowLegacy.cs	70	tran
 601fe26e33	VFXEditor/Formats/MtrlFormat/Data/Color/MtrlColorRowLegacy.cs	96	internal-id	-	[NO DYE VALUE]			file-format structure name, kept in English
 1e0fa2f898	VFXEditor/Formats/MtrlFormat/Data/Color/MtrlColorRowSplitView.cs	7	internal-id	-	Row			file-format structure name, kept in English
 50a675dabb	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedSphereMaterial.cs	13	internal-id	-	Sphere {0}			file-format structure name, kept in English
-b38a0f3e6f	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedSphereMaterial.cs	13	translate	P1	[UNKNOWN]			
+b38a0f3e6f	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedSphereMaterial.cs	13	translate	P1	[UNKNOWN]		[未知]	
 bca2378f28	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedSphereMaterial.cs	18	internal-id	-	Sphere {0}			file-format structure name, kept in English
 d9b0b6b8c5	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedTileMaterial.cs	25	internal-id	-	Tile {0}			file-format structure name, kept in English
-0f3932ebcf	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedTileMaterial.cs	25	translate	P1	[UNKNOWN]			
+0f3932ebcf	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedTileMaterial.cs	25	translate	P1	[UNKNOWN]		[未知]	
 4d0ffcee35	VFXEditor/Formats/MtrlFormat/Data/Color/ParsedTileMaterial.cs	30	internal-id	-	Tile {0}			file-format structure name, kept in English
 ee3e57643d	VFXEditor/Formats/MtrlFormat/Data/Dye/MtrlDyeRow.cs	23	internal-id	-	Template	template=範本#glossary		
 3c896af11f	VFXEditor/Formats/MtrlFormat/Data/Dye/MtrlDyeRow.cs	24	internal-id	-	Flags			
@@ -2943,7 +2943,7 @@ eb2925954c	VFXEditor/Formats/MtrlFormat/Stm/StmDyeData.cs	28	internal-id	-
 84f5c479eb	VFXEditor/Formats/MtrlFormat/Texture/MtrlTexture.cs	16	internal-id	-	Path			
 db78e75d12	VFXEditor/Formats/MtrlFormat/Texture/MtrlTexture.cs	17	internal-id	-	Options			
 e2a3191f9c	VFXEditor/Formats/MtrlFormat/Texture/MtrlTexture.cs	18	internal-id	-	Flags			
-6fe872f747	VFXEditor/Formats/MtrlFormat/Texture/MtrlTexture.cs	20	translate	P1	[NONE]			
+6fe872f747	VFXEditor/Formats/MtrlFormat/Texture/MtrlTexture.cs	20	translate	P1	[NONE]		[無]	
 400cf6cf33	VFXEditor/Formats/MtrlFormat/Texture/MtrlTexture.cs	20	preserve	-	/			
 cdc9897480	VFXEditor/Formats/PapFormat/Modals/PapAddModal.cs	10	preserve	-	temp_convert.hkx			
 85cc9fbf22	VFXEditor/Formats/PapFormat/Modals/PapAddModal.cs	16	translate	P1	Animation Import Index		動畫匯入索引	
@@ -2963,11 +2963,11 @@ be95435ced	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	55	translate
 b688c655a8	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	55	preserve	-	https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations			
 7187ed2ff6	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	57	internal-id	-	Nodes Being Imported			file-format structure name, kept in English
 e01c38fd1b	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	59	internal-id	-	Child			
-10d009b686	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	66	translate	P1	[NONE]			
+10d009b686	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	66	translate	P1	[NONE]		[無]	
 d96bca0449	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	67	translate	P1	Animation to Import		要匯入的動畫	
 b140d8981e	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	71	preserve	-	{0}			
 ba6fab1be9	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	78	translate	P1	Compress Animation		壓縮動畫	
-1a0c9bc58a	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	79	translate	P1	Skip Bones Unanimated in Original Motion			
+1a0c9bc58a	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	79	translate	P1	Skip Bones Unanimated in Original Motion		略過原始動作中沒有動畫的骨骼	
 06abcc7d52	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	80	internal-id	-	Exclude Bones			file-format structure name, kept in English
 a7c955f43b	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	83	internal-id	-	Exclude			
 a29683f006	VFXEditor/Formats/PapFormat/Modals/PapGltfImportModal.cs	91	internal-id	-				
@@ -3066,9 +3066,9 @@ c4c553be58	VFXEditor/Formats/PapFormat/PapAnimation.cs	53	internal-id	-	Type
 de0d72baba	VFXEditor/Formats/PapFormat/PapAnimation.cs	98	internal-id	-	Loop:			file-format structure name, kept in English
 a70f18f45b	VFXEditor/Formats/PapFormat/PapAnimation.cs	100	internal-id	-	Lips:			file-format structure name, kept in English
 2bb1229904	VFXEditor/Formats/PapFormat/PapAnimation.cs	102	internal-id	-	Blink:			file-format structure name, kept in English
-7539c3440f	VFXEditor/Formats/PapFormat/PapAnimation.cs	104	translate	P1	These values are hard-coded in the game's MotionTimeline sheet, and are based on the animation name			
+7539c3440f	VFXEditor/Formats/PapFormat/PapAnimation.cs	104	translate	P1	These values are hard-coded in the game's MotionTimeline sheet, and are based on the animation name		這些數值寫死在遊戲的 MotionTimeline 表中，並取決於動畫名稱	
 058f9f9ef5	VFXEditor/Formats/PapFormat/PapAnimation.cs	108	preserve	-	_			
-d507cd177c	VFXEditor/Formats/PapFormat/PapAnimation.cs	114	translate	P1	Animation name must start with a valid prefix, such as cbbm_			
+d507cd177c	VFXEditor/Formats/PapFormat/PapAnimation.cs	114	translate	P1	Animation name must start with a valid prefix, such as cbbm_		動畫名稱必須以有效的前綴開頭，例如 cbbm_	
 884009cae0	VFXEditor/Formats/PapFormat/PapAnimation.cs	121	translate	P1	This animation has Havok index: {0}		此動畫的 Havok 索引：{0}	
 ceefd04f43	VFXEditor/Formats/PapFormat/PapAnimation.cs	124	internal-id	-	AnimationTabs			
 582dc2b2a4	VFXEditor/Formats/PapFormat/PapAnimation.cs	133	internal-id	-	TMB			
@@ -3500,7 +3500,7 @@ fd97ca98e1	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	61	internal-id	-
 9108c40dd4	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	62	internal-id	-	Reverb Type			
 415a090d56	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	63	internal-id	-	AB Group Number			
 821d3f7c7f	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	64	internal-id	-	Volume			
-9db4a38bc7	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	71	translate	P1	Type			
+9db4a38bc7	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	71	internal-id	-	Type			
 1b960dbd97	VFXEditor/Formats/ScdFormat/Layout/ScdLayoutEntry.cs	131	internal-id	-	Data			
 8eeaa60e95	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	41	internal-id	-	Tabs			
 d57db17103	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	69	internal-id	-				
@@ -3514,10 +3514,10 @@ b58efe4dcb	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	111	preserve	-	SaveP
 d1fe64e0ff	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	124	translate	P1	Replace sound file		替換音效檔案	
 3007895929	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	128	internal-id	-				
 4212b6fabd	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	131	translate	P1	Loop Time		循環時間	
-1ac2193b1e	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	133	translate	P1	{0} / {1} Ch / {2}Hz / 0x{3:X8} bytes			
+1ac2193b1e	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	133	translate	P1	{0} / {1} Ch / {2}Hz / 0x{3:X8} bytes		{0} / {1} 聲道 / {2}Hz / 0x{3:X8} 位元組	
 400b6c029d	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	139	internal-id	-	Channels			file-format structure name, kept in English
 7521878ff7	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	142	internal-id	-	Channels			
-e23694d0b5	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	144	translate	P1	Which channels to play when previewing the audio file. Does not affect the .scd file			
+e23694d0b5	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	144	translate	P1	Which channels to play when previewing the audio file. Does not affect the .scd file		預覽音訊檔案時要播放的聲道。不影響 .scd 檔案	
 c6873f4676	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	146	internal-id	-	Preview Channel 1			file-format structure name, kept in English
 87fa61e70a	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	146	internal-id	-	Channel #{0}			file-format structure name, kept in English
 2c7cf3bff5	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	148	internal-id	-	Channel #{0}			file-format structure name, kept in English
@@ -3731,9 +3731,9 @@ ac36949d42	VFXEditor/Formats/ScdFormat/Track/Data/TrackUnknown64Data.cs	48	inter
 2cffcd8663	VFXEditor/Formats/ScdFormat/Track/Data/TrackVolumeZeroOneData.cs	8	internal-id	-	Version			
 651e8fb71f	VFXEditor/Formats/ScdFormat/Track/Data/TrackVolumeZeroOneData.cs	46	internal-id	-	Zero One			
 7fd7f48e85	VFXEditor/Formats/ScdFormat/Track/Data/TrackVolumeZeroOneData.cs	47	internal-id	-	Value 			
-03b0ead841	VFXEditor/Formats/ScdFormat/Track/ScdTrackEntry.cs	12	translate	P1	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+03b0ead841	VFXEditor/Formats/ScdFormat/Track/ScdTrackEntry.cs	12	internal-id	-	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 af007de01c	VFXEditor/Formats/ScdFormat/Track/ScdTrackEntry.cs	12	internal-id	-	Item {0} ({1})	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		file-format structure name, kept in English
-619806defb	VFXEditor/Formats/ScdFormat/Track/ScdTrackItem.cs	79	translate	P1	Type			
+619806defb	VFXEditor/Formats/ScdFormat/Track/ScdTrackItem.cs	79	internal-id	-	Type			
 dc9a6e7170	VFXEditor/Formats/ScdFormat/Track/ScdTrackItem.cs	153	internal-id	-	Data			
 60139b9f85	VFXEditor/Formats/ScdFormat/Utils/ScdReader.cs	47	log	-	Actual: {0:X8} Expected: {1:X8}			
 15bbbf6b86	VFXEditor/Formats/ScdFormat/Utils/ScdReader.cs	52	log	-	Routing: {0:X4}			
@@ -4213,17 +4213,17 @@ c7148574a7	VFXEditor/Formats/ShpkFormat/Utils/CrcMaps.cs	321	preserve	-	SUB_VIEW
 84390dc242	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	29	preserve	-	0x{0:X4}			
 208b39a729	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	31	internal-id	-				
 48f80004fb	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	46	preserve	-				
-e372d1ca8e	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	50	translate	P1	Manually enter a string value to be converted to Crc32			
+e372d1ca8e	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	50	translate	P1	Manually enter a string value to be converted to Crc32		手動輸入要轉換為 Crc32 的字串值	
 d7b628e6ce	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	52	parser	-	##			
 bf7fd3d392	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	63	internal-id	-				
 64f675a42c	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	63	internal-id	-	String to be converted			file-format structure name, kept in English
 f00b8532d1	VFXEditor/Formats/ShpkFormat/Utils/ParsedCrc.cs	76	parser	-	##			
-c0607b6f4f	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	14	translate	P1	[NONE]			
-f64ec0f507	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	14	translate	P1	[UNKNOWN]			
-b8d1f40204	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	16	translate	P1	[NONE]			
-a657f58180	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	16	translate	P1	[UNKNOWN]			
-c4b221fd3c	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	29	translate	P1	[NONE]			
-13fff0cbb6	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	29	translate	P1	[UNKNOWN]			
+c0607b6f4f	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	14	translate	P1	[NONE]		[無]	
+f64ec0f507	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	14	translate	P1	[UNKNOWN]		[未知]	
+b8d1f40204	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	16	translate	P1	[NONE]		[無]	
+a657f58180	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	16	translate	P1	[UNKNOWN]		[未知]	
+c4b221fd3c	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	29	translate	P1	[NONE]		[無]	
+13fff0cbb6	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	29	translate	P1	[UNKNOWN]		[未知]	
 04c64fdb87	VFXEditor/Formats/SklbFormat/Bones/ParsedBoneIndex.cs	35	translate	P1	[NONE]		[無]	
 af01d91b08	VFXEditor/Formats/SklbFormat/Bones/SklbBone.cs	19	internal-id	-	Name			
 a1c8ad224f	VFXEditor/Formats/SklbFormat/Bones/SklbBone.cs	20	internal-id	-	Position			
@@ -4430,7 +4430,7 @@ b551c1d1fd	VFXEditor/Formats/TextureFormat/TextureManager.cs	19	preserve	-	temp_
 f2f19f73c6	VFXEditor/Formats/TextureFormat/TextureManager.cs	20	preserve	-	temp_png.png			
 f2d7f25451	VFXEditor/Formats/TextureFormat/TextureManager.cs	32	translate	P1	Textures		貼圖	
 099c7538cf	VFXEditor/Formats/TextureFormat/TextureManager.cs	33	internal-id	-	Tex			
-f54ca2ca21	VFXEditor/Formats/TextureFormat/TextureManager.cs	41	translate	P1	Textures			
+f54ca2ca21	VFXEditor/Formats/TextureFormat/TextureManager.cs	41	internal-id	-	Textures			
 287be2e891	VFXEditor/Formats/TextureFormat/TextureManager.cs	43	internal-id	-	tex			
 e771b8d539	VFXEditor/Formats/TextureFormat/TextureManager.cs	60	translate	P1	Select a File		選擇檔案	
 87f52f1b10	VFXEditor/Formats/TextureFormat/TextureManager.cs	60	internal-id	-	Image files{.png,.tex,.atex,.dds},.*			
@@ -4497,7 +4497,7 @@ a75684bcc6	VFXEditor/Formats/TextureFormat/Textures/TextureDrawable.cs	138	inter
 284ba70ba9	VFXEditor/Formats/TextureFormat/Textures/TextureDrawable.cs	144	log	-	Could not import data			
 21acf99267	VFXEditor/Formats/TextureFormat/Textures/TextureMissing.cs	17	translate	P1	Texture is missing	texture=貼圖#glossary	貼圖遺失	
 88a3eca5b6	VFXEditor/Formats/TextureFormat/Textures/TextureMissing.cs	18	translate	P1	Import		匯入	
-a255dfeb73	VFXEditor/Formats/TextureFormat/Textures/TexturePreview.cs	64	translate	P1	{0} / {1} MIPs / {2} Layers / {3}x{4}			
+a255dfeb73	VFXEditor/Formats/TextureFormat/Textures/TexturePreview.cs	64	translate	P1	{0} / {1} MIPs / {2} Layers / {3}x{4}		{0} / {1} 個 MIP / {2} 層 / {3}x{4}	
 1dc5182fe2	VFXEditor/Formats/TextureFormat/Textures/TexturePreview.cs	72	preserve	-	[Penumbra]			
 020a896f81	VFXEditor/Formats/TextureFormat/Textures/TextureReplace.cs	25	preserve	-				
 340043c8b1	VFXEditor/Formats/TextureFormat/Textures/TextureReplace.cs	30	preserve	-				
@@ -4534,9 +4534,9 @@ d6075c3db7	VFXEditor/Formats/TextureFormat/Textures/TextureReplace.cs	200	preser
 e10413c71d	VFXEditor/Formats/TextureFormat/Textures/TextureReplace.cs	202	preserve	-	{0}/{1}			
 5609a1ddff	VFXEditor/Formats/TextureFormat/Textures/TextureReplace.cs	222	parser	-	.atex			
 530ba4b5cf	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	19	preserve	-				
-f27236b290	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	42	translate	P1	Textures			
-b464e7cc02	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	44	translate	P1	Texture Extract	texture=貼圖#glossary		
-19f0d0bc5c	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	45	translate	P1	Texture Import	texture=貼圖#glossary		
+f27236b290	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	42	internal-id	-	Textures			
+b464e7cc02	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	44	translate	P1	Texture Extract	texture=貼圖#glossary	貼圖擷取	
+19f0d0bc5c	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	45	translate	P1	Texture Import	texture=貼圖#glossary	貼圖匯入	
 27bd0570d6	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	52	internal-id	-	ImportTex			
 5d3bf1bf70	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	59	translate	P1	Extract		擷取	
 8960ed5622	VFXEditor/Formats/TextureFormat/Ui/TextureView.cs	59	internal-id	-	ExtractTex			
@@ -4578,7 +4578,7 @@ a461d76179	VFXEditor/Formats/TmbFormat/Entries/C009.cs	15	internal-id	-	Duration
 6c9238716c	VFXEditor/Formats/TmbFormat/Entries/C009.cs	16	internal-id	-	Unknown 1			
 f036317beb	VFXEditor/Formats/TmbFormat/Entries/C009.cs	17	internal-id	-	Path			
 c003989456	VFXEditor/Formats/TmbFormat/Entries/C010.cs	21	preserve	-	C010			
-52895e3cef	VFXEditor/Formats/TmbFormat/Entries/C010.cs	22	translate	P1	Animation			
+52895e3cef	VFXEditor/Formats/TmbFormat/Entries/C010.cs	22	internal-id	-	Animation			
 650714958c	VFXEditor/Formats/TmbFormat/Entries/C010.cs	29	internal-id	-	Duration	Duration=委託時間#Addon:2334:0		
 ae98ac80b1	VFXEditor/Formats/TmbFormat/Entries/C010.cs	30	internal-id	-	Unknown 1			
 31cda94be5	VFXEditor/Formats/TmbFormat/Entries/C010.cs	31	internal-id	-	Flags			
@@ -4715,7 +4715,7 @@ bc004fe1ce	VFXEditor/Formats/TmbFormat/Entries/C088.cs	16	internal-id	-	Unknown 
 8940546bfc	VFXEditor/Formats/TmbFormat/Entries/C089.cs	16	internal-id	-	Unknown 2			
 8a12329d6b	VFXEditor/Formats/TmbFormat/Entries/C089.cs	17	internal-id	-	Unknown 3			
 dd8b28df93	VFXEditor/Formats/TmbFormat/Entries/C093.cs	7	preserve	-	C093			
-dbf391b46f	VFXEditor/Formats/TmbFormat/Entries/C093.cs	8	translate	P1	Color			
+dbf391b46f	VFXEditor/Formats/TmbFormat/Entries/C093.cs	8	internal-id	-	Color			
 6dfb661191	VFXEditor/Formats/TmbFormat/Entries/C093.cs	15	internal-id	-	Duration	Duration=委託時間#Addon:2334:0		
 9f81f1b952	VFXEditor/Formats/TmbFormat/Entries/C093.cs	16	internal-id	-	Unknown 1			
 d367568b89	VFXEditor/Formats/TmbFormat/Entries/C093.cs	17	internal-id	-	Color 1			
@@ -5028,7 +5028,7 @@ dff789d599	VFXEditor/Formats/TmbFormat/TmbFile.cs	71	internal-id	-	TMLB
 938cf9c945	VFXEditor/Formats/TmbFormat/TmbFile.cs	120	internal-id	-	F-Curves			file-format structure name, kept in English
 a8f17d3897	VFXEditor/Formats/TmbFormat/TmbFile.cs	128	translate	P1	Parameters	!Parameters=狀態參數#Addon:9373:0	參數	
 749a078a17	VFXEditor/Formats/TmbFormat/TmbFile.cs	138	internal-id	-	Unused			file-format structure name, kept in English
-4c7368c9f8	VFXEditor/Formats/TmbFormat/TmbFile.cs	141	translate	P1	These are leftover tracks which are never actually triggered, and are only useful for research purposes			
+4c7368c9f8	VFXEditor/Formats/TmbFormat/TmbFile.cs	141	translate	P1	These are leftover tracks which are never actually triggered, and are only useful for research purposes		這些是從未實際觸發的殘留軌道，只對研究用途有幫助	
 1b54d2d995	VFXEditor/Formats/TmbFormat/TmbFile.cs	154	preserve	-	TMB_ENTRY			
 1411d05877	VFXEditor/Formats/TmbFormat/TmbFile.cs	160	preserve	-	TMB_ENTRY			
 d9d83d4d10	VFXEditor/Formats/TmbFormat/TmbFile.cs	183	translate	P1	Changes to this file are potentially detectable		變更此檔案可能會被偵測到	
@@ -5061,7 +5061,7 @@ ef2d813c8e	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcData.cs	19	internal-id	-	Unknow
 f970138efe	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcDropdown.cs	10	internal-id	-	F-Curve			
 873c1a4aab	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcDropdown.cs	14	internal-id	-	F-Curve {0}			file-format structure name, kept in English
 24c0f7cbb0	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcDropdown.cs	29	internal-id	-	Delete F-Curve			file-format structure name, kept in English
-53ebcd8ba2	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcDropdown.cs	30	translate	P1	Are you sure you want to delete this item? This change is potentially detectable, so make sure you know what you're doing.			
+53ebcd8ba2	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcDropdown.cs	30	translate	P1	Are you sure you want to delete this item? This change is potentially detectable, so make sure you know what you're doing.		確定要刪除此項目嗎？此變更可能會被偵測到，請確定你清楚自己在做什麼。	
 55024520c1	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcRow.cs	6	internal-id	-	Unknown 1			
 1269cf96b6	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcRow.cs	7	internal-id	-	Time			
 3ac1d0bf1f	VFXEditor/Formats/TmbFormat/Tmfcs/TmfcRow.cs	8	internal-id	-	Velocity			
@@ -5099,7 +5099,7 @@ ae5fed078d	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	42	preserve	-	
 1394c6f8db	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	19	internal-id	-	TMTR			
 9f02411b66	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	28	internal-id	-	Use Lua Condition	Condition=狀態#Addon:215:0;Condition=耐久度#Addon:498:0;Condition=條件#Addon:3625:0		
 a11af680cd	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	33	preserve	-				
-68afe13299	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	73	translate	P1	"The current value of Lua variables can be found in the ""Lua Variables"" tab of File > Tools"	Current Value=現在值#Addon:14167:0;Tools=其他#Addon:14286:0		
+68afe13299	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	73	translate	P1	"The current value of Lua variables can be found in the ""Lua Variables"" tab of File > Tools"	!Current Value=現在值#Addon:14167:0;!Tools=其他#Addon:14286:0	Lua 變數的目前值可在「檔案 > 工具」的「Lua 變數」分頁中查看	
 7a3ece2494	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	77	internal-id	-	Lua			
 57924c6ab1	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	87	internal-id	-	LUA			
 9c6ebf3b23	VFXEditor/Formats/TmbFormat/Track/Tmtr.cs	90	translate	P1	New		新增	
@@ -5414,7 +5414,7 @@ acc5bcb251	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	66	internal-id	
 8c990c1fcd	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	71	internal-id	-	Alpha			
 b45db08cb7	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	72	internal-id	-	Clip Count	clip=卡 GCD#glossary		
 28e233eb04	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	74	internal-id	-	Timeline			
-871197c34e	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	89	translate	P1	Type			
+871197c34e	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	89	internal-id	-	Type			
 1accb50966	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	112	internal-id	-	Parent			file-format structure name, kept in English
 abeb71c2dd	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	117	internal-id	-	Next Sibling			file-format structure name, kept in English
 392efb02fe	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	122	internal-id	-	Previous Sibling			file-format structure name, kept in English
@@ -5434,10 +5434,10 @@ aaa8207ba0	VFXEditor/Formats/UldFormat/Component/Node/UldNode.cs	294	internal-id
 11bed53e2a	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	44	internal-id	-	Ignore Input			
 e167b8ab9b	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	45	internal-id	-	Drag Arrow			
 8da02234ec	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	46	internal-id	-	Drop Arrow			
-ca0a03bfff	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	55	translate	P1	Type			
+ca0a03bfff	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	55	internal-id	-	Type			
 af60a9f80a	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	57	internal-id	-	Node	node=採集點#glossary		file-format structure name, kept in English
 de2f60d9d1	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	75	log	-	Unknown component type {0} / {1} @ {2:X8}			
-83544c7e82	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	155	translate	P1	Nodes referencing this component: {0}			
+83544c7e82	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	155	translate	P1	Nodes referencing this component: {0}		參照此元件的節點：{0}	
 4ef2b5405d	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	158	internal-id	-	Tabs			
 23ebed1cb3	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	167	translate	P1	Parameters	!Parameters=狀態參數#Addon:9373:0	參數	
 34910ff894	VFXEditor/Formats/UldFormat/Component/UldComponent.cs	170	internal-id	-	Parameters			
@@ -5480,7 +5480,7 @@ dd93ab75c9	VFXEditor/Formats/UldFormat/Texture/UldTexture.cs	69	preserve	-	_hr1
 f73c562448	VFXEditor/Formats/UldFormat/Timeline/Frames/UldFrame.cs	17	internal-id	-	Key Group			file-format structure name, kept in English
 e28372f7fa	VFXEditor/Formats/UldFormat/Timeline/Frames/UldFrame.cs	17	preserve	-	{0}			
 7f3d7f11c5	VFXEditor/Formats/UldFormat/Timeline/Frames/UldKeyGroup.cs	52	internal-id	-	Usage			
-640e7ffa82	VFXEditor/Formats/UldFormat/Timeline/Frames/UldKeyGroup.cs	59	translate	P1	Type			
+640e7ffa82	VFXEditor/Formats/UldFormat/Timeline/Frames/UldKeyGroup.cs	59	internal-id	-	Type			
 1c0084d4dd	VFXEditor/Formats/UldFormat/Timeline/Frames/UldKeyGroup.cs	60	internal-id	-	Keyframe			file-format structure name, kept in English
 204562adc4	VFXEditor/Formats/UldFormat/Timeline/Frames/UldKeyframe.cs	10	internal-id	-	Time			
 2d222a0df9	VFXEditor/Formats/UldFormat/Timeline/Frames/UldKeyframe.cs	11	internal-id	-	Interpolation			
@@ -5690,7 +5690,7 @@ f6667f3799	VFXEditor/Interop/ResourceLoader.Vfx.cs	51	log	-	New Static: {0} {1:X
 deae009ce5	VFXEditor/Interop/ResourceLoader.Vfx.cs	65	log	-	New Actor: {0} {1:X8}			
 78511baddb	VFXEditor/Interop/ResourceLoader.Vfx.cs	78	log	-	Trigger {0} on {1:X8}, timeline: {2:X8}			
 4d27e9c36b	VFXEditor/Interop/Structs/Vfx/StaticVfx.cs	8	preserve	-	Client.System.Scheduler.Instance.VfxObject			
-a896ddae82	VFXEditor/Library/Components/LibraryFolder.cs	50	translate	P1	Child			
+a896ddae82	VFXEditor/Library/Components/LibraryFolder.cs	50	internal-id	-	Child			
 5097145b7d	VFXEditor/Library/Components/LibraryFolder.cs	55	internal-id	-				
 84b096eb50	VFXEditor/Library/Components/LibraryFolder.cs	86	preserve	-	EndChild			
 c2bb7c6fc6	VFXEditor/Library/Components/LibraryFolder.cs	111	internal-id	-	Popup			
@@ -5755,7 +5755,7 @@ f36b665b23	VFXEditor/Library/Texture/TextureRoot.cs	49	translate	P1	No textures 
 045fb4d607	VFXEditor/Parsing/Color/ParsedSheetColor.cs	31	translate	P1	[NONE]		[無]	
 9ba3ee1c51	VFXEditor/Parsing/Color/ParsedSheetColor.cs	33	internal-id	-				
 7a9a41b8b1	VFXEditor/Parsing/Color/ParsedSheetColor.cs	40	preserve	-	----{0}----			
-bb9f163b4b	VFXEditor/Parsing/Enums/ParsedEnum.cs	40	translate	P1	[UNKNOWN - {0}]			
+bb9f163b4b	VFXEditor/Parsing/Enums/ParsedEnum.cs	40	translate	P1	[UNKNOWN - {0}]		[未知 - {0}]	
 088ae4bcae	VFXEditor/Parsing/Flag/ParsedFlag.cs	55	preserve	-	{0}			
 9970db8844	VFXEditor/Parsing/Flag/ParsedFlag.cs	55	parser	-	_			
 0c0d2cf2f5	VFXEditor/Parsing/Flag/ParsedFlag.cs	55	parser	-	 			
@@ -5771,9 +5771,9 @@ bb9f163b4b	VFXEditor/Parsing/Enums/ParsedEnum.cs	40	translate	P1	[UNKNOWN - {0}]
 124627b01f	VFXEditor/Parsing/Int/ParsedFnvHash.cs	59	preserve	-	0x{0:X8}			
 cd2bb38842	VFXEditor/Parsing/Int/ParsedFnvHash.cs	64	preserve	-	0x{0:X8}			
 60c6135fb7	VFXEditor/Parsing/Int/ParsedIntSelect.cs	35	internal-id	-				
-eeaecdba2b	VFXEditor/Parsing/Int/ParsedIntSelect.cs	35	translate	P1	[NONE]: {0}			
-7f117e4aaa	VFXEditor/Parsing/Int/ParsedIntSelect.cs	37	translate	P1	[NONE]: {0}			
-8da78661e3	VFXEditor/Parsing/Int/ParsedUIntPicker.cs	27	translate	P1	[NONE] 0x{0:X8}			
+eeaecdba2b	VFXEditor/Parsing/Int/ParsedIntSelect.cs	35	translate	P1	[NONE]: {0}		[無]：{0}	
+7f117e4aaa	VFXEditor/Parsing/Int/ParsedIntSelect.cs	37	translate	P1	[NONE]: {0}		[無]：{0}	
+8da78661e3	VFXEditor/Parsing/Int/ParsedUIntPicker.cs	27	translate	P1	[NONE] 0x{0:X8}		[無] 0x{0:X8}	
 060ba809f8	VFXEditor/Parsing/ParsedSimpleBase.cs	9	parser	-	##			
 ba557ab4e0	VFXEditor/Parsing/Sheets/ParsedWeaponTimeline.cs	8	preserve	-				
 1a227bd5be	VFXEditor/Parsing/Sheets/ParsedWeaponTimeline.cs	29	internal-id	-				
@@ -6049,41 +6049,41 @@ e7b1c43bed	VFXEditor/Select/SelectDataUtils.cs	11	preserve	-	common_vfx
 520e3b8307	VFXEditor/Select/SelectDataUtils.cs	17	preserve	-	common_pap			
 1efe231843	VFXEditor/Select/SelectDataUtils.cs	19	parser	-	\\u0000([a-zA-Z0-9\\/_]*?)\\.avfx			
 724c8bb611	VFXEditor/Select/SelectDataUtils.cs	23	parser	-	\\u0000([a-zA-Z0-9\\/_]*?)\\.scd			
-00deba4f7c	VFXEditor/Select/SelectDataUtils.cs	30	translate	P1	Midlander M	Midlander=中原之民#Tribe:1:0		
+00deba4f7c	VFXEditor/Select/SelectDataUtils.cs	30	translate	P1	Midlander M	Midlander=中原之民#Tribe:1:0	中原之民 男	
 b3fa158d10	VFXEditor/Select/SelectDataUtils.cs	30	preserve	-	c0101			
-cfe96b64b1	VFXEditor/Select/SelectDataUtils.cs	31	translate	P1	Midlander F	Midlander=中原之民#Tribe:1:0		
+cfe96b64b1	VFXEditor/Select/SelectDataUtils.cs	31	translate	P1	Midlander F	Midlander=中原之民#Tribe:1:0	中原之民 女	
 cde16a9002	VFXEditor/Select/SelectDataUtils.cs	31	preserve	-	c0201			
-301f30dea1	VFXEditor/Select/SelectDataUtils.cs	32	translate	P1	Highlander M	Highlander=高地之民#Tribe:2:0		
+301f30dea1	VFXEditor/Select/SelectDataUtils.cs	32	translate	P1	Highlander M	Highlander=高地之民#Tribe:2:0	高地之民 男	
 7839de4863	VFXEditor/Select/SelectDataUtils.cs	32	preserve	-	c0301			
-6c7834c5da	VFXEditor/Select/SelectDataUtils.cs	33	translate	P1	Highlander F	Highlander=高地之民#Tribe:2:0		
+6c7834c5da	VFXEditor/Select/SelectDataUtils.cs	33	translate	P1	Highlander F	Highlander=高地之民#Tribe:2:0	高地之民 女	
 26fb987d5a	VFXEditor/Select/SelectDataUtils.cs	33	preserve	-	c0401			
-28d7b00bf2	VFXEditor/Select/SelectDataUtils.cs	34	translate	P1	Elezen M	Elezen=精靈族#Race:2:0		
+28d7b00bf2	VFXEditor/Select/SelectDataUtils.cs	34	translate	P1	Elezen M	Elezen=精靈族#Race:2:0	精靈族 男	
 27a6ce96f8	VFXEditor/Select/SelectDataUtils.cs	34	preserve	-	c0501			
-4fa3ca0f55	VFXEditor/Select/SelectDataUtils.cs	35	translate	P1	Elezen F	Elezen=精靈族#Race:2:0		
+4fa3ca0f55	VFXEditor/Select/SelectDataUtils.cs	35	translate	P1	Elezen F	Elezen=精靈族#Race:2:0	精靈族 女	
 ed0aa94012	VFXEditor/Select/SelectDataUtils.cs	35	preserve	-	c0601			
-faad14593f	VFXEditor/Select/SelectDataUtils.cs	36	translate	P1	Miqo'te M	Miqo'te=貓魅族#Race:4:0		
+faad14593f	VFXEditor/Select/SelectDataUtils.cs	36	translate	P1	Miqo'te M	Miqo'te=貓魅族#Race:4:0	貓魅族 男	
 0170038c30	VFXEditor/Select/SelectDataUtils.cs	36	preserve	-	c0701			
-a9b0fb631c	VFXEditor/Select/SelectDataUtils.cs	37	translate	P1	Miqo'te F	Miqo'te=貓魅族#Race:4:0		
+a9b0fb631c	VFXEditor/Select/SelectDataUtils.cs	37	translate	P1	Miqo'te F	Miqo'te=貓魅族#Race:4:0	貓魅族 女	
 273859266f	VFXEditor/Select/SelectDataUtils.cs	37	preserve	-	c0801			
-751d8cfa0e	VFXEditor/Select/SelectDataUtils.cs	38	translate	P1	Roegadyn M	Roegadyn=魯加族#Race:5:0		
+751d8cfa0e	VFXEditor/Select/SelectDataUtils.cs	38	translate	P1	Roegadyn M	Roegadyn=魯加族#Race:5:0	魯加族 男	
 c251f99edd	VFXEditor/Select/SelectDataUtils.cs	38	preserve	-	c0901			
-aae55004d1	VFXEditor/Select/SelectDataUtils.cs	39	translate	P1	Roegadyn F	Roegadyn=魯加族#Race:5:0		
+aae55004d1	VFXEditor/Select/SelectDataUtils.cs	39	translate	P1	Roegadyn F	Roegadyn=魯加族#Race:5:0	魯加族 女	
 e06bff5350	VFXEditor/Select/SelectDataUtils.cs	39	preserve	-	c1001			
-c2c6d52362	VFXEditor/Select/SelectDataUtils.cs	40	translate	P1	Lalafell M	Lalafell=拉拉菲爾族#Race:3:0		
+c2c6d52362	VFXEditor/Select/SelectDataUtils.cs	40	translate	P1	Lalafell M	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族 男	
 84d8da891a	VFXEditor/Select/SelectDataUtils.cs	40	preserve	-	c1101			
-155ee1396c	VFXEditor/Select/SelectDataUtils.cs	41	translate	P1	Lalafell F	Lalafell=拉拉菲爾族#Race:3:0		
+155ee1396c	VFXEditor/Select/SelectDataUtils.cs	41	translate	P1	Lalafell F	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族 女	
 514ea7ceee	VFXEditor/Select/SelectDataUtils.cs	41	preserve	-	c1201			
-a96defb9db	VFXEditor/Select/SelectDataUtils.cs	42	translate	P1	Au Ra M	Au Ra=敖龍族#Race:6:0		
+a96defb9db	VFXEditor/Select/SelectDataUtils.cs	42	translate	P1	Au Ra M	Au Ra=敖龍族#Race:6:0	敖龍族 男	
 7ade6c40e1	VFXEditor/Select/SelectDataUtils.cs	42	preserve	-	c1301			
-2371055873	VFXEditor/Select/SelectDataUtils.cs	43	translate	P1	Au Ra F	Au Ra=敖龍族#Race:6:0		
+2371055873	VFXEditor/Select/SelectDataUtils.cs	43	translate	P1	Au Ra F	Au Ra=敖龍族#Race:6:0	敖龍族 女	
 c4d0a4a94a	VFXEditor/Select/SelectDataUtils.cs	43	preserve	-	c1401			
-3f32e27706	VFXEditor/Select/SelectDataUtils.cs	44	translate	P1	Hrothgar M	Hrothgar=硌獅族#Race:7:0		
+3f32e27706	VFXEditor/Select/SelectDataUtils.cs	44	translate	P1	Hrothgar M	Hrothgar=硌獅族#Race:7:0	硌獅族 男	
 605a13ce10	VFXEditor/Select/SelectDataUtils.cs	44	preserve	-	c1501			
-b33e45bd1f	VFXEditor/Select/SelectDataUtils.cs	45	translate	P1	Hrothgar F	Hrothgar=硌獅族#Race:7:0		
+b33e45bd1f	VFXEditor/Select/SelectDataUtils.cs	45	translate	P1	Hrothgar F	Hrothgar=硌獅族#Race:7:0	硌獅族 女	
 04159b1c72	VFXEditor/Select/SelectDataUtils.cs	45	preserve	-	c1601			
-408c866dd3	VFXEditor/Select/SelectDataUtils.cs	46	translate	P1	Viera M	Viera=維艾拉族#Race:8:0		
+408c866dd3	VFXEditor/Select/SelectDataUtils.cs	46	translate	P1	Viera M	Viera=維艾拉族#Race:8:0	維艾拉族 男	
 184271a0b9	VFXEditor/Select/SelectDataUtils.cs	46	preserve	-	c1701			
-4d2813c52f	VFXEditor/Select/SelectDataUtils.cs	47	translate	P1	Viera F	Viera=維艾拉族#Race:8:0		
+4d2813c52f	VFXEditor/Select/SelectDataUtils.cs	47	translate	P1	Viera F	Viera=維艾拉族#Race:8:0	維艾拉族 女	
 1fa5b056c1	VFXEditor/Select/SelectDataUtils.cs	47	preserve	-	c1801			
 2341a012e4	VFXEditor/Select/SelectDataUtils.cs	51	internal-id	-	Warrior	Warrior=戰士#ClassJob:21:0		
 028e8ca2f2	VFXEditor/Select/SelectDataUtils.cs	51	preserve	-	bt_2ax_emp			
@@ -6220,7 +6220,7 @@ cc194659cf	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	51	internal-id	-	{0}/{1
 9f6f7e6d48	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	51	preserve	-				
 fad3b70f75	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	52	preserve	-				
 073d95bb97	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	30	parser	-	normal_hit			
-5a62dfc6a1	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	31	translate	P1	{0} (Target)			
+5a62dfc6a1	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	31	translate	P1	{0} (Target)		{0}（目標）	
 e88b472b47	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	7	internal-id	-	Action-Pap			
 b95c6cc5e5	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	21	internal-id	-	Start			
 74717a5e94	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	22	internal-id	-	End			
@@ -6312,27 +6312,27 @@ ee56ad68c7	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	72	preserve	-	{0}
 ba0ec4be59	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	34	internal-id	-	resident/idle			
 e272993735	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	35	internal-id	-	resident/move_a			
 a6967571f7	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	36	internal-id	-	resident/move_b			
-7015a7ccfd	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	37	translate	P1	Idle			
-39f5a85330	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	38	translate	P1	Move A			
-e3419f9a79	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	39	translate	P1	Move B			
+7015a7ccfd	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	37	translate	P1	Idle		待機	
+39f5a85330	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	38	translate	P1	Move A		移動 A	
+e3419f9a79	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	39	translate	P1	Move B		移動 B	
 fd63892b11	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	43	preserve	-				
 0d4bec301e	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	44	preserve	-				
-41cbc4cb24	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	46	translate	P1	Pose {0}	pose=姿勢#glossary		
+41cbc4cb24	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	46	translate	P1	Pose {0}	pose=姿勢#glossary	姿勢 {0}	
 e0542e758c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	47	internal-id	-	Start			
 9b3c80dbc4	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	48	internal-id	-	Loop			
 667e7660cc	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	55	preserve	-	j_			
 bde4724f16	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	56	preserve	-	j_			
-083f304858	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	58	translate	P1	Ground Sit Pose {0}	pose=姿勢#glossary		
+083f304858	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	58	translate	P1	Ground Sit Pose {0}	pose=姿勢#glossary	坐地姿勢 {0}	
 338616dbfe	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	59	internal-id	-	Start			
 e440506d9a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	60	internal-id	-	Loop			
 5c2cb340d0	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	67	preserve	-	s_			
 2cb497e7e2	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	68	preserve	-	s_			
-01d64e6932	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	70	translate	P1	Chair Sit Pose {0}	pose=姿勢#glossary		
+01d64e6932	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	70	translate	P1	Chair Sit Pose {0}	pose=姿勢#glossary	坐椅姿勢 {0}	
 f28ab2120c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	71	internal-id	-	Start			
 e544a2275a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	72	internal-id	-	Loop			
 7be45d49ed	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	79	preserve	-	onm_			
 1e5baae807	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	80	preserve	-	onm_			
-8cbc862094	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	82	translate	P1	Fashion Accessory Pose {0}	Fashion Accessory=時尚配件#Addon:13675:0;pose=姿勢#glossary		
+8cbc862094	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	82	translate	P1	Fashion Accessory Pose {0}	Fashion Accessory=時尚配件#Addon:13675:0;pose=姿勢#glossary	時尚配件姿勢 {0}	
 ba67450496	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	83	internal-id	-	Start			
 0278c59445	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	84	internal-id	-	Loop			
 0cdfff3313	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	89	internal-id	-	emote/jmn			
@@ -6340,7 +6340,7 @@ ba67450496	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	83	internal-id	-	S
 0d205c39c2	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	91	internal-id	-	emote/sit			
 d8db1191cd	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	92	internal-id	-	event_base/event_base_chair_start			
 d9b0366c50	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	95	internal-id	-	chara/human/{0}/animation/f{1:D4}/resident/face.pap			
-0d75c0a6fb	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	97	translate	P1	Face {0}			
+0d75c0a6fb	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	97	translate	P1	Face {0}	Face=臉部#Lobby:238:3	臉部 {0}	
 7ddd6fcf61	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	117	internal-id	-	Tabs			
 8c326d564c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	120	translate	P1	General		一般	
 cb2b87f4ad	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	124	translate	P1	Poses		姿勢	
@@ -6358,7 +6358,7 @@ e0ec28fc41	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	35	internal-i
 af02e11012	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	35	internal-id	-	Face			
 2429edba11	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	36	internal-id	-	hair			
 d574855b0b	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	36	internal-id	-	Hair			
-53c89ab5f8	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	43	translate	P1	{0} Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0		
+53c89ab5f8	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	43	translate	P1	{0} Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	{0} 身體	
 2511e55aa3	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	49	internal-id	-	Tabs			
 752ce7d5e4	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	52	translate	P1	Hair	Hairstyle=髮型#Lobby:234:3	髮型	
 d1395e9ce5	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	57	translate	P1	Face	Face=臉部#Lobby:238:3	臉部	
@@ -6377,7 +6377,7 @@ eb5a41b697	VFXEditor/Select/Tabs/Common/CommonTabPap.cs	14	parser	-	/animation/
 deae622312	VFXEditor/Select/Tabs/Common/CommonTabPap.cs	14	parser	-				
 3d51028cfa	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	3	internal-id	-	Common-Pbd	Common=共通#Addon:3662:0		
 58236b7d36	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	8	internal-id	-	chara/xls/boneDeformer/human.pbd			
-aad931f760	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	8	translate	P1	Human			
+aad931f760	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	8	translate	P1	Human		人類	
 fbaaf5b649	VFXEditor/Select/Tabs/Common/CommonTabShader.cs	19	parser	-				
 8b03150c68	VFXEditor/Select/Tabs/Common/CommonTabShader.cs	19	parser	-	shader/			
 b3666c4e09	VFXEditor/Select/Tabs/Common/CommonTabShader.cs	19	parser	-				
@@ -6396,37 +6396,37 @@ c790ff86f3	VFXEditor/Select/Tabs/Common/CommonTabUld.cs	13	parser	-	.uld
 f3e410ab85	VFXEditor/Select/Tabs/Common/CommonTabUld.cs	13	parser	-				
 7c64c05159	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	7	internal-id	-	Common-Vfx	Common=共通#Addon:3662:0		
 c2955d810b	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	13	internal-id	-	vfx/action/ab_swd_abl020/eff/abi_swd020c1t.avfx			
-27fa907a8f	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	13	translate	P1	Passage of Arms	Passage of Arms=武裝戍衛#Action:7385:0		
+27fa907a8f	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	13	translate	P1	Passage of Arms	Passage of Arms=武裝戍衛#Action:7385:0	武裝戍衛	
 5b235ee45b	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	14	internal-id	-	vfx/action/ab_2gn026/eff/ab_2gn026c0c.avfx			
-058d14985a	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	14	translate	P1	Flamethrower			
+058d14985a	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	14	translate	P1	Flamethrower	Flamethrower=火焰噴射器#Action:7418:0	火焰噴射器	
 5003f36804	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	15	internal-id	-	vfx/action/ab_2kt008/eff/ab_2kt008c1t.avfx			
-7bf6d7da94	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	15	translate	P1	Meditate			
+7bf6d7da94	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	15	translate	P1	Meditate	Meditate=默想#Action:7497:0	默想	
 305f258f22	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	16	internal-id	-	vfx/aoz/mgc_rod084/eff/mgc_rod084c0d1.avfx			
-3f20f80dc6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	16	translate	P1	Chelonian Gate	Chelonian Gate=玄結界#Action:23273:0		
+3f20f80dc6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	16	translate	P1	Chelonian Gate	Chelonian Gate=玄結界#Action:23273:0	玄結界	
 9e0663c37c	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	17	internal-id	-	vfx/common/eff/2sw_dd_field01s.avfx			
-d2b5d1f20d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	17	translate	P1	Salted Earth	Salted Earth=腐穢大地#Action:3639:0		
+d2b5d1f20d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	17	translate	P1	Salted Earth	Salted Earth=腐穢大地#Action:3639:0	腐穢大地	
 8eccab2d04	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	18	internal-id	-	vfx/common/eff/mgc_dg05d1d0t.avfx			
-6a8a7fddd3	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	18	translate	P1	Doton			
+6a8a7fddd3	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	18	translate	P1	Doton	Doton=土遁之術#Action:2270:0	土遁之術	
 37966a23be	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	19	internal-id	-	vfx/common/eff/ab_dgr025c1t.avfx			
-a5e096cc34	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	19	translate	P1	Ten Chi Jin	Ten Chi Jin=天地人#Action:7403:0		
+a5e096cc34	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	19	translate	P1	Ten Chi Jin	Ten Chi Jin=天地人#Action:7403:0	天地人	
 3e3ec899ef	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	20	internal-id	-	vfx/action/ab_clw_abl026/eff/ab_clw026c0t.avfx			
-292048b2be	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	20	translate	P1	Anatman			
+292048b2be	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	20	translate	P1	Anatman	Anatman=無我#Action:16475:0	無我	
 7e323a42ba	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	21	internal-id	-	vfx/monster/m7103/eff/m7103sp_01c0h.avfx			
-12424880d6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	21	translate	P1	Stellar Explosion	Stellar Explosion=星體爆炸#Action:7441:0		
+12424880d6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	21	translate	P1	Stellar Explosion	Stellar Explosion=星體爆炸#Action:7441:0	星體爆炸	
 2dfe52cb26	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	22	internal-id	-	chara/monster/m7103/obj/body/b0001/vfx/eff/vm0001.avfx			
-c72beac634	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	22	translate	P1	Earthly Star	Earthly Star=地星#Action:7439:0		
+c72beac634	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	22	translate	P1	Earthly Star	Earthly Star=地星#Action:7439:0	地星	
 87dd13b365	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	23	internal-id	-	vfx/common/eff/abi_bari1c0h.avfx			
-48e4788515	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	23	translate	P1	Collective Unconscious	Collective Unconscious=命運之輪#Action:3613:0		
+48e4788515	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	23	translate	P1	Collective Unconscious	Collective Unconscious=命運之輪#Action:3613:0	命運之輪	
 7b0319e067	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	24	internal-id	-	vfx/common/eff/abi_cnj022g.avfx			
-ce8730df4c	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	24	translate	P1	Asylum			
+ce8730df4c	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	24	translate	P1	Asylum	Asylum=庇護所#Action:3569:0	庇護所	
 a8a14a5c32	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	25	internal-id	-	vfx/common/eff/abi_swl053g.avfx			
-f53697e80d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	25	translate	P1	Sacred Soil	Sacred Soil=野戰治療陣#Action:188:0		
+f53697e80d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	25	translate	P1	Sacred Soil	Sacred Soil=野戰治療陣#Action:188:0	野戰治療陣	
 694c2ab731	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	26	internal-id	-	vfx/common/eff/m7004sp_05d0t.avfx			
-d6e860ed85	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	26	translate	P1	Earthen Fury	Earthen Fury=大地之怒#Action:652:0		
+d6e860ed85	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	26	translate	P1	Earthen Fury	Earthen Fury=大地之怒#Action:652:0	大地之怒	
 cdb800b0a9	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	27	internal-id	-	vfx/common/eff/m7005sp_32d0t.avfx			
-fe9fe40c86	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	27	translate	P1	Slipstream			
+fe9fe40c86	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	27	translate	P1	Slipstream	Slipstream=螺旋氣流#Action:659:0	螺旋氣流	
 e6a60776a3	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	28	internal-id	-	vfx/common/eff/ab_chk012c0c.avfx			
-c5de0b7ab1	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	28	translate	P1	Improvisation			
+c5de0b7ab1	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	28	translate	P1	Improvisation	Improvisation=即興表演#Action:16014:0	即興表演	
 26d8f58663	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	32	internal-id	-	vfx/common/eff/{0}.avfx			
 df48253a3a	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	36	parser	-	bgcommon/			
 4ffeff4796	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	36	parser	-				
@@ -6469,7 +6469,7 @@ ed4bfd1919	VFXEditor/Select/Tabs/Emotes/EmoteTab.cs	6	internal-id	-	Emote	Emote=
 aa4496e910	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	30	internal-id	-	bt_common/{0}.pap			
 38bd017f7e	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	37	internal-id	-	{0}/{1}.pap			
 1a49b407e8	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	46	internal-id	-	chara/human/{0}/animation/f{1:D4}/nonresident/{2}.pap			
-0a73daeaf9	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	48	translate	P1	Face {0}			
+0a73daeaf9	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	48	translate	P1	Face {0}	Face=臉部#Lobby:238:3	臉部 {0}	
 d918c79b6c	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	60	internal-id	-	Tabs			
 a3d74e83fe	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	68	internal-id	-	Child			
 5c9a16c748	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	70	preserve	-	{0} {1}			
@@ -6552,15 +6552,15 @@ a8b64f152b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	25	preserve	-	w{0:D4}
 212023b54d	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	29	preserve	-				
 c8aecca34a	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	31	preserve	-	w{0:D4}			
 f2bdf63f8f	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	32	preserve	-	b{0:D4}			
-643715712b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	41	translate	P1	{0} (Offhand)			
+643715712b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	41	translate	P1	{0} (Offhand)		{0}（副手）	
 0974e6fd2b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	50	internal-id	-	chara/weapon/{0}/obj/body/{1}/material/v{2:D4}/mt_{3}{4}_{5}.mtrl			
 88d82e2ccf	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	53	internal-id	-	chara/weapon/{0}/animation/s{1:D4}/body/material.pap			
 46746fbfea	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	12	internal-id	-	Item-Mdl	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 cee30eb7d4	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	19	preserve	-				
-20b4e2f938	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	42	translate	P1	{0} (Right)			
+20b4e2f938	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	42	translate	P1	{0} (Right)		{0}（右）	
 2699077f4f	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	43	parser	-	_rir			
 58d6f942f1	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	43	parser	-	_ril			
-d8ddf9365e	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	44	translate	P1	{0} (Left)			
+d8ddf9365e	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	44	translate	P1	{0} (Left)		{0}（左）	
 9b557abf9f	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	15	internal-id	-	Item-Mtrl	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 815bd370d8	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	39	preserve	-	a			
 e8bee1121d	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	40	preserve	-	b			
@@ -6569,20 +6569,20 @@ c6b2a10e23	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	49	preserve	-	a
 5a0947fa24	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	50	preserve	-	b			
 3e4b8d3659	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	51	preserve	-	c			
 de818219b2	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	61	log	-	Error loading IMC file 			
-1d800512d9	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	68	translate	P1	Variant: {0}			
+1d800512d9	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	68	translate	P1	Variant: {0}		變體：{0}	
 1a3462ece4	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	71	preserve	-	IMC: 			
 0009d462ef	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	87	preserve	-	A			
 fa4efdb5f7	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	88	preserve	-	B			
 3dda071c3c	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	89	preserve	-	C			
 27233da971	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	8	internal-id	-	Item-Pap	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
-f5a5c0e6ba	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	17	translate	P1	Motion			
-d2fc36530b	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	29	translate	P1	Material {0}	Material=必要素材#Addon:10372:0		
+f5a5c0e6ba	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	17	translate	P1	Motion		動作	
+d2fc36530b	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	29	translate	P1	Material {0}	!Material=必要素材#Addon:10372:0	材質 {0}	
 08561a99a4	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	33	log	-	Error loading IMC file 			
 4f2a9a9b8e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	15	internal-id	-	Item-Vfx	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 b720ec698e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	31	parser	-	{0}			
 e5d6224942	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	31	parser	-	{0}			
 3ebacbba55	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	40	log	-	Error loading IMC file {0}			
-603ccf854e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	47	translate	P1	Variant: {0}			
+603ccf854e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	47	translate	P1	Variant: {0}		變體：{0}	
 02c0248f6e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	48	preserve	-	IMC: 			
 3deaf1ce76	VFXEditor/Select/Tabs/Items/ItemTabVfxAccessory.cs	3	internal-id	-	Accessory-Vfx			
 0cd26c019e	VFXEditor/Select/Tabs/Job/JobTab.cs	16	internal-id	-	Job	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		
@@ -6590,37 +6590,37 @@ e5d6224942	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	31	parser	-	{0}
 794e639ee6	VFXEditor/Select/Tabs/Job/JobTab.cs	38	internal-id	-	{0}/resident/move_a.pap			
 b77d354c10	VFXEditor/Select/Tabs/Job/JobTab.cs	39	internal-id	-	{0}/resident/move_b.pap			
 bbe675df97	VFXEditor/Select/Tabs/Job/JobTab.cs	40	internal-id	-	{0}/resident/sub.pap			
-9d19361942	VFXEditor/Select/Tabs/Job/JobTab.cs	43	translate	P1	Idle			
-ca6c50cc0e	VFXEditor/Select/Tabs/Job/JobTab.cs	44	translate	P1	Move A			
-90ba5ec7cc	VFXEditor/Select/Tabs/Job/JobTab.cs	45	translate	P1	Move B			
-d3566ca815	VFXEditor/Select/Tabs/Job/JobTab.cs	46	translate	P1	Draw Weapon	Draw Weapon=亮出武器#Emote:238:0		
+9d19361942	VFXEditor/Select/Tabs/Job/JobTab.cs	43	translate	P1	Idle		待機	
+ca6c50cc0e	VFXEditor/Select/Tabs/Job/JobTab.cs	44	translate	P1	Move A		移動 A	
+90ba5ec7cc	VFXEditor/Select/Tabs/Job/JobTab.cs	45	translate	P1	Move B		移動 B	
+d3566ca815	VFXEditor/Select/Tabs/Job/JobTab.cs	46	translate	P1	Draw Weapon	Draw Weapon=亮出武器#Emote:238:0	亮出武器	
 e62351a840	VFXEditor/Select/Tabs/Job/JobTab.cs	51	internal-id	-	{0}/emote/b_pose01_start.pap			
 6613fad6ef	VFXEditor/Select/Tabs/Job/JobTab.cs	52	internal-id	-	{0}/emote/b_pose01_loop.pap			
 486db1469f	VFXEditor/Select/Tabs/Job/JobTab.cs	56	internal-id	-	Start			
 179b43667a	VFXEditor/Select/Tabs/Job/JobTab.cs	57	internal-id	-	Loop			
 24031e8a85	VFXEditor/Select/Tabs/Job/JobTab.cs	66	internal-id	-	{0}/battle/auto_attack{1}.pap			
 ddd63603ea	VFXEditor/Select/Tabs/Job/JobTab.cs	67	internal-id	-	{0}/battle/auto_attack_shot{1}.pap			
-da993d7678	VFXEditor/Select/Tabs/Job/JobTab.cs	74	translate	P1	Auto-Attack {0}	Auto-attack=物理自動攻擊#Addon:286:0;Auto-attack=自動攻擊#Addon:9609:0		
+da993d7678	VFXEditor/Select/Tabs/Job/JobTab.cs	74	translate	P1	Auto-Attack {0}	Auto-attack=物理自動攻擊#Addon:286:0;Auto-attack=自動攻擊#Addon:9609:0	自動攻擊 {0}	
 71a84b9a4c	VFXEditor/Select/Tabs/Job/JobTab.cs	88	internal-id	-	Tabs			
 3fb172026e	VFXEditor/Select/Tabs/Job/JobTab.cs	91	translate	P1	General		一般	
 19a7a62855	VFXEditor/Select/Tabs/Job/JobTab.cs	95	translate	P1	Poses		姿勢	
 f2a33ecbcc	VFXEditor/Select/Tabs/Job/JobTab.cs	99	translate	P1	Auto-Attack	Auto-attack=物理自動攻擊#Addon:286:0;Auto-attack=自動攻擊#Addon:9609:0	自動攻擊	
 56e8b058f2	VFXEditor/Select/Tabs/JournalCutscene/JournalCutsceneRow.cs	17	internal-id	-	cut/{0}.cutb			
 173ac4dc61	VFXEditor/Select/Tabs/JournalCutscene/JournalCutsceneTab.cs	9	preserve	-	JournalCutscene			
-bb57fc7514	VFXEditor/Select/Tabs/JournalCutscene/JournalCutsceneTab.cs	26	translate	P1	Cutscene {0}	cutscene=過場動畫#glossary		
+bb57fc7514	VFXEditor/Select/Tabs/JournalCutscene/JournalCutsceneTab.cs	26	translate	P1	Cutscene {0}	cutscene=過場動畫#glossary	過場動畫 {0}	
 b11797ccd7	VFXEditor/Select/Tabs/JournalCutscene/JournalCutsceneTab.cs	28	preserve	-	{0} {1}			
 9ebcd24a79	VFXEditor/Select/Tabs/Mounts/MountRow.cs	19	internal-id	-	sound/battle/mon/{0}.scd			
 0839925444	VFXEditor/Select/Tabs/Mounts/MountRow.cs	21	internal-id	-	chara/{0}/{1}/animation/a0001/bt_common/resident/mount.pap			
 33b070cc62	VFXEditor/Select/Tabs/Mounts/MountRow.cs	32	internal-id	-	mt_{0}/resident/mount.pap			
 85efcdbd1d	VFXEditor/Select/Tabs/Mounts/MountRow.cs	34	internal-id	-	mt_{0}/resident/mount0{1}.pap			
 de5882c1ed	VFXEditor/Select/Tabs/Mounts/MountTab.cs	6	internal-id	-	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
-8db544bc49	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	10	translate	P1	Seat {0}			
-84e62c211f	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	15	translate	P1	{0} Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
+8db544bc49	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	10	translate	P1	Seat {0}		座位 {0}	
+84e62c211f	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	15	translate	P1	{0} Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	{0} 坐騎	
 99c1470fc7	VFXEditor/Select/Tabs/Mounts/MountTabScd.cs	11	internal-id	-	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
 cb3cbc909b	VFXEditor/Select/Tabs/Mounts/MountTabScd.cs	12	internal-id	-	Bgm			
 ee8b1063a9	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	31	preserve	-				
 8d3db2dcef	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	35	log	-	Error loading IMC file 			
-224c615c93	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	42	translate	P1	Variant: 			
+224c615c93	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	42	translate	P1	Variant: 		變體：	
 d1135c2bf2	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	43	preserve	-	IMC: 			
 6c54428ec0	VFXEditor/Select/Tabs/Npc/NpcRow.cs	21	preserve	-	m			
 8208877fb5	VFXEditor/Select/Tabs/Npc/NpcRow.cs	21	preserve	-	d			
@@ -6649,7 +6649,7 @@ fbb044699d	VFXEditor/Select/Tabs/Npc/NpcRow.cs	47	preserve	-	e
 c51fb951aa	VFXEditor/Select/Tabs/Npc/NpcRow.cs	47	preserve	-	_			
 cf2df6cb2b	VFXEditor/Select/Tabs/Npc/NpcRow.cs	47	preserve	-	.mdl			
 d072481477	VFXEditor/Select/Tabs/Npc/NpcTab.cs	26	internal-id	-	Npc	NPC=NPC#glossary		
-efb2a546da	VFXEditor/Select/Tabs/Npc/NpcTab.cs	67	translate	P1	Variant: 			
+efb2a546da	VFXEditor/Select/Tabs/Npc/NpcTab.cs	67	translate	P1	Variant: 		變體：	
 40b9b70482	VFXEditor/Select/Tabs/Npc/NpcTabAtch.cs	8	internal-id	-	Npc-Atch	NPC=NPC#glossary		
 e590af9b6c	VFXEditor/Select/Tabs/Npc/NpcTabAtch.cs	11	internal-id	-	chara/xls/attachoffset/attachoffsetexist.waoe			
 6bf85e05cb	VFXEditor/Select/Tabs/Npc/NpcTabMdl.cs	10	preserve	-				
@@ -6668,18 +6668,18 @@ e884666a41	VFXEditor/Select/Tabs/Skeleton/SkeletonTabArmor.cs	29	preserve	-	{0}{
 8c2ecaa306	VFXEditor/Select/Tabs/Skeleton/SkeletonTabArmor.cs	31	internal-id	-	chara/human/{0}/skeleton/{1}/{2}/{3}_{4}{5}.{6}	skeleton=骨架#glossary		
 6c7285058e	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	10	internal-id	-	Skeleton-Weapon	skeleton=骨架#glossary		
 a93f06d622	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	34	preserve	-	p{0:D4}			
-d320361e09	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	36	translate	P1	Base	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0		
+d320361e09	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	36	translate	P1	Base	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0	基礎	
 5b3a1dc179	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	36	internal-id	-	chara/weapon/{0}/skeleton/base/b0001/{1}_{2}b0001.{3}	skeleton=骨架#glossary		
-853ffcffe4	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	37	translate	P1	Part			
+853ffcffe4	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	37	translate	P1	Part		部件	
 a9caa83b82	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	37	internal-id	-	chara/weapon/{0}/skeleton/parts/{1}/{2}_{3}{4}.{5}	skeleton=骨架#glossary		
 c5e4178840	VFXEditor/Select/Tabs/Statuses/StatusRow.cs	31	preserve	-				
 3084596a3e	VFXEditor/Select/Tabs/Statuses/StatusRow.cs	31	internal-id	-	vfx/common/eff/{0}.avfx			
 ceb770abe2	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	7	internal-id	-	Status-Tex			
 f88412bf69	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	23	internal-id	-	Icon			
-ea136577f8	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	25	translate	P1	HD Icon			
+ea136577f8	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	25	translate	P1	HD Icon		高畫質圖示	
 c0ab442f45	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	7	internal-id	-	Status-Vfx			
 4f680e5a71	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	23	internal-id	-	Hit			
-4799ed306e	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	27	translate	P1	Loop {0}			
+4799ed306e	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	27	translate	P1	Loop {0}		循環 {0}	
 321df4c86e	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	7	internal-id	-	Au Ra	Au Ra=敖龍族#Race:6:0		
 fe9620fadd	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	7	internal-id	-	aur			
 a25d5e00b6	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	8	internal-id	-	Elezen	Elezen=精靈族#Race:2:0		
@@ -6734,7 +6734,7 @@ bbcd7354f2	VFXEditor/Ui/Assignable/AssignableData.cs	25	internal-id	-
 2a25d35047	VFXEditor/Ui/Components/CollapsingHeaders.cs	27	preserve	-	{0} {1}			
 ddd6c572a6	VFXEditor/Ui/Components/CollapsingHeaders.cs	28	preserve	-	{0}			
 c08e7312d9	VFXEditor/Ui/Components/CollapsingHeaders.cs	32	translate	P1	Delete		刪除	
-dd77be9b6f	VFXEditor/Ui/Components/CollapsingHeaders.cs	41	translate	P1	+ New			
+dd77be9b6f	VFXEditor/Ui/Components/CollapsingHeaders.cs	41	translate	P1	+ New		+ 新增	
 442450af29	VFXEditor/Ui/Components/CommandListView.cs	52	translate	P1	New		新增	
 bef9c54ce8	VFXEditor/Ui/Components/Dropdowns/CommandDropdown.cs	20	preserve	-	{0} {1}			
 8973a24026	VFXEditor/Ui/Components/Dropdowns/Dropdown.cs	58	translate	P1	Select an item...	!Select an Item=選擇道具#Addon:1818:0	請選擇項目……	
@@ -6788,7 +6788,7 @@ d236d60c36	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	38	translate	P1	Single	
 b468a6b2e0	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	28	translate	P1	Default		預設	
 617706117f	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	32	translate	P1	Priority		優先度	
 985854b7f9	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	46	preserve	-	{0}/{1}			
-b66c825b6a	VFXEditor/Ui/Export/Penumbra/PenumbraOptionSplitView.cs	6	translate	P1	Option			
+b66c825b6a	VFXEditor/Ui/Export/Penumbra/PenumbraOptionSplitView.cs	6	internal-id	-	Option			
 9cdd5c3e77	VFXEditor/Ui/Export/PenumbraDialog.cs	22	preserve	-				
 36222a5ee2	VFXEditor/Ui/Export/PenumbraDialog.cs	23	preserve	-				
 5ce21bfbc0	VFXEditor/Ui/Export/PenumbraDialog.cs	36	internal-id	-	Single			
@@ -6867,12 +6867,12 @@ c4e94aa999	VFXEditor/Ui/Tools/LoadedTab.cs	133	preserve	-
 35546b99b3	VFXEditor/Ui/Tools/LuaTab.cs	16	internal-id	-	Lua			
 7681ef761a	VFXEditor/Ui/Tools/LuaTab.cs	22	preserve	-				
 289467a292	VFXEditor/Ui/Tools/LuaTab.cs	34	translate	P1	[NONE]		[無]	
-697d17a4e0	VFXEditor/Ui/Tools/LuaTab.cs	44	translate	P1	Pools: 0x{0:X8}			
+697d17a4e0	VFXEditor/Ui/Tools/LuaTab.cs	44	translate	P1	Pools: 0x{0:X8}		池：0x{0:X8}	
 ed8484c580	VFXEditor/Ui/Tools/LuaTab.cs	45	preserve	-	{0:X8}			
-c7f1ce9443	VFXEditor/Ui/Tools/LuaTab.cs	48	translate	P1	Dynamic: 0x{0:X8}			
+c7f1ce9443	VFXEditor/Ui/Tools/LuaTab.cs	48	translate	P1	Dynamic: 0x{0:X8}		動態：0x{0:X8}	
 61bd86517c	VFXEditor/Ui/Tools/LuaTab.cs	49	preserve	-	{0:X8}			
 ac6b04372a	VFXEditor/Ui/Tools/LuaTab.cs	53	internal-id	-	Tabs			
-8beca05170	VFXEditor/Ui/Tools/LuaTab.cs	57	translate	P1	Pool {0}			
+8beca05170	VFXEditor/Ui/Tools/LuaTab.cs	57	translate	P1	Pool {0}		池 {0}	
 7e9614f1f7	VFXEditor/Ui/Tools/LuaTab.cs	63	internal-id	-				
 11aaa3af00	VFXEditor/Ui/Tools/LuaTab.cs	75	preserve	-	{0}			
 7ed253467e	VFXEditor/Ui/Tools/LuaTab.cs	84	preserve	-	[0x{0:X4}]			
@@ -6937,7 +6937,7 @@ d6e8c03bb7	VFXEditor/Utils/FileUtils.cs	105	log	-	Files do not match at 0x{0:X8}
 208053399a	VFXEditor/Utils/Gltf/ExcludedBonesConfiguration.cs	11	internal-id	-	New Exclude List			
 d25a05bfdb	VFXEditor/Utils/Gltf/ExcludedBonesConfiguration.cs	36	preserve	-				
 b55241f87f	VFXEditor/Utils/Gltf/ExcludedBonesConfiguration.cs	39	internal-id	-				
-34577a58b5	VFXEditor/Utils/Gltf/ExcludedBonesConfiguration.cs	39	translate	P1	Bone Name	bone=骨骼#glossary		
+34577a58b5	VFXEditor/Utils/Gltf/ExcludedBonesConfiguration.cs	39	translate	P1	Bone Name	bone=骨骼#glossary	骨骼名稱	
 4f5fa0ef11	VFXEditor/Utils/Gltf/GltfAnimation.cs	64	internal-id	-	Armature			
 f7f5175533	VFXEditor/Utils/Gltf/GltfAnimation.cs	92	log	-	Skipping unanimated node {0} in animation {1}			
 d32da59493	VFXEditor/Utils/Gltf/GltfAnimation.cs	105	log	-	Saved GLTF to: {0}			
@@ -7017,7 +7017,7 @@ f686a2e61b	VFXEditor/Utils/UiUtils.cs	167	translate	P1	Verified		已驗證
 04dca9ff92	VFXEditor/Utils/UiUtils.cs	170	translate	P1	Workspace		工作區	
 3e8dc27e5a	VFXEditor/Utils/UiUtils.cs	171	translate	P1	Unknown		未知	
 23b4e52a63	VFXEditor/Utils/UiUtils.cs	172	translate	P1	Unsupported		不支援	
-4a91c9f51f	VFXEditor/Utils/UiUtils.cs	173	translate	P1	[OTHER]			
+4a91c9f51f	VFXEditor/Utils/UiUtils.cs	173	translate	P1	[OTHER]		[其他]	
 d714034e5a	VFXEditor/Utils/UiUtils.cs	183	translate	P1	Verification is not supported for this file or file type		此檔案或檔案類型不支援驗證	
 1162224ede	VFXEditor/Utils/UiUtils.cs	189	preserve	-	https://github.com/0ceal0t/Dalamud-VFXEditor/issues/new?assignees=&labels=bug&title=%5BPARSING+ISSUE%5D&body=What%20is%20the%20name%20or%20path%20of%20the%20file%20you%20are%20trying%20to%20open%3F%0A%0AWhat%20type%20of%20file%20is%20it%20(VFX%2C%20TMB%2C%20PAP%2C%20etc.)%3F			
 bd78ed3bb3	VFXEditor/Utils/UiUtils.cs	192	translate	P1	Report issue on Github		在 Github 回報問題	

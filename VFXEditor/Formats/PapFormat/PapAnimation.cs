@@ -101,7 +101,7 @@ namespace VfxEditor.PapFormat {
                 ImGui.SameLine();
                 UiUtils.DrawBoolText( "Blink:", motionData.Blink );
                 ImGui.SameLine();
-                UiUtils.HelpMarker( "These values are hard-coded in the game's MotionTimeline sheet, and are based on the animation name" );
+                UiUtils.HelpMarker( Loc.T( "These values are hard-coded in the game's MotionTimeline sheet, and are based on the animation name" ) );
             }
 
             Name.Draw();
@@ -111,7 +111,7 @@ namespace VfxEditor.PapFormat {
                     ImGui.Text( FontAwesomeIcon.InfoCircle.ToIconString() );
                 }
                 ImGui.SameLine();
-                ImGui.TextWrapped( "Animation name must start with a valid prefix, such as cbbm_" );
+                ImGui.TextWrapped( Loc.T( "Animation name must start with a valid prefix, such as cbbm_" ) );
             }
 
             Type.Draw();

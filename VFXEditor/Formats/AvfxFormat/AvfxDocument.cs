@@ -111,7 +111,7 @@ namespace VfxEditor.AvfxFormat {
         protected override string GetWarningText() {
             var invalidTimeline = File.TimelineView.Group.Items.Where( timeline => timeline.Items.Any( item => !item.HasValue ) ).FirstOrDefault();
             if( invalidTimeline == null ) return "";
-            return $"Timeline [{invalidTimeline.GetText()}] is Missing a Value";
+            return Loc.F( "Timeline [{0}] is Missing a Value", invalidTimeline.GetText() );
         }
 
         protected override void DisplayFileControls() {

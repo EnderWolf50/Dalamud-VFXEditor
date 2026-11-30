@@ -5,7 +5,7 @@ namespace VfxEditor.Select.Tabs.Common {
         // ===== LOADING =====
 
         public override void LoadData() {
-            Items.Add( new CommonRow( 0, "chara/xls/boneDeformer/human.pbd", "Human", 0 ) );
+            Items.Add( new CommonRow( 0, "chara/xls/boneDeformer/human.pbd", Loc.T( "Human" ), 0 ) );
         }
 
         // ===== DRAWING ======

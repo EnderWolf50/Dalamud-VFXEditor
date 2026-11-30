@@ -70,7 +70,7 @@ namespace VfxEditor.TmbFormat {
         private void DrawLua() {
             LuaAssigned.Draw();
             ImGui.SameLine();
-            UiUtils.HelpMarker( "The current value of Lua variables can be found in the \"Lua Variables\" tab of File > Tools" );
+            UiUtils.HelpMarker( Loc.T( "The current value of Lua variables can be found in the \"Lua Variables\" tab of File > Tools" ) );
 
             if( !LuaAssigned.Value ) return;
 

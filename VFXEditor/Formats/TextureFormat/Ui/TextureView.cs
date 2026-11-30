@@ -41,8 +41,8 @@ namespace VfxEditor.Formats.TextureFormat.Ui {
 
         public TextureView( TextureManager manager, List<TextureReplace> textures ) : base( "Textures", textures ) {
             InitialWidth = 300;
-            ExtractSelect = new( "Texture Extract", manager, true, Extract );
-            ImportSelect = new( "Texture Import", manager, false, Import );
+            ExtractSelect = new( Loc.T( "Texture Extract" ), manager, true, Extract );
+            ImportSelect = new( Loc.T( "Texture Import" ), manager, false, Import );
         }
 
         // ==============

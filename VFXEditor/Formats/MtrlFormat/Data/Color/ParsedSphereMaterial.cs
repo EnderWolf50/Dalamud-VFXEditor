@@ -10,7 +10,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Color {
         public ParsedSphereMaterial( string name, int value ) : base( name, value ) { }
 
         protected override void DrawBody() {
-            var text = ( Value >= 0 && Value < Plugin.MtrlManager.Sphere.Count ) ? $"Sphere {Value}" : "[UNKNOWN]";
+            var text = ( Value >= 0 && Value < Plugin.MtrlManager.Sphere.Count ) ? $"Sphere {Value}" : Loc.T( "[UNKNOWN]" );
             using var combo = ImRaii.Combo( Name, text );
             if( !combo ) return;
 

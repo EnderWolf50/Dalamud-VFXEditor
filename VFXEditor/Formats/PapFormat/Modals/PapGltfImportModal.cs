@@ -63,7 +63,7 @@ namespace VfxEditor.PapFormat {
                 }
             }
 
-            var text = AnimationNames.Count == 0 ? "[NONE]" : AnimationNames[AnimationIndex];
+            var text = AnimationNames.Count == 0 ? Loc.T( "[NONE]" ) : AnimationNames[AnimationIndex];
             using( var combo = ImRaii.Combo( Loc.T( "Animation to Import" ), text ) ) {
                 if( combo ) {
                     for( var i = 0; i < AnimationNames.Count; i++ ) {
@@ -76,7 +76,7 @@ namespace VfxEditor.PapFormat {
             }
 
             ImGui.Checkbox( Loc.T( "Compress Animation" ), ref Compress );
-            ImGui.Checkbox( "Skip Bones Unanimated in Original Motion", ref SkipOriginal );
+            ImGui.Checkbox( Loc.T( "Skip Bones Unanimated in Original Motion" ), ref SkipOriginal );
             ImGui.Checkbox( "Exclude Bones", ref Exclude );
 
             if( Exclude ) {

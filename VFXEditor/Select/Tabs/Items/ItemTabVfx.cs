@@ -44,7 +44,7 @@ namespace VfxEditor.Select.Tabs.Items {
         // ===== DRAWING ======
 
         protected override void DrawSelected() {
-            ImGui.Text( $"Variant: {Selected.Variant}" );
+            ImGui.Text( Loc.F( "Variant: {0}", Selected.Variant ) );
             ImGui.Text( "IMC: " );
             ImGui.SameLine();
             SelectUiUtils.DisplayPath( Loaded.ImcPath );

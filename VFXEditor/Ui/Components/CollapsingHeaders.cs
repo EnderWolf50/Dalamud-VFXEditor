@@ -38,7 +38,7 @@ namespace VfxEditor.Ui.Components {
                 }
             }
 
-            if( ImGui.Button( "+ New" ) ) { // NEW
+            if( ImGui.Button( Loc.T( "+ New" ) ) ) { // NEW
                 CommandManager.Add( new ListAddCommand<T>( Items, NewAction.Invoke() ) );
             }
         }

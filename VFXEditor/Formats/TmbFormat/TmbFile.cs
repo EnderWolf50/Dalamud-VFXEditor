@@ -138,7 +138,7 @@ namespace VfxEditor.TmbFormat {
             using var tabItem = ImRaii.TabItem( "Unused" );
             if( !tabItem ) return;
 
-            ImGui.TextDisabled( "These are leftover tracks which are never actually triggered, and are only useful for research purposes" );
+            ImGui.TextDisabled( Loc.T( "These are leftover tracks which are never actually triggered, and are only useful for research purposes" ) );
             ImGui.Separator();
             UnusedTrackView.Draw();
         }

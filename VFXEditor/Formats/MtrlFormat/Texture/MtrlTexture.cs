@@ -17,7 +17,7 @@ namespace VfxEditor.Formats.MtrlFormat.Texture {
         public readonly ParsedFlag<TextureFlags> Options = new( "Options", 2 );
         public readonly ParsedUIntHex Flags = new( "Flags" );
 
-        public string Text => string.IsNullOrEmpty( Path.Value ) ? "[NONE]" : Path.Value.Split( "/" )[^1];
+        public string Text => string.IsNullOrEmpty( Path.Value ) ? Loc.T( "[NONE]" ) : Path.Value.Split( "/" )[^1];
 
         private readonly ushort TempOffset;
 

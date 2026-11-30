@@ -152,7 +152,7 @@ namespace VfxEditor.UldFormat.Component {
             DrawRename();
             Id.Draw();
             Type.Draw();
-            ImGui.TextDisabled( $"Nodes referencing this component: {NumNodesReferencing}" );
+            ImGui.TextDisabled( Loc.F( "Nodes referencing this component: {0}", NumNodesReferencing ) );
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
 
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );

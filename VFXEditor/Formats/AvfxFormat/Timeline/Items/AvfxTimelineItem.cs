@@ -93,7 +93,7 @@ namespace VfxEditor.AvfxFormat {
                 return EffectorSelect.GetText();
             }
 
-            return "[NONE]";
+            return Loc.T( "[NONE]" );
         }
 
         public override string GetWorkspaceId() => $"{Timeline.GetWorkspaceId()}/Item{GetIdx()}";

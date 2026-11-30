@@ -311,7 +311,7 @@ namespace VfxEditor.AvfxFormat {
             ;
 
             ImGui.SameLine();
-            UiUtils.HelpMarker( "Revised scale, position, and rotation only work on effects which are not attached to a binder. See the \"Binders\" tab for more information." );
+            UiUtils.HelpMarker( Loc.T( "Revised scale, position, and rotation only work on effects which are not attached to a binder. See the \"Binders\" tab for more information." ) );
 
             DrawItems( Display );
         }

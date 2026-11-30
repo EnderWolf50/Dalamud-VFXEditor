@@ -11,9 +11,9 @@ namespace VfxEditor.SklbFormat.Bones {
 
         public ParsedBoneIndex( string name, int value ) : base( name, value ) { }
 
-        public string GetText( List<SklbBone> bones ) => Value == -1 ? "[NONE]" : ( Value >= bones.Count ? "[UNKNOWN]" : bones[Value].Name.Value );
+        public string GetText( List<SklbBone> bones ) => Value == -1 ? Loc.T( "[NONE]" ) : ( Value >= bones.Count ? Loc.T( "[UNKNOWN]" ) : bones[Value].Name.Value );
 
-        public string GetText( hkaSkeleton* skeleton ) => Value == -1 ? "[NONE]" : ( Value >= skeleton->Bones.Length ? "[UNKNOWN]" : skeleton->Bones[Value].Name.String );
+        public string GetText( hkaSkeleton* skeleton ) => Value == -1 ? Loc.T( "[NONE]" ) : ( Value >= skeleton->Bones.Length ? Loc.T( "[UNKNOWN]" ) : skeleton->Bones[Value].Name.String );
 
         public void Draw( List<SklbBone> bones ) => Draw( bones.Select( x => x.Name.Value ).ToList() );
 
@@ -26,7 +26,7 @@ namespace VfxEditor.SklbFormat.Bones {
         }
 
         public void Draw( List<string> names ) {
-            var text = Value == -1 ? "[NONE]" : ( Value >= names.Count ? "[UNKNOWN]" : names[Value] );
+            var text = Value == -1 ? Loc.T( "[NONE]" ) : ( Value >= names.Count ? Loc.T( "[UNKNOWN]" ) : names[Value] );
 
             using var _ = ImRaii.PushId( Name );
             using var combo = ImRaii.Combo( Name, text );

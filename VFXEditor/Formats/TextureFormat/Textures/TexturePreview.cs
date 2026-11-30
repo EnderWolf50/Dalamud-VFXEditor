@@ -61,7 +61,7 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
             ImGui.Image( Wrap.Handle, new Vector2( ( ( float )Width / Height ) * height, height ) );
         }
 
-        public void DrawParams() => ImGui.TextDisabled( $"{Format} / {MipLevels} MIPs / {Depth} Layers / {Width}x{Height}" );
+        public void DrawParams() => ImGui.TextDisabled( Loc.F( "{0} / {1} MIPs / {2} Layers / {3}x{4}", Format, MipLevels, Depth, Width, Height ) );
 
         protected override void DrawControls() {
             DrawParams();

@@ -22,7 +22,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Color {
         protected override void DrawBody() {
             var size = Math.Min( Plugin.MtrlManager.TileNormal.Count, Plugin.MtrlManager.TileDiffuse.Count );
 
-            var text = ( Value >= 0 && Value < size ) ? $"Tile {Value}" : "[UNKNOWN]";
+            var text = ( Value >= 0 && Value < size ) ? $"Tile {Value}" : Loc.T( "[UNKNOWN]" );
             using var combo = ImRaii.Combo( Name, text );
             if( !combo ) return;
 
