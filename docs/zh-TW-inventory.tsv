@@ -620,7 +620,7 @@ ccb8a87091	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	78	internal-id	-	SpawnPo
 7d4d1da611	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	104	translate	P1	Loop		循環	
 38bbbae513	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	106	translate	P1	Delay		延遲	
 04c86fcd2a	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	113	preserve	-				
-b9f2aea732	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	114	translate	P1	Timeline [{0}] is Missing a Value		時間軸 [{0}] 缺少數值	
+b9f2aea732	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	114	translate	P1	Timeline [{0}] is Missing a Value		時間軸 [{0}] 缺少設定值	
 09d3becf13	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	132	translate	P1	Import missing textures		匯入遺失的貼圖	
 5e6516105d	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	12	translate	P0	Saved item to library		已將項目儲存至資料庫	
 6f3c61b5d5	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	47	preserve	-				
@@ -6322,12 +6322,12 @@ e0542e758c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	47	internal-id	-	S
 9b3c80dbc4	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	48	internal-id	-	Loop			
 667e7660cc	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	55	preserve	-	j_			
 bde4724f16	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	56	preserve	-	j_			
-083f304858	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	58	translate	P1	Ground Sit Pose {0}	pose=姿勢#glossary	坐地姿勢 {0}	
+083f304858	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	58	translate	P1	Ground Sit Pose {0}	pose=姿勢#glossary	席地而坐的姿勢 {0}	
 338616dbfe	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	59	internal-id	-	Start			
 e440506d9a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	60	internal-id	-	Loop			
 5c2cb340d0	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	67	preserve	-	s_			
 2cb497e7e2	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	68	preserve	-	s_			
-01d64e6932	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	70	translate	P1	Chair Sit Pose {0}	pose=姿勢#glossary	坐椅姿勢 {0}	
+01d64e6932	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	70	translate	P1	Chair Sit Pose {0}	pose=姿勢#glossary	坐在椅子上的姿勢 {0}	
 f28ab2120c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	71	internal-id	-	Start			
 e544a2275a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	72	internal-id	-	Loop			
 7be45d49ed	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	79	preserve	-	onm_			
@@ -6676,7 +6676,7 @@ c5e4178840	VFXEditor/Select/Tabs/Statuses/StatusRow.cs	31	preserve	-
 3084596a3e	VFXEditor/Select/Tabs/Statuses/StatusRow.cs	31	internal-id	-	vfx/common/eff/{0}.avfx			
 ceb770abe2	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	7	internal-id	-	Status-Tex			
 f88412bf69	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	23	internal-id	-	Icon			
-ea136577f8	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	25	translate	P1	HD Icon		高畫質圖示	
+ea136577f8	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	25	translate	P1	HD Icon		高解析度圖示	
 c0ab442f45	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	7	internal-id	-	Status-Vfx			
 4f680e5a71	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	23	internal-id	-	Hit			
 4799ed306e	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	27	translate	P1	Loop {0}		循環 {0}	
