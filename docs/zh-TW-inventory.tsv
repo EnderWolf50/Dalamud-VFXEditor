@@ -5987,7 +5987,7 @@ f0e037bdae	VFXEditor/Select/Formats/VfxSelectDialog.cs	21	internal-id	-	avfx
 e5ec1609a6	VFXEditor/Select/Formats/VfxSelectDialog.cs	27	translate	P1	Non-Player Action	Player=玩家#Addon:973:0;Actions=技能#Addon:4997:0	非玩家技能	glossary: non-player=非玩家
 449080e735	VFXEditor/Select/Formats/VfxSelectDialog.cs	28	translate	P1	Emote	!Emote=做出動作#Addon:635:0;Emotes=情感動作#Addon:780:0	情感動作	
 395f45e9c7	VFXEditor/Select/Formats/VfxSelectDialog.cs	29	translate	P1	Zone	zone=區域#glossary	區域	
-8a0567f6b8	VFXEditor/Select/Formats/VfxSelectDialog.cs	30	translate	P1	Gimmick		機關	glossary: gimmick=機關
+8a0567f6b8	VFXEditor/Select/Formats/VfxSelectDialog.cs	30	translate	P1	Gimmick	gimmick=機關#glossary	機關	glossary: gimmick=機關
 edcf1ffa4f	VFXEditor/Select/Formats/VfxSelectDialog.cs	31	translate	P1	Housing	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	房屋	
 006988de53	VFXEditor/Select/Formats/VfxSelectDialog.cs	32	translate	P1	Npc	NPC=NPC#glossary	NPC	
 d3da11fc03	VFXEditor/Select/Formats/VfxSelectDialog.cs	33	translate	P1	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	坐騎	
@@ -6576,7 +6576,7 @@ fa4efdb5f7	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	88	preserve	-	B
 3dda071c3c	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	89	preserve	-	C			
 27233da971	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	8	internal-id	-	Item-Pap	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 f5a5c0e6ba	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	17	translate	P1	Motion			
-d2fc36530b	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	29	translate	P1	Material {0}	material=材質#glossary		
+d2fc36530b	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	29	translate	P1	Material {0}	Material=必要素材#Addon:10372:0		
 08561a99a4	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	33	log	-	Error loading IMC file 			
 4f2a9a9b8e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	15	internal-id	-	Item-Vfx	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 b720ec698e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	31	parser	-	{0}			
