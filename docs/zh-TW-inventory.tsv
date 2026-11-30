@@ -2,10 +2,10 @@ id	file	line	state	priority	en	terms	zh	note
 4cfd0eb243	VFXEditor/Dalamud.cs	33	preserve	-	VFXEditor			
 430313046d	VFXEditor/Dalamud.cs	39	preserve	-	VFXEditor			
 8142808322	VFXEditor/Dalamud.cs	45	preserve	-	VFXEditor			
-c269de4903	VFXEditor/Data/Command/CommandManager.cs	31	translate	P1	Undo		撤銷	
-ee6644a17c	VFXEditor/Data/Command/CommandManager.cs	32	translate	P1	Redo	Redo=恢復#Addon:106:0;Redo=重新設定#Addon:4304:0	恢復	
-9b731175fc	VFXEditor/Data/Command/CommandManager.cs	85	translate	P1	Undo		撤銷	
-b6936ad729	VFXEditor/Data/Command/CommandManager.cs	89	translate	P1	Redo	Redo=恢復#Addon:106:0;Redo=重新設定#Addon:4304:0	恢復	
+c269de4903	VFXEditor/Data/Command/CommandManager.cs	31	translate	P1	Undo		復原	
+ee6644a17c	VFXEditor/Data/Command/CommandManager.cs	32	translate	P1	Redo	!Redo=恢復#Addon:106:0;!Redo=重新設定#Addon:4304:0	重做	
+9b731175fc	VFXEditor/Data/Command/CommandManager.cs	85	translate	P1	Undo		復原	
+b6936ad729	VFXEditor/Data/Command/CommandManager.cs	89	translate	P1	Redo	!Redo=恢復#Addon:106:0;!Redo=重新設定#Addon:4304:0	重做	
 be8e55f557	VFXEditor/Data/Configuration.cs	62	internal-id	-	XIVLauncher			
 e51da874ee	VFXEditor/Data/Configuration.cs	63	preserve	-	pluginConfigs			
 14690ae155	VFXEditor/Data/Configuration.cs	64	preserve	-	VFXEditor			
@@ -16,7 +16,7 @@ f0a006b934	VFXEditor/Data/Configuration.cs	178	log	-	Write location: {0}
 df852efa52	VFXEditor/Data/Configuration.cs	258	internal-id	-	Settings			
 a830938ded	VFXEditor/Data/Configuration.cs	260	internal-id	-	Tabs			
 bae1464b97	VFXEditor/Data/Configuration.cs	263	translate	P1	Configuration		設定	
-709dd8c230	VFXEditor/Data/Configuration.cs	267	translate	P1	Keybinds		快捷鍵	
+709dd8c230	VFXEditor/Data/Configuration.cs	267	translate	P1	Keybinds		快速鍵	
 32489c914e	VFXEditor/Data/Configuration.cs	271	translate	P1	File Browser		檔案瀏覽器	
 bafd972e93	VFXEditor/Data/Configuration.cs	275	translate	P1	3D Preview		3D 預覽	
 d096789741	VFXEditor/Data/Configuration.cs	279	preserve	-	Vfx			
@@ -26,8 +26,8 @@ ecdea17f5c	VFXEditor/Data/Configuration.cs	294	internal-id	-	Config
 3b35fc4bf4	VFXEditor/Data/Configuration.cs	296	translate	P1	Saving		存檔	
 90d80ba472	VFXEditor/Data/Configuration.cs	298	translate	P1	Changes to the temp file location may require a restart to take effect		變更暫存檔案位置可能需要重新啟動才會生效	
 a5d40fba4f	VFXEditor/Data/Configuration.cs	299	translate	P1	Write Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	寫入位置	
-16f2f44370	VFXEditor/Data/Configuration.cs	301	translate	P1	Autosave Workspace		自動保存工作區	
-6569dccb5c	VFXEditor/Data/Configuration.cs	305	translate	P1	Autosave Time (seconds)		自動保存間隔（秒）	
+16f2f44370	VFXEditor/Data/Configuration.cs	301	translate	P1	Autosave Workspace		自動儲存工作區	
+6569dccb5c	VFXEditor/Data/Configuration.cs	305	translate	P1	Autosave Time (seconds)		自動儲存間隔（秒）	
 3723bd9cbf	VFXEditor/Data/Configuration.cs	306	translate	P1	Backup Instead of Overwriting		備份而不覆寫	
 4a322c5bb7	VFXEditor/Data/Configuration.cs	309	translate	P1	Backup Count		備份數量	
 6e4b9bad0c	VFXEditor/Data/Configuration.cs	314	translate	P1	Logging	!Logging=採伐#Addon:4842:0	日誌紀錄	
@@ -46,13 +46,13 @@ f37f84ff67	VFXEditor/Data/Configuration.cs	337	translate	P1	Show Icons in Select
 0cd6f6ddf9	VFXEditor/Data/Configuration.cs	338	translate	P1	Default Mod Author	mod=模組#glossary	預設模組作者	
 8a6d0c2dec	VFXEditor/Data/Configuration.cs	343	translate	P1	Block Game Inputs When VFXEditor is Focused		VFXEditor 取得焦點時阻擋遊戲輸入	
 9474f1804e	VFXEditor/Data/Configuration.cs	345	internal-id	-	Keybinds			
-22040ec70e	VFXEditor/Data/Configuration.cs	347	translate	P1	Save		保存	
+22040ec70e	VFXEditor/Data/Configuration.cs	347	translate	P1	Save		儲存	
 041c900b36	VFXEditor/Data/Configuration.cs	348	translate	P1	Save As		另存新檔	
 a2586d189e	VFXEditor/Data/Configuration.cs	349	translate	P1	Open		開啟	
 cb65ff6209	VFXEditor/Data/Configuration.cs	350	translate	P1	Copy		複製	
 960f0cf674	VFXEditor/Data/Configuration.cs	351	translate	P1	Paste		貼上	
-8b9080394d	VFXEditor/Data/Configuration.cs	352	translate	P1	Undo		撤銷	
-5971484899	VFXEditor/Data/Configuration.cs	353	translate	P1	Redo 	Redo=恢復#Addon:106:0;Redo=重新設定#Addon:4304:0	恢復 	
+8b9080394d	VFXEditor/Data/Configuration.cs	352	translate	P1	Undo		復原	
+5971484899	VFXEditor/Data/Configuration.cs	353	translate	P1	Redo 	!Redo=恢復#Addon:106:0;!Redo=重新設定#Addon:4304:0	重做 	
 d47cc2099b	VFXEditor/Data/Configuration.cs	354	translate	P1	Update		更新	
 e6ca9b547f	VFXEditor/Data/Configuration.cs	355	translate	P1	Spawn on Self (Vfx only)	spawn=生成#glossary;Self=自己#Addon:3991:0;Self=自身#Addon:4127:0	在自己身上生成（僅限 Vfx）	
 93771f4c6f	VFXEditor/Data/Configuration.cs	356	translate	P1	Spawn on Ground (Vfx only)	spawn=生成#glossary	在地面生成（僅限 Vfx）	
@@ -622,7 +622,7 @@ ccb8a87091	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	78	internal-id	-	SpawnPo
 04c86fcd2a	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	113	preserve	-				
 b9f2aea732	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	114	translate	P1	Timeline [{0}] is Missing a Value			
 09d3becf13	VFXEditor/Formats/AvfxFormat/AvfxDocument.cs	132	translate	P1	Import missing textures		匯入遺失的貼圖	
-5e6516105d	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	12	translate	P0	Saved item to library		已將項目保存至資料庫	
+5e6516105d	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	12	translate	P0	Saved item to library		已將項目儲存至資料庫	
 6f3c61b5d5	VFXEditor/Formats/AvfxFormat/AvfxFile.Export.cs	47	preserve	-				
 a65e61827d	VFXEditor/Formats/AvfxFormat/AvfxFile.Import.cs	22	parser	-	.vfxedit			
 6dc74ed24f	VFXEditor/Formats/AvfxFormat/AvfxFile.Import.cs	68	preserve	-				
@@ -1136,7 +1136,7 @@ e48fcbf0c1	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	32	translate	P1	Ex
 30d73d071d	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	35	translate	P1	Reset		重設	
 34104c0e65	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	38	translate	P1	Export		匯出	
 04439d10a4	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	40	internal-id	-	Child			
-33f9e6e6e9	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	62	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+33f9e6e6e9	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	62	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 8a5de914ff	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	62	internal-id	-	.vfxedit2,.*			
 6b97e00107	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	62	preserve	-	ExportedVfx			
 3516dc20ca	VFXEditor/Formats/AvfxFormat/Dialogs/AvfxExport.cs	62	internal-id	-	vfxedit2			
@@ -1607,7 +1607,7 @@ c5b6a44375	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	215	internal-id	-	Nor
 fc3160e444	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	230	translate	P1	Select a File		選擇檔案	
 3e276fe39a	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	230	internal-id	-	GLTF{.gltf,.glb},.*			
 e6cd98c33c	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	238	log	-	Could not import data			
-9bd1fe94d9	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	244	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+9bd1fe94d9	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	244	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 37244a01ca	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	244	preserve	-	.gltf			
 9a6d028ffc	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	244	internal-id	-	model			
 1f91228f42	VFXEditor/Formats/AvfxFormat/Model/AvfxModel.cs	244	internal-id	-	gltf			
@@ -2997,7 +2997,7 @@ aa6376da0e	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	64	internal-id	-	cha
 2ac99d8a5c	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	65	internal-id	-	chara/weapon/w{0:D4}/skeleton/base/b{1:D4}/skl_w{0:D4}b{1:D4}.sklb	skeleton=骨架#glossary		
 1493ce45d6	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	66	preserve	-				
 4a9f324dfb	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	84	translate	P1	Export All Motions		匯出全部動作	
-bb2d864fb8	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	85	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+bb2d864fb8	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	85	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 ea538b368e	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	85	preserve	-	.gltf			
 3f98ba7d7f	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	85	internal-id	-	motion			
 5d91c48fa9	VFXEditor/Formats/PapFormat/Motion/PapMotions.cs	85	internal-id	-	gltf			
@@ -3019,7 +3019,7 @@ dc96b462bf	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionMaterial.cs	122	i
 14cb9650dd	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionMaterial.cs	133	preserve	-	B			
 7c48483c73	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionMaterial.cs	147	parser	-	n_material			
 a60f259fc3	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionMaterial.cs	163	parser	-	n_material			
-5c0a65c4e1	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionPreview.cs	18	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+5c0a65c4e1	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionPreview.cs	18	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 d6c39c904e	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionPreview.cs	18	preserve	-	.gltf			
 7b15b6831c	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionPreview.cs	18	internal-id	-	motion			
 a4ba7c6155	VFXEditor/Formats/PapFormat/Motion/Preview/PapMotionPreview.cs	18	internal-id	-	gltf			
@@ -3100,7 +3100,7 @@ bb35890c36	VFXEditor/Formats/PapFormat/PapFile.cs	138	internal-id	-	Main
 3bbe7a6356	VFXEditor/Formats/PapFormat/PapFile.cs	140	internal-id	-	Tabs			
 7ac5559d48	VFXEditor/Formats/PapFormat/PapFile.cs	148	translate	P1	Parameters	!Parameters=狀態參數#Addon:9373:0	參數	
 91a7e7ef2f	VFXEditor/Formats/PapFormat/PapFile.cs	155	translate	P1	Export Havok		匯出 Havok	
-b8ec7904c0	VFXEditor/Formats/PapFormat/PapFile.cs	156	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+b8ec7904c0	VFXEditor/Formats/PapFormat/PapFile.cs	156	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 6ccb55dc8a	VFXEditor/Formats/PapFormat/PapFile.cs	156	preserve	-	.hkx			
 69157ed9ae	VFXEditor/Formats/PapFormat/PapFile.cs	156	preserve	-				
 1dfc485d80	VFXEditor/Formats/PapFormat/PapFile.cs	156	internal-id	-	hkx			
@@ -3528,11 +3528,11 @@ dd5dddd5d9	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	155	internal-id	-	Ch
 1593cc6400	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	231	log	-	Error playing sound			
 d109b895bb	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	263	translate	P1	Import File		匯入檔案	
 f85a850823	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	263	internal-id	-	Audio files{.ogg,.wav},.*			
-bd6c989072	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	272	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+bd6c989072	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	272	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 b9dd8bd0d1	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	272	preserve	-	.wav			
 0cd02b6898	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	272	preserve	-	ExportedSound			
 fc72a75a88	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	272	internal-id	-	wav			
-8a7938548d	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	281	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+8a7938548d	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	281	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 e64a7b4599	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	281	preserve	-	.ogg			
 0744fbf2c1	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	281	preserve	-	ExportedSound			
 bfc0eccb13	VFXEditor/Formats/ScdFormat/Music/AudioPlayer.cs	281	internal-id	-	ogg			
@@ -3825,7 +3825,7 @@ a8b513386f	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	151	internal-id	-	
 9035184dc5	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	161	translate	P1	Resources	!Resources=開拓素材#Addon:14334:0	資源	
 ad7ffd6f4b	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	166	translate	P1	Textures		貼圖	
 f6e4449612	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	174	translate	P1	Export		匯出	
-4ce301cb04	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	175	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+4ce301cb04	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	175	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 219c4f24a4	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	175	preserve	-	.{0}			
 5c607b37a6	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	175	preserve	-	shader_			
 233c4ddda0	VFXEditor/Formats/ShpkFormat/Shaders/ShpkShader.cs	182	translate	P1	Replace		替換	
@@ -4271,11 +4271,11 @@ f4c2e5574e	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	310	internal-id	-	##R
 8845ac59c4	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	356	preserve	-	SKLB_BONES			
 69c2e6a9cc	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	362	preserve	-	SKLB_BONES			
 afa82606c4	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	367	log	-	Tried to put bone into itself			
-956681375e	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	385	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+956681375e	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	385	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 a99ae282a5	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	385	preserve	-	.hkx			
 d732fe9967	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	385	preserve	-				
 78e6e6923c	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	385	internal-id	-	hkx			
-8dbeb8160b	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	391	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+8dbeb8160b	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	391	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 a9c066a005	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	391	preserve	-	.gltf			
 d1b7c2634e	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	391	internal-id	-	skeleton	skeleton=骨架#glossary		
 0f004f2720	VFXEditor/Formats/SklbFormat/Bones/SklbBones.cs	391	internal-id	-	gltf			
@@ -4415,15 +4415,15 @@ b46752e7f2	VFXEditor/Formats/TextureFormat/CustomTeximpNet/CustomPixelFormat.cs	
 c9ff369e96	VFXEditor/Formats/TextureFormat/TexFileParser.cs	18	log	-	Could not obtain dimensionality from {0}.			
 abd337d3bc	VFXEditor/Formats/TextureFormat/TexFileParser.cs	22	log	-	Could not load file. Image is corrupted and does not contain enough data for its size.			
 8e5862fdb4	VFXEditor/Formats/TextureFormat/TexFileParser.cs	121	log	-	Invalid data length {0} < {1}.			
-07a3123645	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	227	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+07a3123645	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	227	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 cb2b97e9ca	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	227	preserve	-	.png			
 4a12e4e173	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	227	preserve	-	ExportedTexture			
 05afd6a433	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	227	internal-id	-	png			
-15294272f6	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	234	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+15294272f6	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	234	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 898f5a6397	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	234	preserve	-	.dds			
 68d8b55975	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	234	preserve	-	ExportedTexture			
 a40086189d	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	234	internal-id	-	dds			
-782fb18e1d	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	241	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+782fb18e1d	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	241	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 c85688f534	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	241	preserve	-	.{0}			
 7a993cbf8d	VFXEditor/Formats/TextureFormat/TextureDataFile.cs	241	preserve	-	ExportedTexture			
 b551c1d1fd	VFXEditor/Formats/TextureFormat/TextureManager.cs	19	preserve	-	temp_convert.atex			
@@ -5003,7 +5003,7 @@ a6357b78b2	VFXEditor/Formats/TmbFormat/Entries/C230.cs	19	internal-id	-	Unknown 
 839b414d02	VFXEditor/Formats/TmbFormat/Entries/C230.cs	20	internal-id	-	Unknown 6			
 ee30d7bd82	VFXEditor/Formats/TmbFormat/Entries/C230.cs	21	internal-id	-	Unknown 7			
 a60628bf65	VFXEditor/Formats/TmbFormat/Entries/TmbEntry.cs	35	preserve	-	{0} ({1})			
-f5fbe5ccc6	VFXEditor/Formats/TmbFormat/Entries/TmbEntry.cs	103	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+f5fbe5ccc6	VFXEditor/Formats/TmbFormat/Entries/TmbEntry.cs	103	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 a2a9aad0c9	VFXEditor/Formats/TmbFormat/Entries/TmbEntry.cs	103	internal-id	-	.tmbentry,.*			
 09d0d8b6b2	VFXEditor/Formats/TmbFormat/Entries/TmbEntry.cs	103	preserve	-	ExportedTmbEntry			
 786193c385	VFXEditor/Formats/TmbFormat/Entries/TmbEntry.cs	103	internal-id	-	tmbentry			
@@ -5091,7 +5091,7 @@ fca1deb761	VFXEditor/Formats/TmbFormat/Track/LuaPool.cs	31	internal-id	-	Mount I
 7d6eebf553	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	27	translate	P1	Select a File		選擇檔案	
 d95adcd969	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	27	internal-id	-	TMB entry{.tmbtrack},.*			
 0aa8d6a16c	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	33	log	-	Could not import data			
-d64095e4b9	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	42	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+d64095e4b9	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	42	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 6e917ba061	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	42	internal-id	-	.tmbtrack,.*			
 ae5fed078d	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	42	preserve	-	ExportedTmbTrack			
 5d18e5d78b	VFXEditor/Formats/TmbFormat/Track/TmbTrackSplitView.cs	42	internal-id	-	tmbtrack			
@@ -5732,7 +5732,7 @@ c39c1f9f1f	VFXEditor/Library/Node/NodeLeaf.cs	43	translate	P1	Description		說�
 143f1fc2f0	VFXEditor/Library/Node/NodeLeaf.cs	49	translate	P1	Import		匯入	
 6865d266e1	VFXEditor/Library/Node/NodeRoot.cs	8	translate	P1	Nodes		節點	
 7ba0f98409	VFXEditor/Library/Node/NodeRoot.cs	11	internal-id	-	Child			
-68e0367ed7	VFXEditor/Library/Node/NodeRoot.cs	13	translate	P1	No nodes saved...		尚未保存任何節點……	
+68e0367ed7	VFXEditor/Library/Node/NodeRoot.cs	13	translate	P1	No nodes saved...		尚未儲存任何節點……	
 ae48138ac8	VFXEditor/Library/Texture/TextureLeaf.cs	31	translate	P1	Name		名稱	
 020bb9d699	VFXEditor/Library/Texture/TextureLeaf.cs	32	translate	P1	Path		路徑	
 9ba3f084b5	VFXEditor/Library/Texture/TextureLeaf.cs	33	translate	P1	Color		顏色	
@@ -5743,14 +5743,14 @@ aaa5c0114c	VFXEditor/Library/Texture/TextureRoot.cs	13	preserve	-
 e9ddcaf861	VFXEditor/Library/Texture/TextureRoot.cs	18	internal-id	-				
 1f4fd7dd36	VFXEditor/Library/Texture/TextureRoot.cs	18	preserve	-	vfx/action/some_texture.atex			
 215b98dccd	VFXEditor/Library/Texture/TextureRoot.cs	25	preserve	-				
-e35e97cab0	VFXEditor/Library/Texture/TextureRoot.cs	30	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+e35e97cab0	VFXEditor/Library/Texture/TextureRoot.cs	30	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 850f9ab6a2	VFXEditor/Library/Texture/TextureRoot.cs	30	preserve	-	.txt			
 043263194f	VFXEditor/Library/Texture/TextureRoot.cs	30	internal-id	-	Textures			
 35f0f53627	VFXEditor/Library/Texture/TextureRoot.cs	30	internal-id	-	txt			
 9b0632e7e0	VFXEditor/Library/Texture/TextureRoot.cs	38	translate	P1	Select a File		選擇檔案	
 486f293006	VFXEditor/Library/Texture/TextureRoot.cs	38	internal-id	-	.txt,.*			
 1294c5007d	VFXEditor/Library/Texture/TextureRoot.cs	47	internal-id	-	Child			
-f36b665b23	VFXEditor/Library/Texture/TextureRoot.cs	49	translate	P1	No textures saved...		尚未保存任何貼圖……	
+f36b665b23	VFXEditor/Library/Texture/TextureRoot.cs	49	translate	P1	No textures saved...		尚未儲存任何貼圖……	
 2ad11385b8	VFXEditor/Parsing/Color/ParsedSheetColor.cs	31	preserve	-	----{0}----			
 045fb4d607	VFXEditor/Parsing/Color/ParsedSheetColor.cs	31	translate	P1	[NONE]		[無]	
 9ba3ee1c51	VFXEditor/Parsing/Color/ParsedSheetColor.cs	33	internal-id	-				
@@ -5793,7 +5793,7 @@ af51842409	VFXEditor/Plugin.Ui.cs	54	translate	P1	Open		開啟
 35fd5f83a3	VFXEditor/Plugin.Ui.cs	57	preserve	-	{0}			
 7f3f04c969	VFXEditor/Plugin.Ui.cs	62	log	-	{0} does not exist			
 fc05927f83	VFXEditor/Plugin.Ui.cs	69	translate	P1	Append		附加	
-baa8d63793	VFXEditor/Plugin.Ui.cs	70	translate	P1	Save		保存	
+baa8d63793	VFXEditor/Plugin.Ui.cs	70	translate	P1	Save		儲存	
 23b48535be	VFXEditor/Plugin.Ui.cs	71	translate	P1	Save As		另存新檔	
 27e10ba991	VFXEditor/Plugin.Ui.cs	74	translate	P1	Settings		設定	
 82e99fbb01	VFXEditor/Plugin.Ui.cs	75	translate	P1	Tools	!Tools=其他#Addon:14286:0	工具	
@@ -5827,7 +5827,7 @@ d96c32848c	VFXEditor/Plugin.Workspace.cs	131	preserve	-	vfx_workspace.json
 ce00beff1f	VFXEditor/Plugin.Workspace.cs	133	log	-	vfx_workspace.json does not exist			
 1f24a2af55	VFXEditor/Plugin.Workspace.cs	154	translate	P0	Loading Workspace...		正在載入工作區……	
 b5357b298b	VFXEditor/Plugin.Workspace.cs	156	preserve	-	{0} / {1}			
-72d181729e	VFXEditor/Plugin.Workspace.cs	183	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+72d181729e	VFXEditor/Plugin.Workspace.cs	183	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 b9aefaee3b	VFXEditor/Plugin.Workspace.cs	183	preserve	-	.vfxworkspace			
 4dc0ad9aa4	VFXEditor/Plugin.Workspace.cs	183	internal-id	-	workspace			
 c520a26c83	VFXEditor/Plugin.Workspace.cs	183	internal-id	-	vfxworkspace			
@@ -6798,7 +6798,7 @@ b92462821c	VFXEditor/Ui/Export/PenumbraDialog.cs	53	preserve	-
 fed74ecab7	VFXEditor/Ui/Export/PenumbraDialog.cs	54	preserve	-				
 13bb72304b	VFXEditor/Ui/Export/PenumbraDialog.cs	55	preserve	-				
 79e2d0847b	VFXEditor/Ui/Export/PenumbraDialog.cs	75	preserve	-	Penumbra			
-e692ac557a	VFXEditor/Ui/Export/PenumbraDialog.cs	78	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+e692ac557a	VFXEditor/Ui/Export/PenumbraDialog.cs	78	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 afb412c8bc	VFXEditor/Ui/Export/PenumbraDialog.cs	78	internal-id	-	.pmp,.*			
 7b28a29fdf	VFXEditor/Ui/Export/PenumbraDialog.cs	78	internal-id	-	pmp			
 16fc976c1d	VFXEditor/Ui/Export/PenumbraDialog.cs	87	internal-id	-				
@@ -6822,7 +6822,7 @@ bba50842bb	VFXEditor/Ui/Export/PenumbraDialog.cs	188	internal-id	-	penumbra
 08e758dd9b	VFXEditor/Ui/Export/PenumbraDialog.cs	192	internal-id	-	penumbra			
 ff0c389685	VFXEditor/Ui/Export/PenumbraDialog.cs	193	internal-id	-	penumbra			
 062f60d1e9	VFXEditor/Ui/Export/TexToolsDialog.cs	39	preserve	-	TexTools			
-c33e8ff1c4	VFXEditor/Ui/Export/TexToolsDialog.cs	42	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+c33e8ff1c4	VFXEditor/Ui/Export/TexToolsDialog.cs	42	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 115e118677	VFXEditor/Ui/Export/TexToolsDialog.cs	42	internal-id	-	.ttmp2,.*			
 c67142c91b	VFXEditor/Ui/Export/TexToolsDialog.cs	42	internal-id	-	ttmp2			
 1bf353186d	VFXEditor/Ui/Export/TexToolsDialog.cs	70	preserve	-	1.3s			
@@ -7021,7 +7021,7 @@ f686a2e61b	VFXEditor/Utils/UiUtils.cs	167	translate	P1	Verified		已驗證
 d714034e5a	VFXEditor/Utils/UiUtils.cs	183	translate	P1	Verification is not supported for this file or file type		此檔案或檔案類型不支援驗證	
 1162224ede	VFXEditor/Utils/UiUtils.cs	189	preserve	-	https://github.com/0ceal0t/Dalamud-VFXEditor/issues/new?assignees=&labels=bug&title=%5BPARSING+ISSUE%5D&body=What%20is%20the%20name%20or%20path%20of%20the%20file%20you%20are%20trying%20to%20open%3F%0A%0AWhat%20type%20of%20file%20is%20it%20(VFX%2C%20TMB%2C%20PAP%2C%20etc.)%3F			
 bd78ed3bb3	VFXEditor/Utils/UiUtils.cs	192	translate	P1	Report issue on Github		在 Github 回報問題	
-4a9b47ed19	VFXEditor/Utils/UiUtils.cs	197	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇保存位置	
+4a9b47ed19	VFXEditor/Utils/UiUtils.cs	197	translate	P1	Select a Save Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	選擇儲存位置	
 697e8f99ac	VFXEditor/Utils/UiUtils.cs	210	internal-id	-	ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789			
 50c425020d	VFXEditor/Utils/UiUtils.cs	254	internal-id	-				
 9eecf616ec	VFXEditor/Utils/UiUtils.cs	283	internal-id	-	##Input			
