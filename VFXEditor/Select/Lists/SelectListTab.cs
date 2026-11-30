@@ -28,7 +28,7 @@ namespace VfxEditor.Select.Lists {
 
             DefaultWindowPadding = ImGui.GetStyle().WindowPadding;
 
-            ImGui.InputTextWithHint( "##Search", "Search", ref SearchInput, 255 );
+            ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref SearchInput, 255 );
 
             using var style = ImRaii.PushStyle( ImGuiStyleVar.CellPadding, new Vector2( 4, 3 ) );
             using var padding = ImRaii.PushStyle( ImGuiStyleVar.WindowPadding, new Vector2( 0, 0 ) );

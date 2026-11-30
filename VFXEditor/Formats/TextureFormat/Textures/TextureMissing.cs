@@ -14,8 +14,8 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
         public override void DrawImage( float height ) { }
 
         protected override void DrawControls() {
-            ImGui.TextColored( UiUtils.RED_COLOR, "Texture is missing" );
-            if( ImGui.Button( "Import" ) ) ImportDialog();
+            ImGui.TextColored( UiUtils.RED_COLOR, Loc.T( "Texture is missing" ) );
+            if( ImGui.Button( Loc.T( "Import" ) ) ) ImportDialog();
             DrawSettingsCog();
             DrawSettingsPopup();
         }

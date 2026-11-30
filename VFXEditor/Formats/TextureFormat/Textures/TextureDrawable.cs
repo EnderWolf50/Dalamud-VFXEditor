@@ -41,10 +41,10 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
 
         protected void DrawExportReplaceButtons() {
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
-                if( ImGui.Button( "Export" ) ) ImGui.OpenPopup( "TexExport" );
+                if( ImGui.Button( Loc.T( "Export" ) ) ) ImGui.OpenPopup( "TexExport" );
 
                 ImGui.SameLine();
-                if( ImGui.Button( "Replace" ) ) ImportDialog();
+                if( ImGui.Button( Loc.T( "Replace" ) ) ) ImportDialog();
 
                 ImGui.SameLine();
                 using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {
@@ -68,28 +68,28 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
                 ImGui.InputInt( "##Resize", ResizeInput );
                 using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
                     ImGui.SameLine();
-                    if( ImGui.Button( "Resize" ) ) {
+                    if( ImGui.Button( Loc.T( "Resize" ) ) ) {
                         ApplyEdit( surface => surface.Resize( ResizeInput[0], ResizeInput[1], ImageFilter.Box ) );
                     }
                 }
 
-                if( ImGui.Selectable( "Grayscale" ) ) {
+                if( ImGui.Selectable( Loc.T( "Grayscale" ) ) ) {
                     ApplyEdit( surface => surface.ConvertTo( ImageConversion.ToGreyscale ) );
                 }
 
-                if( ImGui.Selectable( "Flip Horizontally" ) ) {
+                if( ImGui.Selectable( Loc.T( "Flip Horizontally" ) ) ) {
                     ApplyEdit( surface => surface.FlipHorizontally() );
                 }
 
-                if( ImGui.Selectable( "Flip Vertically" ) ) {
+                if( ImGui.Selectable( Loc.T( "Flip Vertically" ) ) ) {
                     ApplyEdit( surface => surface.FlipVertically() );
                 }
 
-                if( ImGui.Selectable( "Rotate Left" ) ) {
+                if( ImGui.Selectable( Loc.T( "Rotate Left" ) ) ) {
                     ApplyEdit( surface => surface.Rotate( 90 ) );
                 }
 
-                if( ImGui.Selectable( "Rotate Right" ) ) {
+                if( ImGui.Selectable( Loc.T( "Rotate Right" ) ) ) {
                     ApplyEdit( surface => surface.Rotate( -90 ) );
                 }
 
@@ -129,13 +129,13 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
             using var popup = ImRaii.Popup( "Settings" );
             if( !popup ) return;
 
-            ImGui.TextDisabled( ".png Import Settings" );
+            ImGui.TextDisabled( Loc.T( ".png Import Settings" ) );
 
             TextureView.DrawPngSettings();
         }
 
         protected void ImportDialog() {
-            FileBrowserManager.OpenFileDialog( "Select a File", "Image files{.png,.atex,.tex,.dds},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "Image files{.png,.atex,.tex,.dds},.*", ( ok, res ) => {
                 if( !ok ) return;
                 try {
                     OnReplace( res );

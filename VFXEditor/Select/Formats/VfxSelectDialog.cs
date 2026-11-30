@@ -20,20 +20,20 @@ namespace VfxEditor.Select.Formats {
     public class VfxSelectDialog : SelectDialog {
         public VfxSelectDialog( string id, AvfxManager manager, bool isSourceDialog ) : base( id, "avfx", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new ItemTabVfx( this, "Item" ),
-                new ItemTabVfxAccessory( this, "Accessory"),
-                new StatusTabVfx( this, "Status" ),
-                new ActionTabVfx( this, "Action" ),
-                new ActionTabVfxNonPlayer( this, "Non-Player Action" ),
-                new EmoteTabVfx( this, "Emote" ),
-                new ZoneTabVfx( this, "Zone" ),
-                new GimmickTab( this, "Gimmick" ),
-                new HousingTab( this, "Housing" ),
-                new NpcTabVfx( this, "Npc" ),
-                new MountTabVfx( this, "Mount" ),
-                new CutsceneTab( this, "Cutscene" ),
-                new JournalCutsceneTab( this, "Journal Cutscene" ),
-                new CommonTabVfx( this, "Common" )
+                new ItemTabVfx( this, Loc.T( "Item" ) ),
+                new ItemTabVfxAccessory( this, Loc.T( "Accessory" )),
+                new StatusTabVfx( this, Loc.T( "Status" ) ),
+                new ActionTabVfx( this, Loc.T( "Action" ) ),
+                new ActionTabVfxNonPlayer( this, Loc.T( "Non-Player Action" ) ),
+                new EmoteTabVfx( this, Loc.T( "Emote" ) ),
+                new ZoneTabVfx( this, Loc.T( "Zone" ) ),
+                new GimmickTab( this, Loc.T( "Gimmick" ) ),
+                new HousingTab( this, Loc.T( "Housing" ) ),
+                new NpcTabVfx( this, Loc.T( "Npc" ) ),
+                new MountTabVfx( this, Loc.T( "Mount" ) ),
+                new CutsceneTab( this, Loc.T( "Cutscene" ) ),
+                new JournalCutsceneTab( this, Loc.T( "Journal Cutscene" ) ),
+                new CommonTabVfx( this, Loc.T( "Common" ) )
             ] );
         }
 
@@ -52,7 +52,7 @@ namespace VfxEditor.Select.Formats {
 
         public override void PlayPopupItems( string path ) {
             ImGui.Separator();
-            if( ImGui.Selectable( "Spawn" ) ) VfxSpawn.OnSelf( path, false );
+            if( ImGui.Selectable( Loc.T( "Spawn" ) ) ) VfxSpawn.OnSelf( path, false );
         }
     }
 }

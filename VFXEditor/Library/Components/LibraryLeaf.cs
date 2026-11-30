@@ -79,11 +79,11 @@ namespace VfxEditor.Library.Components {
 
             DrawImport();
 
-            if( UiUtils.IconSelectable( FontAwesomeIcon.Edit, "Edit" ) ) {
+            if( UiUtils.IconSelectable( FontAwesomeIcon.Edit, Loc.T( "Edit" ) ) ) {
                 Editing = true;
             }
 
-            if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, "Delete" ) ) {
+            if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) {
                 Cleanup();
                 Parent.Remove( this );
                 library.Save();

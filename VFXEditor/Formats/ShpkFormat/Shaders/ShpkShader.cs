@@ -158,12 +158,12 @@ namespace VfxEditor.Formats.ShpkFormat.Shaders {
 
             if( !HasResources ) return;
 
-            using( var tab = ImRaii.TabItem( "Resources" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Resources" ) ) ) {
                 if( tab ) ResourceView.Draw();
             }
 
             if( IsV7 ) {
-                using var tab = ImRaii.TabItem( "Textures" );
+                using var tab = ImRaii.TabItem( Loc.T( "Textures" ) );
                 if( tab ) TextureView.Draw();
             }
         }
@@ -171,16 +171,16 @@ namespace VfxEditor.Formats.ShpkFormat.Shaders {
         private void DrawCode() {
             using var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing );
 
-            if( ImGui.Button( "Export" ) ) {
-                FileBrowserManager.SaveFileDialog( "Select a Save Location", $".{Extension}", "shader_" + Prefix, Extension, ( ok, res ) => {
+            if( ImGui.Button( Loc.T( "Export" ) ) ) {
+                FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), $".{Extension}", "shader_" + Prefix, Extension, ( ok, res ) => {
                     if( !ok ) return;
                     File.WriteAllBytes( res, Data );
                 } );
             }
 
             ImGui.SameLine();
-            if( ImGui.Button( "Replace" ) ) {
-                FileBrowserManager.OpenFileDialog( "Select a File", DxVersion == DX.DX11 ? "Shader{.hlsl,." + Extension + "},.*" : $".{Extension},.*", ( ok, res ) => {
+            if( ImGui.Button( Loc.T( "Replace" ) ) ) {
+                FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), DxVersion == DX.DX11 ? "Shader{.hlsl,." + Extension + "},.*" : $".{Extension},.*", ( ok, res ) => {
                     if( !ok ) return;
 
                     if( Path.GetExtension( res ) == ".hlsl" ) {

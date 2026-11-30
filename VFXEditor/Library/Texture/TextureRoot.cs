@@ -12,7 +12,7 @@ namespace VfxEditor.Library.Node {
     public class TextureRoot : LibraryRoot {
         private string AddPath = "";
 
-        public TextureRoot( List<LibraryProps> items ) : base( "Textures", items ) { }
+        public TextureRoot( List<LibraryProps> items ) : base( Loc.T( "Textures" ), items ) { }
 
         public override unsafe bool Draw( LibraryManager library, string searchInput ) {
             ImGui.InputTextWithHint( "##Add", "vfx/action/some_texture.atex", ref AddPath, 256 );
@@ -27,7 +27,7 @@ namespace VfxEditor.Library.Node {
 
                 ImGui.SameLine();
                 if( ImGui.Button( FontAwesomeIcon.Save.ToIconString() ) ) {
-                    FileBrowserManager.SaveFileDialog( "Select a Save Location", ".txt", "Textures", "txt", ( ok, res ) => {
+                    FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".txt", "Textures", "txt", ( ok, res ) => {
                         if( !ok ) return;
                         library.ExportTextures( res );
                     } );
@@ -35,7 +35,7 @@ namespace VfxEditor.Library.Node {
 
                 ImGui.SameLine();
                 if( ImGui.Button( FontAwesomeIcon.Upload.ToIconString() ) ) {
-                    FileBrowserManager.OpenFileDialog( "Select a File", ".txt,.*", ( ok, res ) => {
+                    FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), ".txt,.*", ( ok, res ) => {
                         if( !ok ) return;
                         library.ImportTextures( res );
                     } );
@@ -46,7 +46,7 @@ namespace VfxEditor.Library.Node {
 
             using var child = ImRaii.Child( "Child", ImGui.GetContentRegionAvail(), false );
 
-            if( Children.Count == 0 ) ImGui.TextDisabled( "No textures saved..." );
+            if( Children.Count == 0 ) ImGui.TextDisabled( Loc.T( "No textures saved..." ) );
             return base.Draw( library, searchInput );
         }
 

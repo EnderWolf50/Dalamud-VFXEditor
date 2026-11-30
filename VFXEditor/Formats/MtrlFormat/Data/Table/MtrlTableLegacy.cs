@@ -45,7 +45,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Table {
             }
 
             ImGui.SetNextItemWidth( 200f );
-            using var combo = ImRaii.Combo( "Preview Dye", Stain == null ? "[NONE]" : Stain.Name );
+            using var combo = ImRaii.Combo( "Preview Dye", Stain == null ? Loc.T( "[NONE]" ) : Stain.Name );
             if( !combo ) return;
 
             DrawDyeComboRow( null, 0 );
@@ -60,7 +60,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Table {
             ImGui.ColorEdit3( "##Color", ref v, ImGuiColorEditFlags.NoInputs | ImGuiColorEditFlags.DisplayRgb | ImGuiColorEditFlags.InputRgb | ImGuiColorEditFlags.NoTooltip );
 
             ImGui.SameLine();
-            if( ImGui.Selectable( stain == null ? "[NONE]" : stain.Name, Stain == stain ) ) {
+            if( ImGui.Selectable( stain == null ? Loc.T( "[NONE]" ) : stain.Name, Stain == stain ) ) {
                 Stain = stain;
                 foreach( var item in Rows ) item.SetPreviewStain( stain );
                 RowView.GetSelected()?.RefreshPreview();

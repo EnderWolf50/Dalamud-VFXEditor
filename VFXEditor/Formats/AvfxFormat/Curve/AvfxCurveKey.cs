@@ -161,7 +161,7 @@ namespace VfxEditor.AvfxFormat {
                 }
 
                 ImGui.SameLine();
-                ImGui.Text( "Color" );
+                ImGui.Text( Loc.T( "Color" ) );
             }
 
             if( DrawPalettePopup( color, BackupColor, out var popupColor ) ) {
@@ -201,10 +201,10 @@ namespace VfxEditor.AvfxFormat {
             ImGui.SameLine();
             using var group = ImRaii.Group();
 
-            ImGui.Text( "Current" );
+            ImGui.Text( Loc.T( "Current" ) );
             ImGui.ColorButton( "##Current", new Vector4( currentColor, 1 ), ImGuiColorEditFlags.NoPicker, new Vector2( 60, 40 ) );
 
-            ImGui.Text( "Previous" );
+            ImGui.Text( Loc.T( "Previous" ) );
             if( ImGui.ColorButton( "##Previous", new Vector4( backupColor, 1 ), ImGuiColorEditFlags.NoPicker, new Vector2( 60, 40 ) ) ) {
                 color = backupColor;
                 ret = true;

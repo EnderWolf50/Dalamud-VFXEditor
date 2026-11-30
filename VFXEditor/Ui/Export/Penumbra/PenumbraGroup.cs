@@ -30,19 +30,19 @@ namespace VfxEditor.Ui.Export.Penumbra {
         }
 
         public void Draw() {
-            ImGui.InputTextWithHint( "##Name", "Name", ref Name, 255 );
+            ImGui.InputTextWithHint( "##Name", Loc.T( "Name" ), ref Name, 255 );
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
                 ImGui.SetNextItemWidth( 100 );
                 if( ImGui.BeginCombo( "##Type", Type ) ) {
-                    if( ImGui.Selectable( "Single" ) ) Type = "Single";
-                    if( ImGui.Selectable( "Multi" ) ) Type = "Multi";
+                    if( ImGui.Selectable( Loc.T( "Single" ) ) ) Type = Loc.T( "Single" );
+                    if( ImGui.Selectable( Loc.T( "Multi" ) ) ) Type = Loc.T( "Multi" );
                     ImGui.EndCombo();
                 }
 
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth( 30 );
-                ImGui.InputInt( "Priority", ref Priority, 0 );
+                ImGui.InputInt( Loc.T( "Priority" ), ref Priority, 0 );
             }
 
             ImGui.Separator();

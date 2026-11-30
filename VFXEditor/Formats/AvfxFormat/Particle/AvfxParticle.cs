@@ -318,13 +318,13 @@ namespace VfxEditor.AvfxFormat {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) Parameters.Draw();
             }
 
             DrawData();
 
-            using( var tab = ImRaii.TabItem( "Animation" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Animation" ) ) ) {
                 if( tab ) AnimationSplitDisplay.Draw();
             }
 
@@ -332,7 +332,7 @@ namespace VfxEditor.AvfxFormat {
                 if( tab ) UvView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Textures" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Textures" ) ) ) {
                 if( tab ) TextureDisplaySplit.Draw();
             }
         }
@@ -340,7 +340,7 @@ namespace VfxEditor.AvfxFormat {
         private void DrawData() {
             if( Data == null || ( Data.Optional && !Data.IsAssigned() ) ) return;
 
-            using var tabItem = ImRaii.TabItem( "Data" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Data" ) );
             if( !tabItem ) return;
 
             Data.Draw();

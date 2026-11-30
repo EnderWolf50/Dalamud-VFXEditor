@@ -53,7 +53,7 @@ namespace VfxEditor.AvfxFormat {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            if( ImGui.BeginTabItem( "Parameters" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Parameters" ) ) ) {
                 Main.Draw();
                 ImGui.EndTabItem();
             }
@@ -64,7 +64,7 @@ namespace VfxEditor.AvfxFormat {
             DrawView( ParticleView, "Particles" );
             DrawView( EffectorView, "Effectors" );
             DrawView( BinderView, "Binders" );
-            DrawView( TextureView, "Textures" );
+            DrawView( TextureView, Loc.T( "Textures" ) );
             DrawView( ModelView, "Models" );
         }
 
@@ -109,7 +109,7 @@ namespace VfxEditor.AvfxFormat {
                 CleanupInternalView( TextureView, commands, removedNodes );
                 CleanupInternalView( ModelView, commands, removedNodes );
             }
-            Dalamud.OkNotification( $"Removed {removedNodes.Count} nodes" );
+            Dalamud.OkNotification( Loc.F( "Removed {0} nodes", removedNodes.Count ) );
             Command.AddAndExecute( new CompoundCommand( commands ) );
         }
 
@@ -161,7 +161,7 @@ namespace VfxEditor.AvfxFormat {
         public void ShowExportDialog( AvfxNode node ) => ExportUi.Show( node );
 
         public void ShowImportDialog() {
-            FileBrowserManager.OpenFileDialog( "Select a File", "Partial VFX{.vfxedit2,.vfxedit},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "Partial VFX{.vfxedit2,.vfxedit},.*", ( ok, res ) => {
                 if( !ok ) return;
                 try {
                     Import( res );

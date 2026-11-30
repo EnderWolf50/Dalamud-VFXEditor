@@ -283,11 +283,11 @@ namespace VfxEditor.Formats.ShpkFormat {
             }
 
             if( IsV7 ) {
-                using var tab = ImRaii.TabItem( "Textures" );
+                using var tab = ImRaii.TabItem( Loc.T( "Textures" ) );
                 if( tab ) TextureView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Resources" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Resources" ) ) ) {
                 if( tab ) ResourceView.Draw();
             }
 
@@ -295,7 +295,7 @@ namespace VfxEditor.Formats.ShpkFormat {
                 if( tab ) DrawKeys();
             }
 
-            using( var tab = ImRaii.TabItem( "Nodes" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Nodes" ) ) ) {
                 if( tab ) NodeView.Draw();
             }
 
@@ -320,7 +320,7 @@ namespace VfxEditor.Formats.ShpkFormat {
                 if( tab ) SceneKeyView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Material" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Material" ) ) ) {
                 if( tab ) MaterialKeyView.Draw();
             }
 
@@ -368,7 +368,7 @@ namespace VfxEditor.Formats.ShpkFormat {
                     using var selected = ImRaii.PushColor( ImGuiCol.Text, UiUtils.PARSED_GREEN, parameter != null && parameter == MaterialParameterView.GetSelected() );
                     using var multiple = ImRaii.PushColor( ImGuiCol.Text, UiUtils.DALAMUD_ORANGE, parameters.Count > 1 );
 
-                    if( ImGui.Selectable( parameter == null ? "[NONE]" : $"Parameter {MaterialParameters.IndexOf( parameter )}" ) && parameter != null ) {
+                    if( ImGui.Selectable( parameter == null ? Loc.T( "[NONE]" ) : $"Parameter {MaterialParameters.IndexOf( parameter )}" ) && parameter != null ) {
                         MaterialParameterView.SetSelected( parameter );
                     }
                 }

@@ -67,7 +67,7 @@ namespace VfxEditor.AvfxFormat {
 
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
 
-            if( !DrawOnce || ImGui.Button( "Fit To Contents" ) ) {
+            if( !DrawOnce || ImGui.Button( Loc.T( "Fit To Contents" ) ) ) {
                 ImPlot.SetNextAxesToFit();
                 DrawOnce = true;
             }

@@ -34,11 +34,11 @@ namespace VfxEditor.AvfxFormat {
                 Node.Graph = new UiNodeGraph( Node );
             }
             if( Node.Graph.Cycle ) {
-                ImGui.TextColored( UiUtils.RED_COLOR, "WARNING: CYCLICAL" );
+                ImGui.TextColored( UiUtils.RED_COLOR, Loc.T( "WARNING: CYCLICAL" ) );
                 return;
             }
 
-            if( !ImGui.CollapsingHeader( "Node Graph", ImGuiTreeNodeFlags.DefaultOpen ) ) return;
+            if( !ImGui.CollapsingHeader( Loc.T( "Node Graph" ), ImGuiTreeNodeFlags.DefaultOpen ) ) return;
 
             // now the fun (tm) begins
             var space = ImGui.GetContentRegionAvail();

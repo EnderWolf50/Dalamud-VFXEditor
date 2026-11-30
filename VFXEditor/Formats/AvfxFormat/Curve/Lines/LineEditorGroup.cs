@@ -168,12 +168,12 @@ namespace VfxEditor.Formats.AvfxFormat.Curve.Lines {
 
             if( Curves.Any( x => x.Type == CurveType.Angle ) ) {
                 ImGui.SameLine();
-                if( ImGui.RadioButton( "Radians", !Plugin.Configuration.UseDegreesForAngles ) ) {
+                if( ImGui.RadioButton( Loc.T( "Radians" ), !Plugin.Configuration.UseDegreesForAngles ) ) {
                     Plugin.Configuration.UseDegreesForAngles = false;
                     Plugin.Configuration.Save();
                 }
                 ImGui.SameLine();
-                if( ImGui.RadioButton( "Degrees", Plugin.Configuration.UseDegreesForAngles ) ) {
+                if( ImGui.RadioButton( Loc.T( "Degrees" ), Plugin.Configuration.UseDegreesForAngles ) ) {
                     Plugin.Configuration.UseDegreesForAngles = true;
                     Plugin.Configuration.Save();
                 }
@@ -187,19 +187,19 @@ namespace VfxEditor.Formats.AvfxFormat.Curve.Lines {
                 var color = UiUtils.PARSED_GREEN;
                 using var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, new Vector2( ImGui.GetStyle().ItemInnerSpacing.X, ImGui.GetStyle().ItemSpacing.Y ) );
 
-                ImGui.TextColored( color, "Ctrl+Left Click" );
+                ImGui.TextColored( color, Loc.T( "Ctrl+Left Click" ) );
                 ImGui.SameLine();
-                ImGui.Text( "to add a new point" );
+                ImGui.Text( Loc.T( "to add a new point" ) );
 
-                ImGui.TextColored( color, "Left Click" );
+                ImGui.TextColored( color, Loc.T( "Left Click" ) );
                 ImGui.SameLine();
-                ImGui.Text( "to selected a point" );
+                ImGui.Text( Loc.T( "to selected a point" ) );
 
-                ImGui.Text( "Hold" );
+                ImGui.Text( Loc.T( "Hold" ) );
                 ImGui.SameLine();
-                ImGui.TextColored( color, "Shift" );
+                ImGui.TextColored( color, Loc.T( "Shift" ) );
                 ImGui.SameLine();
-                ImGui.Text( "to select multiple points" );
+                ImGui.Text( Loc.T( "to select multiple points" ) );
 
                 ImGui.EndTooltip();
             }

@@ -97,7 +97,7 @@ namespace VfxEditor.Select.Penumbra {
 
         protected override void DrawSelected() {
             if( Loaded.Meta != null ) {
-                ImGui.TextDisabled( $"by {Loaded.Meta.Author}" );
+                ImGui.TextDisabled( Loc.F( "by {0}", Loaded.Meta.Author ) );
             }
 
             var files = Dialog.ShowLocal ? Loaded.SourceFiles : Loaded.ReplaceFiles;

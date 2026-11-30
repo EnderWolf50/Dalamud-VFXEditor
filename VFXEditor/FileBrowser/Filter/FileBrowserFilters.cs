@@ -49,7 +49,7 @@ namespace VfxEditor.FileBrowser.Filter {
             ImGui.SameLine();
             ImGui.SetNextItemWidth( 200 );
 
-            var text = Selected == null ? "[NONE]" : Selected.Text;
+            var text = Selected == null ? Loc.T( "[NONE]" ) : Selected.Text;
 
             using var combo = ImRaii.Combo( "##Filters", text, ImGuiComboFlags.None );
             if( !combo ) return;

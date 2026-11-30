@@ -109,7 +109,7 @@ namespace VfxEditor.Formats.MdlFormat.Lod {
                 if( tab ) VerticalFogMeshView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) {
                     ModelRange.Draw();
                     TextureRange.Draw();

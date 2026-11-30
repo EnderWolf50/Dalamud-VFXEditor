@@ -257,11 +257,11 @@ namespace VfxEditor.Formats.MtrlFormat {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) DrawParameters();
             }
 
-            using( var tab = ImRaii.TabItem( "Textures" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Textures" ) ) ) {
                 if( tab ) TextureView.Draw();
             }
 

@@ -147,7 +147,7 @@ namespace VfxEditor.ScdFormat {
                 else Tracks.Draw();
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Parameters" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Parameters" ) ) ) {
                 using( var child = ImRaii.Child( "Child" ) ) {
                     Attributes.Draw();
                     BusNumber.Draw();

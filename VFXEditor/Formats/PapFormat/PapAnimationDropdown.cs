@@ -8,7 +8,7 @@ namespace VfxEditor.PapFormat {
     public unsafe class PapAnimationDropdown : Dropdown<PapAnimation> {
         private readonly PapFile File;
 
-        public PapAnimationDropdown( PapFile file, List<PapAnimation> items ) : base( "Animations", items ) {
+        public PapAnimationDropdown( PapFile file, List<PapAnimation> items ) : base( Loc.T( "Animations" ), items ) {
             File = file;
         }
 
@@ -17,7 +17,7 @@ namespace VfxEditor.PapFormat {
         protected override void DrawControls() => DrawNewDeleteControls( OnNew, OnDelete );
 
         private void OnNew() {
-            FileBrowserManager.OpenFileDialog( "Select a File", "Animation{.hkx,.pap}", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "Animation{.hkx,.pap}", ( ok, res ) => {
                 if( ok ) Plugin.AddModal( new PapAddModal( File, res ) );
             } );
         }
@@ -41,7 +41,7 @@ namespace VfxEditor.PapFormat {
             ] );
             CommandManager.Add( command );
 
-            Dalamud.OkNotification( "Havok data removed" );
+            Dalamud.OkNotification( Loc.T( "Havok data removed" ) );
         }
 
         protected override void DrawSelected() => Selected.Draw();

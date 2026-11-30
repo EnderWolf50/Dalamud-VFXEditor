@@ -92,7 +92,7 @@ namespace VfxEditor.ScdFormat {
         }
 
         private void DrawPlayer() {
-            using var tabItem = ImRaii.TabItem( "Music" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Music" ) );
             if( !tabItem ) return;
             using var _ = ImRaii.PushId( "Music" );
 
@@ -106,7 +106,7 @@ namespace VfxEditor.ScdFormat {
                     else SaveWaveDialog();
                 }
             }
-            UiUtils.Tooltip( "Export sound file to .wav or .ogg" );
+            UiUtils.Tooltip( Loc.T( "Export sound file to .wav or .ogg" ) );
 
             using( var popup = ImRaii.Popup( "SavePopup" ) ) {
                 if( popup ) {
@@ -121,14 +121,14 @@ namespace VfxEditor.ScdFormat {
                 ImGui.SameLine();
                 if( ImGui.Button( FontAwesomeIcon.Upload.ToIconString() ) ) ImportDialog();
             }
-            UiUtils.Tooltip( "Replace sound file" );
+            UiUtils.Tooltip( Loc.T( "Replace sound file" ) );
 
             var loop = Entry.LoopTime;
             ImGui.SetNextItemWidth( 246f );
             if( ImGui.InputFloat2( "##LoopStartEnd", ref loop ) ) Entry.LoopTime = loop;
 
             ImGui.SameLine();
-            ImGui.Text( "Loop Time" );
+            ImGui.Text( Loc.T( "Loop Time" ) );
 
             ImGui.TextDisabled( $"{Entry.Format} / {Entry.NumChannels} Ch / {Entry.SampleRate}Hz / 0x{Entry.DataLength:X8} bytes" );
         }
@@ -157,7 +157,7 @@ namespace VfxEditor.ScdFormat {
                 ImGui.EndCombo();
             }
 
-            if( ImGui.Button( "Update" ) ) Reset();
+            if( ImGui.Button( Loc.T( "Update" ) ) ) Reset();
         }
 
         private void ProcessQueue() {
@@ -260,7 +260,7 @@ namespace VfxEditor.ScdFormat {
         // ======================
 
         private void ImportDialog() {
-            FileBrowserManager.OpenFileDialog( "Import File", "Audio files{.ogg,.wav},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Import File" ), "Audio files{.ogg,.wav},.*", ( ok, res ) => {
                 if( ok ) {
                     Reset();
                     Entry.File.Import( res, Entry );
@@ -269,7 +269,7 @@ namespace VfxEditor.ScdFormat {
         }
 
         private void SaveWaveDialog() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".wav", "ExportedSound", "wav", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".wav", "ExportedSound", "wav", ( ok, res ) => {
                 if( ok ) {
                     using var stream = Entry.Data.GetStream();
                     WaveFileWriter.CreateWaveFile( res, stream );
@@ -278,7 +278,7 @@ namespace VfxEditor.ScdFormat {
         }
 
         private void SaveOggDialog() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".ogg", "ExportedSound", "ogg", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".ogg", "ExportedSound", "ogg", ( ok, res ) => {
                 if( ok ) {
                     var data = ( ScdVorbis )Entry.Data;
                     File.WriteAllBytes( res, data.Data );

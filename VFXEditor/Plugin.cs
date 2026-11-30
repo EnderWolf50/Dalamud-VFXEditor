@@ -99,8 +99,9 @@ namespace VfxEditor {
 
         public Plugin( IDalamudPluginInterface pluginInterface ) {
             pluginInterface.Create<Dalamud>();
+            Loc.Init( pluginInterface );
 
-            Dalamud.CommandManager.AddHandler( CommandName, new CommandInfo( OnCommand ) { HelpMessage = "toggle ui" } );
+            Dalamud.CommandManager.AddHandler( CommandName, new CommandInfo( OnCommand ) { HelpMessage = Loc.T( "toggle ui" ) } );
 
             RootLocation = Dalamud.PluginInterface.AssemblyLocation.DirectoryName;
             OtterTex.NativeDll.Initialize( pluginInterface.AssemblyLocation.DirectoryName );
@@ -197,6 +198,7 @@ namespace VfxEditor {
             TmbSpawn.Dispose();
             FileBrowserManager.Dispose();
             ExportDialog.Reset();
+            Loc.Dispose();
         }
     }
 }

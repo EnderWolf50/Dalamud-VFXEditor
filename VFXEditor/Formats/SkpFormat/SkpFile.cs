@@ -109,7 +109,7 @@ namespace VfxEditor.Formats.SkpFormat {
         private void DrawAnimation() {
             if( !Activated.HasFlag( SkpFlags.Animation ) ) return;
 
-            using var tabItem = ImRaii.TabItem( "Animation" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Animation" ) );
             if( !tabItem ) return;
 
             using var _ = ImRaii.PushId( "Animation" );

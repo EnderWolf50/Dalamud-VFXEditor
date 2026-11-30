@@ -127,10 +127,10 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
             var width = ImGui.GetContentRegionAvail().X - 50;
 
             ImGui.SetNextItemWidth( width );
-            ImGui.InputTextWithHint( "Name", TrimPath( GamePath ), ref Name, 255 );
+            ImGui.InputTextWithHint( Loc.T( "Name" ), TrimPath( GamePath ), ref Name, 255 );
 
             ImGui.SetNextItemWidth( width );
-            ImGui.InputText( "Path", ref GamePath, 255 );
+            ImGui.InputText( Loc.T( "Path" ), ref GamePath, 255 );
 
             DrawImage();
             DrawControls();
@@ -149,14 +149,14 @@ namespace VfxEditor.Formats.TextureFormat.Textures {
 
             ImGui.SameLine();
             using( var color = ImRaii.PushColor( ImGuiCol.Text, UiUtils.PARSED_GREEN ) ) {
-                ImGui.Text( "[Replaced]" );
+                ImGui.Text( Loc.T( "[Replaced]" ) );
             }
 
             DrawExportReplaceButtons();
 
             using var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, new Vector2( ImGui.GetStyle().ItemInnerSpacing.X, ImGui.GetStyle().ItemSpacing.Y ) );
             ImGui.SameLine();
-            if( UiUtils.RemoveButton( "Reset" ) ) Plugin.TextureManager.RemoveReplace( this );
+            if( UiUtils.RemoveButton( Loc.T( "Reset" ) ) ) Plugin.TextureManager.RemoveReplace( this );
         }
 
         protected override TextureDataFile GetRawData() => TextureDataFile.LoadFromLocal( WriteLocation );

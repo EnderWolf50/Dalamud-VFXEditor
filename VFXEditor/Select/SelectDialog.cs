@@ -80,8 +80,8 @@ namespace VfxEditor.Select {
             ShowLocal = showLocal;
             Action = action;
 
-            RecentTab = new( this, "Recent", manager.GetConfig().RecentItems );
-            FavoritesTab = new( this, "Favorites", manager.GetConfig().Favorites );
+            RecentTab = new( this, Loc.T( "Recent" ), manager.GetConfig().RecentItems );
+            FavoritesTab = new( this, Loc.T( "Favorites" ), manager.GetConfig().Favorites );
             PenumbraTab = new( this );
         }
 
@@ -112,7 +112,7 @@ namespace VfxEditor.Select {
             if( GameTabs.Count == 0 ) return;
             using var _ = ImRaii.PushId( "Game" );
 
-            using var tabItem = ImRaii.TabItem( "Game Items" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Game Items" ) );
             if( !tabItem ) return;
 
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );

@@ -25,7 +25,7 @@ namespace VfxEditor.PapFormat {
         private bool Exclude = false;
         private ExcludedBonesConfiguration SelectedExcludeList;
 
-        public PapGltfImportModal( PapMotion motion, int index, string importPath ) : base( "Animation Import", true ) {
+        public PapGltfImportModal( PapMotion motion, int index, string importPath ) : base( Loc.T( "Animation Import" ), true ) {
             Motion = motion;
             HavokIndex = index;
             ImportPath = importPath;
@@ -52,7 +52,7 @@ namespace VfxEditor.PapFormat {
         }
 
         protected override void DrawBody() {
-            if( UiUtils.IconButton( FontAwesomeIcon.InfoCircle, "Wiki" ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations" );
+            if( UiUtils.IconButton( FontAwesomeIcon.InfoCircle, Loc.T( "Wiki" ) ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations" );
 
             using var nodes = ImRaii.TreeNode( "Nodes Being Imported" );
             if( nodes ) {
@@ -64,7 +64,7 @@ namespace VfxEditor.PapFormat {
             }
 
             var text = AnimationNames.Count == 0 ? "[NONE]" : AnimationNames[AnimationIndex];
-            using( var combo = ImRaii.Combo( "Animation to Import", text ) ) {
+            using( var combo = ImRaii.Combo( Loc.T( "Animation to Import" ), text ) ) {
                 if( combo ) {
                     for( var i = 0; i < AnimationNames.Count; i++ ) {
                         using var _ = ImRaii.PushId( i );
@@ -75,7 +75,7 @@ namespace VfxEditor.PapFormat {
                 }
             }
 
-            ImGui.Checkbox( "Compress Animation", ref Compress );
+            ImGui.Checkbox( Loc.T( "Compress Animation" ), ref Compress );
             ImGui.Checkbox( "Skip Bones Unanimated in Original Motion", ref SkipOriginal );
             ImGui.Checkbox( "Exclude Bones", ref Exclude );
 
@@ -88,7 +88,7 @@ namespace VfxEditor.PapFormat {
 
         private void DrawExclude() {
             using( var spacing = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
-                if( ImGui.BeginCombo( "##List", SelectedExcludeList == null ? "[NONE]" : SelectedExcludeList.Name ) ) {
+                if( ImGui.BeginCombo( "##List", SelectedExcludeList == null ? Loc.T( "[NONE]" ) : SelectedExcludeList.Name ) ) {
                     using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {
                         if( ImGui.Selectable( FontAwesomeIcon.Plus.ToIconString(), false, ImGuiSelectableFlags.SpanAllColumns ) ) {
                             var newList = new ExcludedBonesConfiguration();
@@ -102,7 +102,7 @@ namespace VfxEditor.PapFormat {
                     ImGui.Separator();
 
                     using( var _ = ImRaii.PushColor( ImGuiCol.Text, ImGui.GetColorU32( ImGuiCol.TextDisabled ) ) ) {
-                        if( ImGui.Selectable( "[NONE]" ) ) SelectedExcludeList = null;
+                        if( ImGui.Selectable( Loc.T( "[NONE]" ) ) ) SelectedExcludeList = null;
                     }
 
                     foreach( var item in Plugin.Configuration.ExcludedBones ) {
@@ -155,7 +155,7 @@ namespace VfxEditor.PapFormat {
                     ( !Exclude || SelectedExcludeList == null ) ? [] : SelectedExcludeList.Bones.Select( x => x.BoneName ).Where( x => !string.IsNullOrEmpty( x ) ).ToList(),
                     ImportPath );
             } ) );
-            Dalamud.OkNotification( "Havok data imported" );
+            Dalamud.OkNotification( Loc.T( "Havok data imported" ) );
         }
     }
 }

@@ -77,7 +77,7 @@ namespace VfxEditor.Select {
 
             var resetScroll = false;
             DrawExtra();
-            if( ImGui.InputTextWithHint( "##Search", "Search", ref SearchInput, 255 ) ) {
+            if( ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref SearchInput, 255 ) ) {
                 Searched = Items.Where( x => CheckMatch( x, SearchInput ) ).ToList();
                 resetScroll = true;
             }
@@ -152,7 +152,7 @@ namespace VfxEditor.Select {
 
             ImGui.TableNextColumn();
 
-            if( Selected == null ) ImGui.Text( "Select an item..." );
+            if( Selected == null ) ImGui.Text( Loc.T( "Select an item..." ) );
             else DrawInner();
         }
 
@@ -219,7 +219,7 @@ namespace VfxEditor.Select {
                 if( ISelectItemWithIcon.HasIcon( Selected, out var iconId ) ) DrawIcon( iconId );
                 DrawSelected();
             }
-            else ImGui.Text( "No data found" );
+            else ImGui.Text( Loc.T( "No data found" ) );
         }
 
         private async void LoadItemAsync( T item ) {

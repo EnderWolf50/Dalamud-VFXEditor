@@ -6,8 +6,8 @@ namespace VfxEditor.Select.Formats {
     public class MtrlSelectDialog : SelectDialog {
         public MtrlSelectDialog( string id, MtrlManager manager, bool isSourceDialog ) : base( id, "mtrl", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new ItemTabMtrl( this, "Item" ),
-                new CharacterTabMtrl( this, "Character" ),
+                new ItemTabMtrl( this, Loc.T( "Item" ) ),
+                new CharacterTabMtrl( this, Loc.T( "Character" ) ),
             ] );
         }
     }

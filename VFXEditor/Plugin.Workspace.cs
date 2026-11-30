@@ -84,7 +84,7 @@ namespace VfxEditor {
         }
 
         private static void OpenWorkspace( bool reset ) {
-            FileBrowserManager.OpenFileDialog( "Select a Workspace File", "Workspace{.vfxworkspace,.json},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a Workspace File" ), "Workspace{.vfxworkspace,.json},.*", ( ok, res ) => {
                 if( !ok ) return;
                 try {
                     var extension = new FileInfo( res ).Extension;
@@ -151,7 +151,7 @@ namespace VfxEditor {
         }
 
         private static void DrawLoadingDialog() {
-            if( ImGui.Begin( "Loading Workspace...", ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoDocking ) ) {
+            if( ImGui.Begin( Loc.T( "Loading Workspace..." ), ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoDocking ) ) {
                 var count = WorkspaceFileCount == 0 ? 0 : Managers.Where( x => x != null ).Select( x => x.GetDocuments().Count() ).Sum();
                 ImGui.Text( $"{count} / {WorkspaceFileCount}" );
 
@@ -180,7 +180,7 @@ namespace VfxEditor {
         }
 
         private static void SaveAsWorkspace() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".vfxworkspace", "workspace", "vfxworkspace", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".vfxworkspace", "workspace", "vfxworkspace", ( ok, res ) => {
                 if( !ok ) return;
                 ExportWorkspace( res );
                 Configuration.AddRecentWorkspace( res );

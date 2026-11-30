@@ -163,7 +163,7 @@ namespace VfxEditor.Select {
 
             ImGui.TableNextColumn(); // Path
             if( displayPath.Contains( "/action.pap" ) ) {
-                SelectUiUtils.DisplayPathWarning( displayPath, "Be careful about modifying this file, as it contains dozens of animations for every job" );
+                SelectUiUtils.DisplayPathWarning( displayPath, Loc.T( "Be careful about modifying this file, as it contains dozens of animations for every job" ) );
             }
             else SelectUiUtils.DisplayPath( displayPath );
 

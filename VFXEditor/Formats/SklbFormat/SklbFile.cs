@@ -100,7 +100,7 @@ namespace VfxEditor.SklbFormat {
         }
 
         private void DrawData() {
-            using var tabItem = ImRaii.TabItem( "Data" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Data" ) );
             if( !tabItem ) return;
 
             using var _ = ImRaii.PushId( "Data" );

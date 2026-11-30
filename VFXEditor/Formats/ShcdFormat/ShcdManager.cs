@@ -4,9 +4,9 @@ using VfxEditor.Utils;
 
 namespace VfxEditor.Formats.ShcdFormat {
     public unsafe class ShcdManager : FileManager<ShcdDocument, ShcdFile, WorkspaceMetaBasic> {
-        public ShcdManager() : base( "Shcd Editor", "Shcd" ) {
-            SourceSelect = new ShcdSelectDialog( "Shcd Select [LOADED]", this, true );
-            ReplaceSelect = new ShcdSelectDialog( "Shcd Select [REPLACED]", this, false );
+        public ShcdManager() : base( Loc.T( "Shcd Editor" ), "Shcd" ) {
+            SourceSelect = new ShcdSelectDialog( Loc.T( "Shcd Select [LOADED]" ), this, true );
+            ReplaceSelect = new ShcdSelectDialog( Loc.T( "Shcd Select [REPLACED]" ), this, false );
         }
 
         protected override ShcdDocument GetNewDocument() => new( this, NewWriteLocation );

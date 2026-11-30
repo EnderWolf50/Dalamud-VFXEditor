@@ -5,9 +5,9 @@ using VfxEditor.Utils;
 
 namespace VfxEditor.SklbFormat {
     public class SklbManager : FileManager<SklbDocument, SklbFile, WorkspaceMetaBasic> {
-        public SklbManager() : base( "Sklb Editor", "Sklb" ) {
-            SourceSelect = new SklbSelectDialog( "Sklb Select [LOADED]", this, true );
-            ReplaceSelect = new SklbSelectDialog( "Sklb Select [REPLACED]", this, false );
+        public SklbManager() : base( Loc.T( "Sklb Editor" ), "Sklb" ) {
+            SourceSelect = new SklbSelectDialog( Loc.T( "Sklb Select [LOADED]" ), this, true );
+            ReplaceSelect = new SklbSelectDialog( Loc.T( "Sklb Select [REPLACED]" ), this, false );
         }
 
         protected override SklbDocument GetNewDocument() => new( this, NewWriteLocation );

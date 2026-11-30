@@ -224,21 +224,21 @@ namespace VfxEditor.Formats.TextureFormat {
         }
 
         public void SavePngDialog() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".png", "ExportedTexture", "png", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".png", "ExportedTexture", "png", ( ok, res ) => {
                 if( !ok ) return;
                 SaveAsPng( res );
             } );
         }
 
         public void SaveDdsDialog() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".dds", "ExportedTexture", "dds", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".dds", "ExportedTexture", "dds", ( ok, res ) => {
                 if( !ok ) return;
                 SaveAsDds( res );
             } );
         }
 
         public void SaveTexDialog( string ext ) {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", $".{ext}", "ExportedTexture", ext, ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), $".{ext}", "ExportedTexture", ext, ( ok, res ) => {
                 if( !ok ) return;
                 File.WriteAllBytes( res, GetAllData() );
             } );

@@ -4,9 +4,9 @@ using VfxEditor.Utils;
 
 namespace VfxEditor.UldFormat {
     public unsafe class UldManager : FileManager<UldDocument, UldFile, WorkspaceMetaRenamed> {
-        public UldManager() : base( "Uld Editor", "Uld" ) {
-            SourceSelect = new UldSelectDialog( "Uld Select [LOADED]", this, true );
-            ReplaceSelect = new UldSelectDialog( "Uld Select [REPLACED]", this, false );
+        public UldManager() : base( Loc.T( "Uld Editor" ), "Uld" ) {
+            SourceSelect = new UldSelectDialog( Loc.T( "Uld Select [LOADED]" ), this, true );
+            ReplaceSelect = new UldSelectDialog( Loc.T( "Uld Select [REPLACED]" ), this, false );
         }
 
         protected override UldDocument GetNewDocument() => new( this, NewWriteLocation );

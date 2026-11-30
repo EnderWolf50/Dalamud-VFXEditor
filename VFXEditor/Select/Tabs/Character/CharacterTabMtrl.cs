@@ -35,23 +35,23 @@ namespace VfxEditor.Select.Tabs.Character {
             using var tabBar = ImRaii.TabBar( "Tabs" );
             if( !tabBar ) return;
 
-            if( ImGui.BeginTabItem( "Faces" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Faces" ) ) ) {
                 Dialog.DrawPaths( Loaded.Faces, Selected.Name, SelectResultType.GameCharacter );
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Bodies" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Bodies" ) ) ) {
                 Dialog.DrawPaths( Loaded.Bodies, Selected.Name, SelectResultType.GameCharacter );
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Hairs" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Hairs" ) ) ) {
                 Dialog.DrawPaths( Loaded.Hairs, Selected.Name, SelectResultType.GameCharacter );
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Ears" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Ears" ) ) ) {
                 Dialog.DrawPaths( Loaded.Ears, Selected.Name, SelectResultType.GameCharacter );
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Tails" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Tails" ) ) ) {
                 Dialog.DrawPaths( Loaded.Tails, Selected.Name, SelectResultType.GameCharacter );
                 ImGui.EndTabItem();
             }

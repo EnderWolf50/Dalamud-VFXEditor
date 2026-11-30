@@ -1,8 +1,8 @@
 {
     "Author": "ocealot",
     "Name": "VFXEditor",
-    "Punchline": "VFX editor and viewer",
-    "Description": "VFX, animation, and sound editing plugin. Icon by PAPACHIN",
+    "Punchline": "VFX 編輯器與檢視器",
+    "Description": "VFX、動畫與音效編輯插件。圖示由 PAPACHIN 製作",
     "InternalName": "VFXEditor",
     "AssemblyVersion": "1.9.2.8",
     "RepoUrl": "https://github.com/0ceal0t/Dalamud-VFXEditor",

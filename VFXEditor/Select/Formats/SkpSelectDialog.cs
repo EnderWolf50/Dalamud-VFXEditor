@@ -6,8 +6,8 @@ namespace VfxEditor.Select.Formats {
     public class SkpSelectDialog : SelectDialog {
         public SkpSelectDialog( string id, SkpManager manager, bool isSourceDialog ) : base( id, "skp", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new SkeletonTabNpc( this, "Npc", "skl", "skp"),
-                new CharacterTabSkeleton( this, "Character", "skl", "skp", false )
+                new SkeletonTabNpc( this, Loc.T( "Npc" ), "skl", "skp"),
+                new CharacterTabSkeleton( this, Loc.T( "Character" ), "skl", "skp", false )
             ] );
         }
     }

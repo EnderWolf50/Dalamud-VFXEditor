@@ -113,17 +113,17 @@ namespace VfxEditor.Library.Components {
             using var popup = ImRaii.Popup( "Popup" );
             if( !popup ) return false;
 
-            if( UiUtils.IconSelectable( FontAwesomeIcon.FolderPlus, "New Sub-Folder" ) ) {
+            if( UiUtils.IconSelectable( FontAwesomeIcon.FolderPlus, Loc.T( "New Sub-Folder" ) ) ) {
                 var newFolder = new LibraryFolder( this, "New Folder", UiUtils.RandomString( 12 ), [] );
                 Add( newFolder );
                 library.Save();
                 return true;
             }
 
-            if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, "Delete" ) ) {
+            if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) {
                 Plugin.AddModal( new TextModal(
-                    "Delete Folder",
-                    "Are you sure you want to delete this folder?",
+                    Loc.T( "Delete Folder" ),
+                    Loc.T( "Are you sure you want to delete this folder?" ),
                     () => {
                         Cleanup();
                         Parent.Remove( this );

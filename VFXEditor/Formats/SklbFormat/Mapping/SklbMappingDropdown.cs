@@ -23,7 +23,7 @@ namespace VfxEditor.SklbFormat.Mapping {
         protected override void DrawControls() => DrawNewDeleteControls( OnNew, OnDelete );
 
         private unsafe void OnNew() {
-            FileBrowserManager.OpenFileDialog( "Select a Skeleton", "Skeleton{.hkx,.sklb},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a Skeleton" ), "Skeleton{.hkx,.sklb},.*", ( ok, res ) => {
                 if( !ok ) return;
 
                 var hkxPath = res;

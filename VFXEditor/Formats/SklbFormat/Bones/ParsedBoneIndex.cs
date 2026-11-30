@@ -32,7 +32,7 @@ namespace VfxEditor.SklbFormat.Bones {
             using var combo = ImRaii.Combo( Name, text );
             if( !combo ) return;
 
-            if( ImGui.Selectable( "[NONE]", Value == -1 ) ) {
+            if( ImGui.Selectable( Loc.T( "[NONE]" ), Value == -1 ) ) {
                 CommandManager.Add( new ParsedSimpleCommand<int>( this, -1 ) );
             }
 

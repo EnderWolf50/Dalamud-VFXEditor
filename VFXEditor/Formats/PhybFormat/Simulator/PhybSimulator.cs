@@ -150,7 +150,7 @@ namespace VfxEditor.PhybFormat.Simulator {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) Params.Draw();
             }
 

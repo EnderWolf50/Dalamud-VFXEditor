@@ -75,12 +75,12 @@ namespace VfxEditor.FileBrowser {
                 var confirmed = false;
                 var open = true;
 
-                var name = "Overwrite This File?";
+                var name = Loc.T( "Overwrite This File?" );
                 ImGui.OpenPopup( name );
                 if( ImGui.BeginPopupModal( name, ref open, ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.NoResize | ImGuiWindowFlags.NoMove ) ) {
-                    if( ImGui.Checkbox( "Never ask me again", ref Plugin.Configuration.FileBrowserOverwriteDontAsk ) ) Plugin.Configuration.Save();
+                    if( ImGui.Checkbox( Loc.T( "Never ask me again" ), ref Plugin.Configuration.FileBrowserOverwriteDontAsk ) ) Plugin.Configuration.Save();
 
-                    if( ImGui.Button( "OK", new Vector2( 120, 0 ) ) ) {
+                    if( ImGui.Button( Loc.T( "OK" ), new Vector2( 120, 0 ) ) ) {
                         WaitingForConfirmation = false;
                         IsOk = true;
                         confirmed = true;
@@ -89,7 +89,7 @@ namespace VfxEditor.FileBrowser {
 
                     ImGui.SameLine();
                     using var style = ImRaii.PushColor( ImGuiCol.Button, UiUtils.RED_COLOR );
-                    if( ImGui.Button( "Cancel", new Vector2( 120, 0 ) ) ) {
+                    if( ImGui.Button( Loc.T( "Cancel" ), new Vector2( 120, 0 ) ) ) {
                         WaitingForConfirmation = false;
                         IsOk = false;
                         confirmed = false;

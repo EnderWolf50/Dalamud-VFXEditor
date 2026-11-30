@@ -4,9 +4,9 @@ using VfxEditor.Utils;
 
 namespace VfxEditor.Formats.KdbFormat {
     public class KdbManager : FileManager<KdbDocument, KdbFile, WorkspaceMetaBasic> {
-        public KdbManager() : base( "Kdb Editor", "Kdb" ) {
-            SourceSelect = new KdbSelectDialog( "Kdb Select [LOADED]", this, true );
-            ReplaceSelect = new KdbSelectDialog( "Kdb Select [REPLACED]", this, false );
+        public KdbManager() : base( Loc.T( "Kdb Editor" ), "Kdb" ) {
+            SourceSelect = new KdbSelectDialog( Loc.T( "Kdb Select [LOADED]" ), this, true );
+            ReplaceSelect = new KdbSelectDialog( Loc.T( "Kdb Select [REPLACED]" ), this, false );
         }
 
         protected override KdbDocument GetNewDocument() => new( this, NewWriteLocation );

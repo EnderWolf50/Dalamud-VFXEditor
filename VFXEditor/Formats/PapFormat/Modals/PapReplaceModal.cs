@@ -11,7 +11,7 @@ namespace VfxEditor.PapFormat {
 
         private int Index;
 
-        public PapReplaceModal( PapMotion motion, int index, string importPath ) : base( "Animation Index", true ) {
+        public PapReplaceModal( PapMotion motion, int index, string importPath ) : base( Loc.T( "Animation Index" ), true ) {
             Motion = motion;
             HavokIndex = index;
             ImportPath = importPath;
@@ -19,7 +19,7 @@ namespace VfxEditor.PapFormat {
 
         protected override void DrawBody() {
             ImGui.PushTextWrapPos( 240 );
-            ImGui.TextWrapped( "Select the index of the animation being imported" );
+            ImGui.TextWrapped( Loc.T( "Select the index of the animation being imported" ) );
             ImGui.PopTextWrapPos();
 
             ImGui.InputInt( "##Index", ref Index );
@@ -41,7 +41,7 @@ namespace VfxEditor.PapFormat {
                 container->Animations = HavokData.CreateArray( Motion.File.Handles, ( uint )container->Animations.Flags, anims, sizeof( nint ) );
                 container->Bindings = HavokData.CreateArray( Motion.File.Handles, ( uint )container->Bindings.Flags, bindings, sizeof( nint ) );
             } ) );
-            Dalamud.OkNotification( "Havok data replaced" );
+            Dalamud.OkNotification( Loc.T( "Havok data replaced" ) );
         }
     }
 }

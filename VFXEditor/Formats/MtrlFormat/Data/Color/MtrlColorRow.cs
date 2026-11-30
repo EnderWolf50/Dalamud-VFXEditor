@@ -112,7 +112,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Color {
         }
 
         protected override void DrawTabs() {
-            using( var tab = ImRaii.TabItem( "Color" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Color" ) ) ) {
                 if( tab ) {
                     Shader.Draw();
                     Diffuse.Draw();
@@ -142,7 +142,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Color {
                 }
             }
 
-            using( var tab = ImRaii.TabItem( "Unknown" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Unknown" ) ) ) {
                 if( tab ) {
                     Unknown1.Draw();
                     Unknown2.Draw();

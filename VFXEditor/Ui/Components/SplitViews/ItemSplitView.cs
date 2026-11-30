@@ -21,7 +21,7 @@ namespace VfxEditor.Ui.Components.SplitViews {
         protected abstract bool DrawLeftItem( T item, int idx );
 
         protected override void DrawRightColumn() {
-            if( Selected == null ) ImGui.TextDisabled( "Select an item..." );
+            if( Selected == null ) ImGui.TextDisabled( Loc.T( "Select an item..." ) );
             else DrawSelected();
         }
 

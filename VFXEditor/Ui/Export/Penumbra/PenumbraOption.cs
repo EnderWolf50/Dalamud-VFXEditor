@@ -23,13 +23,13 @@ namespace VfxEditor.Ui.Export.Penumbra {
         }
 
         public void Draw() {
-            ImGui.InputTextWithHint( "##Name", "Name", ref Name, 255 );
+            ImGui.InputTextWithHint( "##Name", Loc.T( "Name" ), ref Name, 255 );
 
-            ImGui.Checkbox( "Default", ref Default );
+            ImGui.Checkbox( Loc.T( "Default" ), ref Default );
 
             ImGui.SameLine();
             ImGui.SetNextItemWidth( 30 );
-            ImGui.InputInt( "Priority", ref Priority, 0 );
+            ImGui.InputInt( Loc.T( "Priority" ), ref Priority, 0 );
 
             ImGui.Separator();
 

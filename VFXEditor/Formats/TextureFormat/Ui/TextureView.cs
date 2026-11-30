@@ -56,10 +56,10 @@ namespace VfxEditor.Formats.TextureFormat.Ui {
                 ImGui.SameLine();
             }
 
-            if( UiUtils.IconButton( FontAwesomeIcon.Download, "Extract" ) ) ImGui.OpenPopup( "ExtractTex" );
+            if( UiUtils.IconButton( FontAwesomeIcon.Download, Loc.T( "Extract" ) ) ) ImGui.OpenPopup( "ExtractTex" );
 
             ImGui.SameLine();
-            ImGui.InputTextWithHint( "##Search", "Search", ref SearchText, 255 );
+            ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref SearchText, 255 );
 
             // ==== IMPORT ==========
 
@@ -111,7 +111,7 @@ namespace VfxEditor.Formats.TextureFormat.Ui {
 
         protected override void DrawLeftColumn() {
             if( Items.Count == 0 ) {
-                ImGui.TextDisabled( "No textures have been replaced..." );
+                ImGui.TextDisabled( Loc.T( "No textures have been replaced..." ) );
                 return;
             }
 

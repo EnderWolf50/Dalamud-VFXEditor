@@ -38,7 +38,7 @@ namespace VfxEditor {
                 ret = true;
             }
 
-            var inputPreview = unassigned ? "[NONE]" : $"{Key.GetFancyName()}";
+            var inputPreview = unassigned ? Loc.T( "[NONE]" ) : $"{Key.GetFancyName()}";
             ImGui.SetNextItemWidth( 100f );
             ImGui.SameLine();
             ImGui.InputText( "##Input", ref inputPreview, 255, ImGuiInputTextFlags.ReadOnly );

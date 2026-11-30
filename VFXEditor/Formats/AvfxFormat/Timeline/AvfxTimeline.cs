@@ -114,7 +114,7 @@ namespace VfxEditor.AvfxFormat {
         }
 
         private void DrawParameters() {
-            using var tabItem = ImRaii.TabItem( "Parameters" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Parameters" ) );
             if( !tabItem ) return;
 
             using var child = ImRaii.Child( "Child" );

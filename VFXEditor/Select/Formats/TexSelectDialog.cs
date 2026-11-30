@@ -7,8 +7,8 @@ namespace VfxEditor.Select.Formats {
     public class TexSelectDialog : SelectDialog {
         public TexSelectDialog( string id, TextureManager manager, bool showLocal, Action<SelectResult> action ) : base( id, "atex|tex", manager, showLocal, action ) {
             GameTabs.AddRange( [
-                new ActionTabTex( this, "Action" ),
-                new StatusTabTex( this, "Status" ),
+                new ActionTabTex( this, Loc.T( "Action" ) ),
+                new StatusTabTex( this, Loc.T( "Status" ) ),
             ] );
         }
     }

@@ -22,8 +22,8 @@ namespace VfxEditor.FileManager {
 
         protected SelectResult Source;
         protected SelectResult Replace;
-        public string SourceDisplay => Source == null ? "[NONE]" : Source.DisplayString;
-        public string ReplaceDisplay => Replace == null ? "[NONE]" : Replace.DisplayString;
+        public string SourceDisplay => Source == null ? Loc.T( "[NONE]" ) : Source.DisplayString;
+        public string ReplaceDisplay => Replace == null ? Loc.T( "[NONE]" ) : Replace.DisplayString;
         public string ReplacePath => ( Disabled || Replace == null ) ? "" : Replace.Path;
         protected bool Disabled = false;
 
@@ -219,7 +219,7 @@ namespace VfxEditor.FileManager {
 
         public void Draw() {
             if( Plugin.Configuration.WriteLocationError ) {
-                ImGui.TextWrapped( $"VFXEditor does not have access to {Plugin.Configuration.WriteLocation}. Please go to [File > Settings] and change it, then restart your game" );
+                ImGui.TextWrapped( Loc.F( "VFXEditor does not have access to {0}. Please go to [File > Settings] and change it, then restart your game", Plugin.Configuration.WriteLocation ) );
                 return;
             }
 
@@ -303,15 +303,15 @@ namespace VfxEditor.FileManager {
                 drawList.AddTriangleFilled( bottomRight, bottomRight + new Vector2( -arrowWidth, arrowHeight / 2 ), bottomRight + new Vector2( -arrowWidth, -arrowHeight / 2 ), color );
             }
 
-            if( hovered ) UiUtils.Tooltip( "Toggle replacement", true );
+            if( hovered ) UiUtils.Tooltip( Loc.T( "Toggle replacement" ), true );
 
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
             ImGui.SetCursorPosX( ImGui.GetCursorPosX() + 25 );
-            ImGui.Text( $"Loaded {Id}" );
+            ImGui.Text( Loc.F( "Loaded {0}", Id ) );
 
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
             ImGui.SetCursorPosX( ImGui.GetCursorPosX() + 25 );
-            ImGui.Text( $"{Id} Being Replaced" );
+            ImGui.Text( Loc.F( "{0} Being Replaced", Id ) );
         }
 
         private static float DegreesToRadians( float degrees ) => MathF.PI / 180 * degrees;
@@ -363,12 +363,12 @@ namespace VfxEditor.FileManager {
                 ImGui.SameLine();
                 if( ImGui.Button( FontAwesomeIcon.Sync.ToIconString() ) ) {
                     Manager.SetSource( Source );
-                    Dalamud.OkNotification( "Reloaded " + Source.Path );
+                    Dalamud.OkNotification( Loc.T( "Reloaded " ) + Source.Path );
                 }
                 ImGui.SameLine();
                 if( ImGui.Button( FontAwesomeIcon.Upload.ToIconString() ) ) {
                     System.IO.File.WriteAllBytes( Source.Path, File.ToBytes() );
-                    Dalamud.OkNotification( "Exported to " + Source.Path );
+                    Dalamud.OkNotification( Loc.T( "Exported to " ) + Source.Path );
                 }
             }
 
@@ -432,7 +432,7 @@ namespace VfxEditor.FileManager {
             using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {
                 if( ImGui.Button( FontAwesomeIcon.Download.ToIconString() ) ) ExportRawDialog();
             }
-            UiUtils.Tooltip( "Export as a raw file" );
+            UiUtils.Tooltip( Loc.T( "Export as a raw file" ) );
 
             ImGui.SameLine();
             UiUtils.ShowVerifiedStatus( Verified );
@@ -493,7 +493,7 @@ namespace VfxEditor.FileManager {
             var buttonWidth = ImGui.GetContentRegionMax().X - ImGui.GetStyle().FramePadding.X * 2;
 
             ImGui.PushStyleColor( ImGuiCol.Button, new Vector4( 0.41764705882f, 0.41764705882f, 0.41764705882f, 1 ) );
-            if( ImGui.Button( "Wiki + Guides", new Vector2( buttonWidth, 0 ) ) ) {
+            if( ImGui.Button( Loc.T( "Wiki + Guides" ), new Vector2( buttonWidth, 0 ) ) ) {
                 UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki" );
             }
             ImGui.PopStyleColor();
@@ -501,7 +501,7 @@ namespace VfxEditor.FileManager {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
             ImGui.PushStyleColor( ImGuiCol.Button, new Vector4( 0.21764705882f, 0.21764705882f, 0.21764705882f, 1 ) );
-            if( ImGui.Button( "Github", new Vector2( buttonWidth, 0 ) ) ) {
+            if( ImGui.Button( Loc.T( "Github" ), new Vector2( buttonWidth, 0 ) ) ) {
                 UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor" );
             }
             ImGui.PopStyleColor();
@@ -509,7 +509,7 @@ namespace VfxEditor.FileManager {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
             ImGui.PushStyleColor( ImGuiCol.Button, new Vector4( 0.21764705882f, 0.21764705882f, 0.21764705882f, 1 ) );
-            if( ImGui.Button( "Report an Issue", new Vector2( buttonWidth, 0 ) ) ) {
+            if( ImGui.Button( Loc.T( "Report an Issue" ), new Vector2( buttonWidth, 0 ) ) ) {
                 UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/issues" );
             }
             ImGui.PopStyleColor();
@@ -517,7 +517,7 @@ namespace VfxEditor.FileManager {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
             ImGui.PushStyleColor( ImGuiCol.Button, new Vector4( 0.33725490196f, 0.38431372549f, 0.96470588235f, 1 ) );
-            if( ImGui.Button( "XIVLauncher Discord", new Vector2( buttonWidth, 0 ) ) ) {
+            if( ImGui.Button( Loc.T( "XIVLauncher Discord" ), new Vector2( buttonWidth, 0 ) ) ) {
                 UiUtils.OpenUrl( "https://discord.gg/3NMcUV5" );
             }
             ImGui.PopStyleColor();

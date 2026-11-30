@@ -67,7 +67,7 @@ namespace VfxEditor.Formats.MtrlFormat.Data.Color {
         }
 
         protected override void DrawTabs() {
-            using( var tab = ImRaii.TabItem( "Color" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Color" ) ) ) {
                 if( tab ) {
                     Diffuse.Draw();
                     SpecularStrength.Draw();

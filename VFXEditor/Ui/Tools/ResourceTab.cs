@@ -25,7 +25,7 @@ namespace VfxEditor.Ui.Tools {
 
             if( resourceHandler == null ) return;
 
-            ImGui.InputTextWithHint( "##ResourceManager/Search", "Search", ref Search, 256 );
+            ImGui.InputTextWithHint( "##ResourceManager/Search", Loc.T( "Search" ), ref Search, 256 );
 
             if( !ImGui.BeginChild( "##ResourceManager", -Vector2.One, true ) ) return;
 
@@ -91,7 +91,7 @@ namespace VfxEditor.Ui.Tools {
 
             ImGui.TableSetupColumn( "Hash", ImGuiTableColumnFlags.WidthFixed, 100 * ImGuiHelpers.GlobalScale );
             ImGui.TableSetupColumn( "Ptr", ImGuiTableColumnFlags.WidthFixed, 100 * ImGuiHelpers.GlobalScale );
-            ImGui.TableSetupColumn( "Path", ImGuiTableColumnFlags.WidthFixed,
+            ImGui.TableSetupColumn( Loc.T( "Path" ), ImGuiTableColumnFlags.WidthFixed,
                 ( ImGui.GetWindowContentRegionMax().X - ImGui.GetWindowContentRegionMin().X ) - 300 * ImGuiHelpers.GlobalScale );
             ImGui.TableSetupColumn( "Refs", ImGuiTableColumnFlags.WidthFixed, 30 * ImGuiHelpers.GlobalScale );
             ImGui.TableHeadersRow();

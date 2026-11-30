@@ -252,7 +252,7 @@ namespace VfxEditor.Formats.MdlFormat {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) DrawParameters();
             }
 
@@ -308,7 +308,7 @@ namespace VfxEditor.Formats.MdlFormat {
                 if( tab ) BoneBoxView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Unknown" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Unknown" ) ) ) {
                 if( tab ) UnknownBoundingBox.Draw();
             }
 

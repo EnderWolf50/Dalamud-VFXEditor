@@ -10,9 +10,9 @@ namespace VfxEditor.ScdFormat {
         public static string ConvertWav => Path.Combine( Plugin.Configuration.WriteLocation, "temp_out.wav" ).Replace( '\\', '/' );
         public static string ConvertOgg => Path.Combine( Plugin.Configuration.WriteLocation, "temp_out.ogg" ).Replace( '\\', '/' );
 
-        public ScdManager() : base( "Scd Editor", "Scd" ) {
-            SourceSelect = new ScdSelectDialog( "Scd Select [LOADED]", this, true );
-            ReplaceSelect = new ScdSelectDialog( "Scd Select [REPLACED]", this, false );
+        public ScdManager() : base( Loc.T( "Scd Editor" ), "Scd" ) {
+            SourceSelect = new ScdSelectDialog( Loc.T( "Scd Select [LOADED]" ), this, true );
+            ReplaceSelect = new ScdSelectDialog( Loc.T( "Scd Select [REPLACED]" ), this, false );
         }
 
         protected override ScdDocument GetNewDocument() => new( this, NewWriteLocation );

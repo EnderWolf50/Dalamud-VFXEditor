@@ -26,16 +26,16 @@ namespace VfxEditor.AvfxFormat.Dialogs {
         public void Draw() {
             using var _ = ImRaii.PushId( "##ExportDialog" );
 
-            ImGui.Checkbox( "Export Dependencies", ref ExportDependencies );
+            ImGui.Checkbox( Loc.T( "Export Dependencies" ), ref ExportDependencies );
 
             ImGui.SameLine();
             UiUtils.HelpMarker( @"Exports the selected items, as well as any dependencies they have (such as particles depending on textures). It is recommended to leave this selected." );
 
             ImGui.SameLine();
-            if( ImGui.Button( "Reset" ) ) Reset();
+            if( ImGui.Button( Loc.T( "Reset" ) ) ) Reset();
 
             ImGui.SameLine();
-            if( ImGui.Button( "Export" ) ) SaveDialog();
+            if( ImGui.Button( Loc.T( "Export" ) ) ) SaveDialog();
 
             using var child = ImRaii.Child( "Child", new( -1, -1 ), true );
             Categories.ForEach( cat => cat.Draw() );
@@ -59,7 +59,7 @@ namespace VfxEditor.AvfxFormat.Dialogs {
         }
 
         public void SaveDialog() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".vfxedit2,.*", "ExportedVfx", "vfxedit2", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".vfxedit2,.*", "ExportedVfx", "vfxedit2", ( ok, res ) => {
                 if( !ok ) return;
                 AvfxFile.Export( GetSelected(), res, ExportDependencies );
                 Plugin.AvfxManager?.ExportDialog.Hide();

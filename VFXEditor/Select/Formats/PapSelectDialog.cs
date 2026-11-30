@@ -14,17 +14,17 @@ namespace VfxEditor.Select.Formats {
     public class PapSelectDialog : SelectDialog {
         public PapSelectDialog( string id, PapManager manager, bool isSourceDialog ) : base( id, "pap", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new ItemTabPap( this, "Weapon" ),
-                new ActionTabPap( this, "Action" ),
-                new ActionTabPapNonPlayer( this, "Non-Player Action" ),
-                new EmoteTabPap( this, "Emote" ),
-                new NpcTabPap( this, "Npc" ),
-                new MountTabPap( this, "Mount" ),
-                new CharacterTabPap( this, "Character" ),
-                new JobTab( this, "Job" ),
-                new EventTab (this, "Cutscene (Human)" ),
-                new EventBaseTab (this, "Ambient NPC (Human)" ),
-                new CommonTabPap (this, "Common" ),
+                new ItemTabPap( this, Loc.T( "Weapon" ) ),
+                new ActionTabPap( this, Loc.T( "Action" ) ),
+                new ActionTabPapNonPlayer( this, Loc.T( "Non-Player Action" ) ),
+                new EmoteTabPap( this, Loc.T( "Emote" ) ),
+                new NpcTabPap( this, Loc.T( "Npc" ) ),
+                new MountTabPap( this, Loc.T( "Mount" ) ),
+                new CharacterTabPap( this, Loc.T( "Character" ) ),
+                new JobTab( this, Loc.T( "Job" ) ),
+                new EventTab (this, Loc.T( "Cutscene (Human)" ) ),
+                new EventBaseTab (this, Loc.T( "Ambient NPC (Human)" ) ),
+                new CommonTabPap (this, Loc.T( "Common" ) ),
             ] );
         }
     }

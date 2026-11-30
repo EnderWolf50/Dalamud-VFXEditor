@@ -23,7 +23,7 @@ namespace VfxEditor.Library {
 
         private string ComboSearchInput = string.Empty;
 
-        public LibraryManager() : base( "Library", false, new( 500, 750 ), Plugin.WindowSystem ) {
+        public LibraryManager() : base( Loc.T( "Library" ), false, new( 500, 750 ), Plugin.WindowSystem ) {
             NodeRoot = new( Plugin.Configuration.VFXNodeLibraryItems );
             TextureRoot = new( Plugin.Configuration.VfxTextureLibraryItems );
             RootPath = Plugin.Configuration.WriteLocation;
@@ -46,7 +46,7 @@ namespace VfxEditor.Library {
             }
 
             ImGui.SameLine();
-            ImGui.InputTextWithHint( "##Search", "Search", ref SearchInput, 255 );
+            ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref SearchInput, 255 );
 
             // Info circle
 
@@ -54,7 +54,7 @@ namespace VfxEditor.Library {
                 ImGui.SameLine();
                 ImGui.TextDisabled( FontAwesomeIcon.InfoCircle.ToIconString() );
             }
-            UiUtils.Tooltip( "Import and edit items by right-clicking them" );
+            UiUtils.Tooltip( Loc.T( "Import and edit items by right-clicking them" ) );
 
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
@@ -120,7 +120,7 @@ namespace VfxEditor.Library {
             using var combo = ImRaii.Combo( "##Library", string.Empty, ImGuiComboFlags.NoPreview | ImGuiComboFlags.PopupAlignLeft | ImGuiComboFlags.HeightLargest );
             if( !combo ) return;
 
-            var resetScroll = ImGui.InputTextWithHint( "##Search", "Search", ref ComboSearchInput, 255 );
+            var resetScroll = ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref ComboSearchInput, 255 );
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, new Vector2( 4, 4 ) ) ) {
                 ImGui.SameLine();

@@ -60,15 +60,15 @@ namespace VfxEditor.Formats.PapFormat.Motion.Preview {
 
             // ======== CONTROLS ==========
 
-            if( ImGui.RadioButton( "Color", ref Plugin.Configuration.PapMaterialDisplay, 1 ) ) Plugin.Configuration.Save();
+            if( ImGui.RadioButton( Loc.T( "Color" ), ref Plugin.Configuration.PapMaterialDisplay, 1 ) ) Plugin.Configuration.Save();
             ImGui.SameLine();
             if( ImGui.RadioButton( "Graph", ref Plugin.Configuration.PapMaterialDisplay, 2 ) ) Plugin.Configuration.Save();
             ImGui.SameLine();
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemSpacing with { X = ImGui.GetStyle().ItemInnerSpacing.X } ) ) {
-                if( ImGui.Button( "Export" ) ) ExportDialog( Motion.File.Animations[idx].GetName() );
+                if( ImGui.Button( Loc.T( "Export" ) ) ) ExportDialog( Motion.File.Animations[idx].GetName() );
                 ImGui.SameLine();
-                if( ImGui.Button( "Replace" ) ) ImportDialog( idx );
+                if( ImGui.Button( Loc.T( "Replace" ) ) ) ImportDialog( idx );
                 ImGui.SameLine();
                 UiUtils.WikiButton( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations" );
             }

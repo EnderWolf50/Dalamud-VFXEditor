@@ -44,7 +44,7 @@ namespace VfxEditor.UldFormat.PartList {
                 if( ImGui.CollapsingHeader( $"Part {idx} ({text})###{idx}" ) ) {
                     using var indent = ImRaii.PushIndent();
 
-                    if( UiUtils.RemoveButton( "Delete", true ) ) { // REMOVE
+                    if( UiUtils.RemoveButton( Loc.T( "Delete" ), true ) ) { // REMOVE
                         CommandManager.Add( new ListRemoveCommand<UldPartItem>( Parts, item ) );
                         break;
                     }

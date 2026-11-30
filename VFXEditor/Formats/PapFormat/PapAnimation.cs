@@ -118,7 +118,7 @@ namespace VfxEditor.PapFormat {
             Face.Draw();
 
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
-            ImGui.TextDisabled( $"This animation has Havok index: {HavokIndex}" );
+            ImGui.TextDisabled( Loc.F( "This animation has Havok index: {0}", HavokIndex ) );
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
             using var tabBar = ImRaii.TabBar( "AnimationTabs" );
@@ -136,14 +136,14 @@ namespace VfxEditor.PapFormat {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, new Vector2( 4, 4 ) ) ) {
-                if( ImGui.Button( "Export" ) ) UiUtils.WriteBytesDialog( ".tmb", Tmb.ToBytes(), "tmb", "ExportedTmb" );
+                if( ImGui.Button( Loc.T( "Export" ) ) ) UiUtils.WriteBytesDialog( ".tmb", Tmb.ToBytes(), "tmb", "ExportedTmb" );
 
                 ImGui.SameLine();
-                if( ImGui.Button( "Replace" ) ) {
-                    FileBrowserManager.OpenFileDialog( "Select a File", ".tmb,.*", ( ok, res ) => {
+                if( ImGui.Button( Loc.T( "Replace" ) ) ) {
+                    FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), ".tmb,.*", ( ok, res ) => {
                         if( ok ) {
                             CommandManager.Add( new PapReplaceTmbCommand( this, TmbFile.FromPapEmbedded( res, File.Command ) ) );
-                            Dalamud.OkNotification( "Tmb data imported" );
+                            Dalamud.OkNotification( Loc.T( "Tmb data imported" ) );
                         }
                     } );
                 }

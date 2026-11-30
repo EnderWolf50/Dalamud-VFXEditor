@@ -29,7 +29,7 @@ namespace VfxEditor.Ui.Components {
                     using var _ = ImRaii.PushId( idx );
                     using var indent = ImRaii.PushIndent();
 
-                    if( UiUtils.RemoveButton( "Delete", true ) ) { // REMOVE
+                    if( UiUtils.RemoveButton( Loc.T( "Delete" ), true ) ) { // REMOVE
                         CommandManager.Add( new ListRemoveCommand<T>( Items, item ) );
                         break;
                     }

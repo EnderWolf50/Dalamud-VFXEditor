@@ -270,7 +270,7 @@ namespace VfxEditor.UldFormat.Component.Node {
         }
 
         private void DrawParameters() {
-            using var tabItem = ImRaii.TabItem( "Parameters" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Parameters" ) );
             if( !tabItem ) return;
 
             using var _ = ImRaii.PushId( "Parameters" );
@@ -288,7 +288,7 @@ namespace VfxEditor.UldFormat.Component.Node {
         private void DrawData() {
             if( Data == null ) return;
 
-            using var tabItem = ImRaii.TabItem( "Data" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Data" ) );
             if( !tabItem ) return;
 
             using var _ = ImRaii.PushId( "Data" );

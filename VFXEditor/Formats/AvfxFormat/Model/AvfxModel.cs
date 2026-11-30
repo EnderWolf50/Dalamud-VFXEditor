@@ -114,7 +114,7 @@ namespace VfxEditor.AvfxFormat {
             ImGui.TextDisabled( $"Vertices: {Vertexes.Vertexes.Count} Indexes: {Indexes.Indexes.Count}" );
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
-                if( ImGui.Button( "Export" ) ) ImGui.OpenPopup( "ExportPopup" );
+                if( ImGui.Button( Loc.T( "Export" ) ) ) ImGui.OpenPopup( "ExportPopup" );
 
                 using( var popup = ImRaii.Popup( "ExportPopup" ) ) {
                     if( popup ) {
@@ -124,7 +124,7 @@ namespace VfxEditor.AvfxFormat {
                 }
 
                 ImGui.SameLine();
-                if( ImGui.Button( "Replace" ) ) ImportDialog();
+                if( ImGui.Button( Loc.T( "Replace" ) ) ) ImportDialog();
 
                 ImGui.SameLine();
                 UiUtils.WikiButton( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Replacing-textures-and-models#models" );
@@ -135,15 +135,15 @@ namespace VfxEditor.AvfxFormat {
             using var tabBar = ImRaii.TabBar( "ModelTabs" );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "3D View" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "3D View" ) ) ) {
                 if( tab ) DrawModel3D();
             }
 
-            using( var tab = ImRaii.TabItem( "UV View" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "UV View" ) ) ) {
                 if( tab ) UvView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Vertex Order" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Vertex Order" ) ) ) {
                 if( tab ) DrawVertexnumbers();
             }
 
@@ -179,14 +179,14 @@ namespace VfxEditor.AvfxFormat {
         private void DrawModel3D() {
             using var _ = ImRaii.PushId( "3DModel" );
 
-            if( ImGui.Checkbox( "Wireframe", ref Plugin.Configuration.ModelWireframe ) ) {
+            if( ImGui.Checkbox( Loc.T( "Wireframe" ), ref Plugin.Configuration.ModelWireframe ) ) {
                 Plugin.DirectXManager.ModelPreview.RefreshRasterizeState();
                 Plugin.DirectXManager.ModelPreview.Draw();
                 Plugin.Configuration.Save();
             }
 
             ImGui.SameLine();
-            if( ImGui.Checkbox( "Show Edges", ref Plugin.Configuration.ModelShowEdges ) ) {
+            if( ImGui.Checkbox( Loc.T( "Show Edges" ), ref Plugin.Configuration.ModelShowEdges ) ) {
                 Plugin.DirectXManager.ModelPreview.Draw();
                 Plugin.Configuration.Save();
             }
@@ -197,7 +197,7 @@ namespace VfxEditor.AvfxFormat {
                 Plugin.Configuration.Save();
             }
 
-            if( ImGui.RadioButton( "Color", ref Mode, ( int )RenderMode.Color ) ) Plugin.DirectXManager.ModelPreview.LoadModel( this, RenderMode.Color );
+            if( ImGui.RadioButton( Loc.T( "Color" ), ref Mode, ( int )RenderMode.Color ) ) Plugin.DirectXManager.ModelPreview.LoadModel( this, RenderMode.Color );
 
             ImGui.SameLine();
             if( ImGui.RadioButton( "UV 1", ref Mode, ( int )RenderMode.Uv1 ) ) Plugin.DirectXManager.ModelPreview.LoadModel( this, RenderMode.Uv1 );
@@ -227,7 +227,7 @@ namespace VfxEditor.AvfxFormat {
         }
 
         private void ImportDialog() {
-            FileBrowserManager.OpenFileDialog( "Select a File", "GLTF{.gltf,.glb},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "GLTF{.gltf,.glb},.*", ( ok, res ) => {
                 if( !ok ) return;
                 try {
                     if( GltfModel.ImportModel( res, out var newVertexes, out var newIndexes ) ) {
@@ -241,7 +241,7 @@ namespace VfxEditor.AvfxFormat {
         }
 
         private void ExportDialog() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".gltf", "model", "gltf", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".gltf", "model", "gltf", ( ok, res ) => {
                 if( !ok ) return;
                 GltfModel.ExportModel( this, res );
             } );

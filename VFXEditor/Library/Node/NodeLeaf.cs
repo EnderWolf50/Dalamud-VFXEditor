@@ -37,16 +37,16 @@ namespace VfxEditor.Library.Node {
 
         protected override void DrawEditing() {
             var preX = ImGui.GetCursorPosX();
-            ImGui.InputText( "Name", ref Name, 255 );
+            ImGui.InputText( Loc.T( "Name" ), ref Name, 255 );
             var w = ImGui.GetCursorPosX() - preX;
-            ImGui.ColorEdit4( "Color", ref Color, ImGuiColorEditFlags.DisplayHex | ImGuiColorEditFlags.AlphaPreviewHalf | ImGuiColorEditFlags.AlphaBar );
-            ImGui.InputTextMultiline( "Description", ref Description, 1000, new Vector2( w, 100 ) );
+            ImGui.ColorEdit4( Loc.T( "Color" ), ref Color, ImGuiColorEditFlags.DisplayHex | ImGuiColorEditFlags.AlphaPreviewHalf | ImGuiColorEditFlags.AlphaBar );
+            ImGui.InputTextMultiline( Loc.T( "Description" ), ref Description, 1000, new Vector2( w, 100 ) );
         }
 
         protected override void DrawImport() {
             var importDisabled = Plugin.AvfxManager.File == null;
             using var disabled = ImRaii.Disabled( importDisabled );
-            if( UiUtils.IconSelectable( FontAwesomeIcon.Download, "Import" ) && !importDisabled ) Plugin.AvfxManager.Import( Path );
+            if( UiUtils.IconSelectable( FontAwesomeIcon.Download, Loc.T( "Import" ) ) && !importDisabled ) Plugin.AvfxManager.Import( Path );
         }
 
         protected override void DrawBody() { }

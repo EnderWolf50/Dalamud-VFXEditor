@@ -31,7 +31,7 @@ namespace VfxEditor.Ui.Tools {
 
             if( objectAddress == 0 ) {
                 ObjectId = 0; // couldn't find object, reset
-                objectName = "[NONE]";
+                objectName = Loc.T( "[NONE]" );
 
                 // Try to reset back to player character
                 if( Plugin.PlayerObject != null && Plugin.PlayerObject.Address != IntPtr.Zero ) {
@@ -92,9 +92,9 @@ namespace VfxEditor.Ui.Tools {
             using var table = ImRaii.Table( "Table", 4, ImGuiTableFlags.RowBg );
             if( !table ) return;
 
-            ImGui.TableSetupColumn( "Index", ImGuiTableColumnFlags.WidthFixed, 60 );
-            ImGui.TableSetupColumn( "Name", ImGuiTableColumnFlags.WidthStretch );
-            ImGui.TableSetupColumn( "Current Value", ImGuiTableColumnFlags.WidthStretch );
+            ImGui.TableSetupColumn( Loc.T( "Index" ), ImGuiTableColumnFlags.WidthFixed, 60 );
+            ImGui.TableSetupColumn( Loc.T( "Name" ), ImGuiTableColumnFlags.WidthStretch );
+            ImGui.TableSetupColumn( Loc.T( "Current Value" ), ImGuiTableColumnFlags.WidthStretch );
             ImGui.TableSetupColumn( "Hex", ImGuiTableColumnFlags.WidthStretch );
             ImGui.TableHeadersRow();
 

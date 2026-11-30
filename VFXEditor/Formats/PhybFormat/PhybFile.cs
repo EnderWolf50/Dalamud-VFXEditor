@@ -129,7 +129,7 @@ namespace VfxEditor.PhybFormat {
                     if( tab ) Simulation.Draw();
                 }
 
-                using( var tab = ImRaii.TabItem( "3D View" ) ) {
+                using( var tab = ImRaii.TabItem( Loc.T( "3D View" ) ) ) {
                     if( tab ) {
                         Skeleton.Draw();
                         SkeletonTabOpen = true;

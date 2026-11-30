@@ -142,7 +142,7 @@ namespace VfxEditor.Utils {
             using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {
                 if( TransparentButton( FontAwesomeIcon.InfoCircle.ToIconString(), DALAMUD_ORANGE ) ) OpenUrl( url );
             }
-            Tooltip( "Click to view more information on the VFXEditor wiki" );
+            Tooltip( Loc.T( "Click to view more information on the VFXEditor wiki" ) );
         }
 
         public static void ShowVerifiedStatus( VerifiedStatus verified ) {
@@ -164,12 +164,12 @@ namespace VfxEditor.Utils {
             };
 
             var text = verified switch {
-                VerifiedStatus.VERIFIED => "Verified",
-                VerifiedStatus.PARTIAL => "Partially Verified",
-                VerifiedStatus.ERROR => "Parsing Issues",
-                VerifiedStatus.WORKSPACE => "Workspace",
-                VerifiedStatus.UNKNOWN => "Unknown",
-                VerifiedStatus.UNSUPPORTED => "Unsupported",
+                VerifiedStatus.VERIFIED => Loc.T( "Verified" ),
+                VerifiedStatus.PARTIAL => Loc.T( "Partially Verified" ),
+                VerifiedStatus.ERROR => Loc.T( "Parsing Issues" ),
+                VerifiedStatus.WORKSPACE => Loc.T( "Workspace" ),
+                VerifiedStatus.UNKNOWN => Loc.T( "Unknown" ),
+                VerifiedStatus.UNSUPPORTED => Loc.T( "Unsupported" ),
                 _ => "[OTHER]"
             };
 
@@ -180,7 +180,7 @@ namespace VfxEditor.Utils {
             ImGui.SameLine();
             ImGui.TextColored( color, text );
 
-            if( verified == VerifiedStatus.UNSUPPORTED ) Tooltip( "Verification is not supported for this file or file type" );
+            if( verified == VerifiedStatus.UNSUPPORTED ) Tooltip( Loc.T( "Verification is not supported for this file or file type" ) );
 
             if( verified == VerifiedStatus.ERROR ) {
                 ImGui.SameLine();
@@ -189,12 +189,12 @@ namespace VfxEditor.Utils {
                         OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/issues/new?assignees=&labels=bug&title=%5BPARSING+ISSUE%5D&body=What%20is%20the%20name%20or%20path%20of%20the%20file%20you%20are%20trying%20to%20open%3F%0A%0AWhat%20type%20of%20file%20is%20it%20(VFX%2C%20TMB%2C%20PAP%2C%20etc.)%3F" );
                     }
                 }
-                Tooltip( "Report issue on Github" );
+                Tooltip( Loc.T( "Report issue on Github" ) );
             }
         }
 
         public static void WriteBytesDialog( string filter, byte[] data, string ext, string fileName ) {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", filter, fileName, ext, ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), filter, fileName, ext, ( ok, res ) => {
                 if( ok ) File.WriteAllBytes( res, data );
             } );
         }
@@ -312,7 +312,7 @@ namespace VfxEditor.Utils {
                 Plugin.Configuration.UseDegreesForAngles = !Plugin.Configuration.UseDegreesForAngles;
                 Plugin.Configuration.Save();
             }
-            Tooltip( "Switch between degrees and radians" );
+            Tooltip( Loc.T( "Switch between degrees and radians" ) );
 
             ImGui.SameLine();
             ImGui.Text( name );

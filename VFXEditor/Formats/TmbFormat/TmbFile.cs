@@ -125,7 +125,7 @@ namespace VfxEditor.TmbFormat {
         }
 
         private void DrawParameters() {
-            using var tabItem = ImRaii.TabItem( "Parameters" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Parameters" ) );
             if( !tabItem ) return;
 
             HeaderTmdh.Draw();
@@ -180,21 +180,21 @@ namespace VfxEditor.TmbFormat {
 
         public static void DetectableWarning() {
             ImGui.PushStyleColor( ImGuiCol.Text, UiUtils.RED_COLOR );
-            ImGui.TextWrapped( "Changes to this file are potentially detectable" );
+            ImGui.TextWrapped( Loc.T( "Changes to this file are potentially detectable" ) );
             ImGui.PopStyleColor();
             ImGui.SameLine();
-            if( ImGui.SmallButton( "Guide" ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Notes-on-TMFC" );
+            if( ImGui.SmallButton( Loc.T( "Guide" ) ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Notes-on-TMFC" );
         }
 
         public static void GenericWarning() {
             ImGui.PushStyleColor( ImGuiCol.Text, UiUtils.RED_COLOR );
-            ImGui.TextWrapped( "Please don't do anything stupid with this" );
+            ImGui.TextWrapped( Loc.T( "Please don't do anything stupid with this" ) );
             ImGui.PopStyleColor();
         }
 
         public static void DontAddRemoveWarning() {
             ImGui.PushStyleColor( ImGuiCol.Text, UiUtils.RED_COLOR );
-            ImGui.TextWrapped( "Don't add or remove entries in this file" );
+            ImGui.TextWrapped( Loc.T( "Don't add or remove entries in this file" ) );
             ImGui.PopStyleColor();
         }
     }

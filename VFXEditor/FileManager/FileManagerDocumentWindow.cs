@@ -11,17 +11,17 @@ namespace VfxEditor.FileManager {
         private readonly FileManager<T, R, S> Manager;
         private static bool ShowSourceColumn => Plugin.Configuration.DocumentPopoutShowSource;
 
-        public FileManagerDocumentWindow( string name, FileManager<T, R, S> manager ) : base( $"{name} [DOCUMENTS]", false, new( 600, 400 ), manager.WindowSystem ) {
+        public FileManagerDocumentWindow( string name, FileManager<T, R, S> manager ) : base( Loc.F( "{0} [DOCUMENTS]", name ), false, new( 600, 400 ), manager.WindowSystem ) {
             Manager = manager;
         }
 
         public override void DrawBody() {
             using var _ = ImRaii.PushId( "Documents" );
 
-            if( UiUtils.IconButton( FontAwesomeIcon.Plus, "New" ) ) Manager.AddDocument();
+            if( UiUtils.IconButton( FontAwesomeIcon.Plus, Loc.T( "New" ) ) ) Manager.AddDocument();
 
             ImGui.SameLine();
-            if( ImGui.Checkbox( "Show source column", ref Plugin.Configuration.DocumentPopoutShowSource ) ) Plugin.Configuration.Save();
+            if( ImGui.Checkbox( Loc.T( "Show source column" ), ref Plugin.Configuration.DocumentPopoutShowSource ) ) Plugin.Configuration.Save();
 
             using var style = ImRaii.PushStyle( ImGuiStyleVar.WindowPadding, new Vector2( 0, 0 ) );
             using var child = ImRaii.Child( "Child", new Vector2( -1 ), true );
@@ -67,7 +67,7 @@ namespace VfxEditor.FileManager {
                 if( popup ) {
                     var deleteDisabled = Manager.Documents.Count < 2;
                     using( var disabled = ImRaii.Disabled( deleteDisabled ) ) {
-                        if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, "Delete" ) && !deleteDisabled ) Manager.RemoveDocument( document );
+                        if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) && !deleteDisabled ) Manager.RemoveDocument( document );
                     }
                     document.DrawRename();
                 }

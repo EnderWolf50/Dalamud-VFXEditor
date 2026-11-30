@@ -44,14 +44,14 @@ namespace VfxEditor.FileManager {
 
             Plugin.DrawFileMenu();
 
-            if( ImGui.BeginMenu( "Edit" ) ) {
+            if( ImGui.BeginMenu( Loc.T( "Edit" ) ) ) {
                 CommandManager.Draw();
                 CopyManager.Draw();
                 DrawEditMenuItems();
                 ImGui.EndMenu();
             }
 
-            if( !Plugin.Configuration.ShowTabBar && ImGui.MenuItem( "Documents" ) ) DocumentWindow.Show();
+            if( !Plugin.Configuration.ShowTabBar && ImGui.MenuItem( Loc.T( "Documents" ) ) ) DocumentWindow.Show();
 
             ImGui.Separator();
             Plugin.DrawManagersMenu( this );
@@ -105,7 +105,7 @@ namespace VfxEditor.FileManager {
                     }
                     using( var popup = ImRaii.Popup( "DeletePopup" ) ) {
                         if( popup ) {
-                            if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, "Delete" ) ) {
+                            if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) {
                                 RemoveDocument( document );
                                 break;
                             }

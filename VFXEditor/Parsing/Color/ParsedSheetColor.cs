@@ -28,7 +28,7 @@ namespace VfxEditor.Parsing.Color {
 
         private void DrawCombo() {
             using var color = ImRaii.PushColor( ImGuiCol.Text, CurrentColor );
-            var text = SheetData.UiColors.ContainsKey( Value ) ? $"----{Value}----" : "[NONE]";
+            var text = SheetData.UiColors.ContainsKey( Value ) ? $"----{Value}----" : Loc.T( "[NONE]" );
 
             using var combo = ImRaii.Combo( $"##Combo{Name}", text );
             if( !combo ) return;

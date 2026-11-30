@@ -86,9 +86,9 @@ namespace VfxEditor.Formats.PapFormat.Motion.Preview {
 
             ImGui.SameLine();
             ImGui.SetCursorPosX( ImGui.GetCursorPosX() + 5 );
-            if( ImGui.Button( "Export" ) ) ExportDialog( Motion.File.Animations[idx].GetName() );
+            if( ImGui.Button( Loc.T( "Export" ) ) ) ExportDialog( Motion.File.Animations[idx].GetName() );
             ImGui.SameLine();
-            if( ImGui.Button( "Replace" ) ) ImportDialog( idx );
+            if( ImGui.Button( Loc.T( "Replace" ) ) ) ImportDialog( idx );
             ImGui.SameLine();
             UiUtils.WikiButton( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations" );
 

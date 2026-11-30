@@ -145,15 +145,15 @@ namespace VfxEditor.PapFormat {
         }
 
         private void DrawParameters() {
-            using var tabItem = ImRaii.TabItem( "Parameters" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Parameters" ) );
             if( !tabItem ) return;
 
             ModelId.Draw();
             ModelType.Draw();
             Variant.Draw();
 
-            if( ImGui.Button( $"Export Havok" ) ) {
-                FileBrowserManager.SaveFileDialog( "Select a Save Location", ".hkx", "", "hkx", ( ok, res ) => {
+            if( ImGui.Button( Loc.T( "Export Havok" ) ) ) {
+                FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".hkx", "", "hkx", ( ok, res ) => {
                     if( ok ) File.Copy( HkxTempLocation, res, true );
                 } );
             }
@@ -164,11 +164,11 @@ namespace VfxEditor.PapFormat {
         }
 
         private void DrawAnimations() {
-            using var tabItem = ImRaii.TabItem( "Animations" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Animations" ) );
             if( !tabItem ) return;
 
             if( EmptyHavok ) {
-                ImGui.TextDisabled( "No Havok data" );
+                ImGui.TextDisabled( Loc.T( "No Havok data" ) );
                 return;
             }
 

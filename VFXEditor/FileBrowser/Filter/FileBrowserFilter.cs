@@ -8,7 +8,7 @@ namespace VfxEditor.FileBrowser.Filter {
 
         public string Text {
             get {
-                if( Filter == ".*" ) return "All Files";
+                if( Filter == ".*" ) return Loc.T( "All Files" );
                 if( CollectionFilters?.Count > 0 ) return Filter + " (" + string.Join( ", ", CollectionFilters ) + ")";
                 return Filter;
             }

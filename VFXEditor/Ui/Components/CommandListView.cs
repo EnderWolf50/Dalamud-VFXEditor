@@ -49,7 +49,7 @@ namespace VfxEditor.Ui.Components {
                 }
             }
 
-            if( UiUtils.IconButton( FontAwesomeIcon.Plus, "New" ) ) {
+            if( UiUtils.IconButton( FontAwesomeIcon.Plus, Loc.T( "New" ) ) ) {
                 CommandManager.Add( new ListAddCommand<T>( Items, NewAction.Invoke() ) );
             }
         }

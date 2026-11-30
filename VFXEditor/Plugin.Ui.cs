@@ -49,10 +49,10 @@ namespace VfxEditor {
         public static void DrawFileMenu() {
             using var _ = ImRaii.PushId( "Menu" );
 
-            if( ImGui.BeginMenu( "File" ) ) {
-                if( ImGui.MenuItem( "New" ) ) NewWorkspace();
-                if( ImGui.MenuItem( "Open" ) ) OpenWorkspace( true );
-                if( ImGui.BeginMenu( "Open Recent" ) ) {
+            if( ImGui.BeginMenu( Loc.T( "File" ) ) ) {
+                if( ImGui.MenuItem( Loc.T( "New" ) ) ) NewWorkspace();
+                if( ImGui.MenuItem( Loc.T( "Open" ) ) ) OpenWorkspace( true );
+                if( ImGui.BeginMenu( Loc.T( "Open Recent" ) ) ) {
                     foreach( var (recent, idx) in Configuration.RecentWorkspaces.WithIndex() ) {
                         if( ImGui.MenuItem( $"{recent.Item1}##{idx}" ) ) {
                             if( File.Exists( recent.Item2 ) ) {
@@ -66,24 +66,24 @@ namespace VfxEditor {
                     }
                     ImGui.EndMenu();
                 }
-                if( ImGui.MenuItem( "Append" ) ) OpenWorkspace( false );
-                if( ImGui.MenuItem( "Save" ) ) SaveWorkspace();
-                if( ImGui.MenuItem( "Save As" ) ) SaveAsWorkspace();
+                if( ImGui.MenuItem( Loc.T( "Append" ) ) ) OpenWorkspace( false );
+                if( ImGui.MenuItem( Loc.T( "Save" ) ) ) SaveWorkspace();
+                if( ImGui.MenuItem( Loc.T( "Save As" ) ) ) SaveAsWorkspace();
 
                 ImGui.Separator();
-                if( ImGui.MenuItem( "Settings" ) ) Configuration.Show();
-                if( ImGui.MenuItem( "Tools" ) ) ToolsDialog.Show();
-                if( ImGui.BeginMenu( "Help" ) ) {
-                    if( ImGui.MenuItem( "Github" ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor" );
-                    if( ImGui.MenuItem( "Report an Issue" ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/issues" );
-                    if( ImGui.MenuItem( "Wiki" ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki" );
+                if( ImGui.MenuItem( Loc.T( "Settings" ) ) ) Configuration.Show();
+                if( ImGui.MenuItem( Loc.T( "Tools" ) ) ) ToolsDialog.Show();
+                if( ImGui.BeginMenu( Loc.T( "Help" ) ) ) {
+                    if( ImGui.MenuItem( Loc.T( "Github" ) ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor" );
+                    if( ImGui.MenuItem( Loc.T( "Report an Issue" ) ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/issues" );
+                    if( ImGui.MenuItem( Loc.T( "Wiki" ) ) ) UiUtils.OpenUrl( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki" );
                     ImGui.EndMenu();
                 }
 
                 ImGui.EndMenu();
             }
 
-            if( ImGui.BeginMenu( "Export" ) ) {
+            if( ImGui.BeginMenu( Loc.T( "Export" ) ) ) {
                 if( ImGui.MenuItem( "Penumbra" ) ) PenumbraDialog.Show();
                 if( ImGui.MenuItem( "TexTools" ) ) TexToolsDialog.Show();
                 ImGui.EndMenu();

@@ -214,7 +214,7 @@ namespace VfxEditor.TmbFormat {
                 if( pool > 3 ) pool = 3;
                 update = true;
             }
-            if( ImGui.InputInt( "Index", ref value ) ) {
+            if( ImGui.InputInt( Loc.T( "Index" ), ref value ) ) {
                 update = true;
             }
 

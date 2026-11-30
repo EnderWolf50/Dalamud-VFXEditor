@@ -75,7 +75,7 @@ namespace VfxEditor.Ui.Export {
         public PenumbraDialog() : base( "Penumbra" ) { }
 
         protected override void OnExport() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".pmp,.*", ModName, "pmp", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".pmp,.*", ModName, "pmp", ( ok, res ) => {
                 if( !ok ) return;
                 Export( res );
                 Hide();
@@ -84,9 +84,9 @@ namespace VfxEditor.Ui.Export {
 
         protected override void OnDraw() {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
-            if( ImGui.BeginCombo( "##Group", Selected == null ? "Default Mod" : Selected.GetName() ) ) {
+            if( ImGui.BeginCombo( "##Group", Selected == null ? Loc.T( "Default Mod" ) : Selected.GetName() ) ) {
                 using( var color = ImRaii.PushColor( ImGuiCol.Text, ImGui.GetColorU32( ImGuiCol.TextDisabled ) ) ) {
-                    if( ImGui.Selectable( "Default Mod" ) ) Selected = null;
+                    if( ImGui.Selectable( Loc.T( "Default Mod" ) ) ) Selected = null;
                 }
 
                 foreach( var (group, idx) in Groups.WithIndex() ) {

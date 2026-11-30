@@ -29,7 +29,7 @@ namespace VfxEditor.Formats.TextureFormat {
         private readonly TextureView View;
         private readonly ManagerConfiguration Configuration;
 
-        public TextureManager() : base( "Textures", false, new( 800, 500 ), Plugin.WindowSystem, isMainWindow: true ) {
+        public TextureManager() : base( Loc.T( "Textures" ), false, new( 800, 500 ), Plugin.WindowSystem, isMainWindow: true ) {
             Configuration = Plugin.Configuration.GetManagerConfig( "Tex" );
             View = new( this, Textures );
         }
@@ -57,7 +57,7 @@ namespace VfxEditor.Formats.TextureFormat {
         }
 
         public void Import( SelectResult result ) {
-            FileBrowserManager.OpenFileDialog( "Select a File", "Image files{.png,.tex,.atex,.dds},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "Image files{.png,.tex,.atex,.dds},.*", ( ok, res ) => {
                 if( !ok ) return;
                 try {
                     AddRecent( result );

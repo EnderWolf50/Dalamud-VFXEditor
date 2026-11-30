@@ -175,6 +175,10 @@
     </ItemGroup>
 
     <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
+    </ItemGroup>
+
+    <ItemGroup>
       <PackageReference Update="DalamudPackager" Version="13.0.0" />
     </ItemGroup>
 </Project>

@@ -30,7 +30,7 @@ namespace VfxEditor.Ui.Components {
                 DrawBody();
                 ImGui.Separator();
 
-                if( ImGui.Button( "OK", new Vector2( 120, 0 ) ) ) {
+                if( ImGui.Button( Loc.T( "OK" ), new Vector2( 120, 0 ) ) ) {
                     ImGui.CloseCurrentPopup();
                     Remove();
                     OnOk();
@@ -39,7 +39,7 @@ namespace VfxEditor.Ui.Components {
                 if( ShowCancel ) {
                     ImGui.SameLine();
                     using var style = ImRaii.PushColor( ImGuiCol.Button, UiUtils.RED_COLOR );
-                    if( ImGui.Button( "Cancel", new Vector2( 120, 0 ) ) ) {
+                    if( ImGui.Button( Loc.T( "Cancel" ), new Vector2( 120, 0 ) ) ) {
                         ImGui.CloseCurrentPopup();
                         Remove();
                         OnCancel();

@@ -8,7 +8,7 @@ namespace VfxEditor.Ui.Tools {
         private readonly LoadedTab LoadedTab;
         private readonly LuaTab LuaTab;
 
-        public ToolsDialog() : base( "Tools", false, new( 300, 400 ), Plugin.WindowSystem ) {
+        public ToolsDialog() : base( Loc.T( "Tools" ), false, new( 300, 400 ), Plugin.WindowSystem ) {
             ResourceTab = new ResourceTab();
             UtilitiesTab = new UtilitiesTab();
             LoadedTab = new LoadedTab();
@@ -21,19 +21,19 @@ namespace VfxEditor.Ui.Tools {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            if( ImGui.BeginTabItem( "Resources" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Resources" ) ) ) {
                 ResourceTab.Draw();
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Utilities" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Utilities" ) ) ) {
                 UtilitiesTab.Draw();
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Loaded Files" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Loaded Files" ) ) ) {
                 LoadedTab.Draw();
                 ImGui.EndTabItem();
             }
-            if( ImGui.BeginTabItem( "Lua Variables" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Lua Variables" ) ) ) {
                 LuaTab.Draw();
                 ImGui.EndTabItem();
             }

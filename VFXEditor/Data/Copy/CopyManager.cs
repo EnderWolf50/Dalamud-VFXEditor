@@ -76,8 +76,8 @@ namespace VfxEditor.Data.Copy {
         }
 
         protected void DrawInternal() {
-            if( ImGui.MenuItem( "Copy" ) ) CopyInternal();
-            if( ImGui.MenuItem( "Paste" ) ) PasteInternal();
+            if( ImGui.MenuItem( Loc.T( "Copy" ) ) ) CopyInternal();
+            if( ImGui.MenuItem( Loc.T( "Paste" ) ) ) PasteInternal();
         }
 
         private void CopyInternal() {

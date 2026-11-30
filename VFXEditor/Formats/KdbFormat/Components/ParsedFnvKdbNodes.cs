@@ -19,7 +19,7 @@ namespace VfxEditor.Formats.KdbFormat.Components {
 
             using var combo = ImRaii.Combo( Name, text );
             if( !combo ) return;
-            if( ImGui.Selectable( "[NONE]" ) ) Update( ("", 0) );
+            if( ImGui.Selectable( Loc.T( "[NONE]" ) ) ) Update( ("", 0) );
             foreach( var (node, idx) in Nodes.WithIndex() ) {
                 using var _ = ImRaii.PushId( idx );
                 if( ImGui.Selectable( $"{node.GetText()} [0x{node.NameHash.Hash:X8}]", node == selected ) ) Update( node.NameHash.Value );

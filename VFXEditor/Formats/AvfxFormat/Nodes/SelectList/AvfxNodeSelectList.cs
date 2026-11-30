@@ -166,7 +166,7 @@ namespace VfxEditor.AvfxFormat {
                     if( ImGui.Button( FontAwesomeIcon.Share.ToIconString() ) ) Plugin.AvfxManager.File.SelectItem( Selected[idx] );
                 }
 
-                UiUtils.Tooltip( "Navigate to selected node" );
+                UiUtils.Tooltip( Loc.T( "Navigate to selected node" ) );
 
                 if( idx == 0 ) {
                     ImGui.SameLine();
@@ -186,10 +186,10 @@ namespace VfxEditor.AvfxFormat {
 
             if( Selected.Count == 0 ) {
                 ImGui.Text( Name );
-                ImGui.TextColored( UiUtils.RED_COLOR, "WARNING: Add an item!" );
+                ImGui.TextColored( UiUtils.RED_COLOR, Loc.T( "WARNING: Add an item!" ) );
             }
 
-            if( Group.Items.Count == 0 ) ImGui.TextColored( UiUtils.RED_COLOR, "WARNING: Add a selectable item first!" );
+            if( Group.Items.Count == 0 ) ImGui.TextColored( UiUtils.RED_COLOR, Loc.T( "WARNING: Add a selectable item first!" ) );
 
             if( Selected.Count < Limit ) {
                 if( ImGui.SmallButton( $"+ {Name}" ) ) CommandManager.Add( new AvfxNodeSelectListAddCommand<T>( this ) );
@@ -198,10 +198,10 @@ namespace VfxEditor.AvfxFormat {
         }
 
         private void DrawCombo( int idx ) {
-            using var combo = ImRaii.Combo( $"##Combo", Selected[idx] == null ? "[NONE]" : Selected[idx].GetText() );
+            using var combo = ImRaii.Combo( $"##Combo", Selected[idx] == null ? Loc.T( "[NONE]" ) : Selected[idx].GetText() );
             if( !combo ) return;
 
-            if( ImGui.Selectable( "[NONE]", Selected[idx] == null ) ) CommandManager.Add( new AvfxNodeSelectListCommand<T>( this, null, idx ) ); // "None" selector
+            if( ImGui.Selectable( Loc.T( "[NONE]" ), Selected[idx] == null ) ) CommandManager.Add( new AvfxNodeSelectListCommand<T>( this, null, idx ) ); // "None" selector
             foreach( var item in Group.Items ) {
                 var cycle = Node.IsChildOf( item );
                 using var disabled = ImRaii.Disabled( cycle );

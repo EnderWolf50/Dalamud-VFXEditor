@@ -14,6 +14,8 @@
 - `VFXEditor/Interop/Constants.cs` (`059bb99`): replaces `GetFileManager2Sig`, which matched a call site (`E8 ?? ?? ?? ?? 48 8B 1D ...`), with a pattern for the file-manager singleton accessor itself. Why, per the added comment: the caller's instructions differ on the Taiwan client. The new pattern is the one upstream adopted in `fbbfedb4`, and the hunk is identical to `tw` commit `e33fe002` (resulting blob `5fb670ad` in both).
 - `VFXEditor/Formats/ScdFormat/ScdFile.cs` (`059bb99`): wraps `ScdFile.Import` in a try/catch that logs `Could not import <path> (.ogg must be Vorbis, not Opus)` through `Dalamud.Error`. Why, per the added comment: `Import` is `async void`, so an escaping exception kills the game process. Not specific to API 13 or the Taiwan client; neither upstream `main` nor `tw/api13-zh-tw` has this guard.
 
+- Traditional Chinese (Taiwan) interface, first pass (P0 and the most visible P1): added `VFXEditor/Loc.cs`, embedded `VFXEditor/Localization/zh-TW.json` (catalog, 375 entries) in `VFXEditor/VFXEditor.csproj`, called `Loc.Init`/`Loc.Dispose` in `VFXEditor/Plugin.cs`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped 643 literals with `Loc.T`/`Loc.F` across 176 files: the command help, notifications, the main File/Export/Help menus, the Edit menu, the settings window, the file browser, the file select and replace windows with their game tabs, the library, the tools window, the Penumbra export dialog, editor and select window titles, and the top-level tabs, buttons and tooltips of each editor. The catalog applies only while Dalamud's `UiLanguage` is `tw`; any other language shows the original English. File-format structure and field names (AVFX, TMB, PAP, SCD, MDL, SHPK, PHYB and the rest), TMB entry names, Lua variable names, game paths and workspace or export JSON values stay English. The settings window title stays English because `Configuration` is the serialized config object. 139 P1 rows remain untranslated (select tab sub-lists, the hard-coded common VFX action names, racial data labels, some editor help texts). Hard-coded: `Punchline` and `Description` in `VFXEditor/VFXEditor.json`.
+
 ## Build and package
 
 Build command, run from the repository root:
@@ -42,6 +44,7 @@ Pending in the Taiwan client:
 
 - Plugin load, with `GetFileManager2Sig` resolving.
 - Importing an Opus `.ogg` into an `.scd` logs an error instead of crashing the game.
+- With Dalamud language `tw`, open `/vfxedit` and check that the File, Export and Help menus, the settings window, the file browser, the file select window (Game Items tabs such as 技能, 坐騎, NPC), the library, the tools window and the Penumbra export dialog show Traditional Chinese, and that a VFX loads, spawns and saves as before; then switch Dalamud to English, reload the plugin, and check the same windows show English.
 
 ## Rebase policy
 

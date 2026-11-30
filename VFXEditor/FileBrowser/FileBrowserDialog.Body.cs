@@ -53,10 +53,10 @@ namespace VfxEditor.FileBrowser {
 
             ImGui.TableSetupScrollFreeze( 0, 1 );
 
-            ImGui.TableSetupColumn( "  Name", ImGuiTableColumnFlags.WidthStretch, -1, 0 );
-            ImGui.TableSetupColumn( "Type", ImGuiTableColumnFlags.WidthFixed, 100, 1 );
-            ImGui.TableSetupColumn( "Size", ImGuiTableColumnFlags.WidthFixed, 75, 2 );
-            ImGui.TableSetupColumn( "Date  ", ImGuiTableColumnFlags.WidthFixed, -1, 3 );
+            ImGui.TableSetupColumn( Loc.T( "  Name" ), ImGuiTableColumnFlags.WidthStretch, -1, 0 );
+            ImGui.TableSetupColumn( Loc.T( "Type" ), ImGuiTableColumnFlags.WidthFixed, 100, 1 );
+            ImGui.TableSetupColumn( Loc.T( "Size" ), ImGuiTableColumnFlags.WidthFixed, 75, 2 );
+            ImGui.TableSetupColumn( Loc.T( "Date  " ), ImGuiTableColumnFlags.WidthFixed, -1, 3 );
 
             ImGui.TableNextRow( ImGuiTableRowFlags.Headers );
             for( var column = 0; column < 4; column++ ) {

@@ -53,43 +53,43 @@ namespace VfxEditor.FileBrowser.SideBar {
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.Desktop,
                     Location = Environment.GetFolderPath( Environment.SpecialFolder.Desktop ),
-                    Text = "Desktop"
+                    Text = Loc.T( "Desktop" )
                 } );
 
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.File,
                     Location = Environment.GetFolderPath( Environment.SpecialFolder.MyDocuments ),
-                    Text = "Documents"
+                    Text = Loc.T( "Documents" )
                 } );
 
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.Download,
                     Location = Path.Combine( personal, "Downloads" ),
-                    Text = "Downloads"
+                    Text = Loc.T( "Downloads" )
                 } );
 
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.Star,
                     Location = Environment.GetFolderPath( Environment.SpecialFolder.Favorites ),
-                    Text = "Favorites"
+                    Text = Loc.T( "Favorites" )
                 } );
 
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.Music,
                     Location = Environment.GetFolderPath( Environment.SpecialFolder.MyMusic ),
-                    Text = "Music"
+                    Text = Loc.T( "Music" )
                 } );
 
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.Image,
                     Location = Environment.GetFolderPath( Environment.SpecialFolder.MyPictures ),
-                    Text = "Pictures"
+                    Text = Loc.T( "Pictures" )
                 } );
 
                 QuickAccess.Enqueue( new FileBrowserSidebarItem {
                     Icon = FontAwesomeIcon.Video,
                     Location = Environment.GetFolderPath( Environment.SpecialFolder.MyVideos ),
-                    Text = "Videos"
+                    Text = Loc.T( "Videos" )
                 } );
             } );
         }
@@ -120,11 +120,11 @@ namespace VfxEditor.FileBrowser.SideBar {
 
             var idx = 0;
 
-            DrawCategory( Drives, "Drives", FontAwesomeIcon.Display, ref idx );
-            DrawCategory( QuickAccess, "Quick Access", FontAwesomeIcon.Home, ref idx );
-            DrawCategory( Pinned, "Pinned", FontAwesomeIcon.Thumbtack, ref idx );
-            DrawCategory( Plugin.Configuration.FileBrowserFavorites, "Favorites", FontAwesomeIcon.Star, ref idx );
-            DrawCategory( Plugin.Configuration.FileBrowserRecent, "Recent", FontAwesomeIcon.History, ref idx );
+            DrawCategory( Drives, Loc.T( "Drives" ), FontAwesomeIcon.Display, ref idx );
+            DrawCategory( QuickAccess, Loc.T( "Quick Access" ), FontAwesomeIcon.Home, ref idx );
+            DrawCategory( Pinned, Loc.T( "Pinned" ), FontAwesomeIcon.Thumbtack, ref idx );
+            DrawCategory( Plugin.Configuration.FileBrowserFavorites, Loc.T( "Favorites" ), FontAwesomeIcon.Star, ref idx );
+            DrawCategory( Plugin.Configuration.FileBrowserRecent, Loc.T( "Recent" ), FontAwesomeIcon.History, ref idx );
         }
 
         private unsafe void DrawCategory( IEnumerable<FileBrowserSidebarItem> items, string name, FontAwesomeIcon icon, ref int idx ) {

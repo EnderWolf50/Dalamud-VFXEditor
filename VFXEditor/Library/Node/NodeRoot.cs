@@ -5,12 +5,12 @@ using VfxEditor.Library.Components;
 
 namespace VfxEditor.Library.Node {
     public class NodeRoot : LibraryRoot {
-        public NodeRoot( List<LibraryProps> items ) : base( "Nodes", items ) { }
+        public NodeRoot( List<LibraryProps> items ) : base( Loc.T( "Nodes" ), items ) { }
 
         public override bool Draw( LibraryManager library, string searchInput ) {
             using var child = ImRaii.Child( "Child", ImGui.GetContentRegionAvail(), false );
 
-            if( Children.Count == 0 ) ImGui.TextDisabled( "No nodes saved..." );
+            if( Children.Count == 0 ) ImGui.TextDisabled( Loc.T( "No nodes saved..." ) );
             return base.Draw( library, searchInput );
         }
     }

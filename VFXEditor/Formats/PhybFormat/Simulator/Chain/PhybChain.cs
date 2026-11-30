@@ -78,7 +78,7 @@ namespace VfxEditor.PhybFormat.Simulator.Chain {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) {
                     using var child = ImRaii.Child( "Child", new Vector2( -1 ), false );
                     foreach( var parsed in Parsed ) parsed.Draw();
@@ -89,7 +89,7 @@ namespace VfxEditor.PhybFormat.Simulator.Chain {
                 if( tab ) CollisionSplitView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Nodes" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Nodes" ) ) ) {
                 if( tab ) NodeSplitView.Draw();
             }
         }

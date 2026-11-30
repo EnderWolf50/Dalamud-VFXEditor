@@ -34,9 +34,9 @@ namespace VfxEditor.Formats.MtrlFormat {
         public readonly int[] Templates;
         public readonly List<MtrlStain> LegacyStains = [];
 
-        public MtrlManager() : base( "Mtrl Editor", "Mtrl" ) {
-            SourceSelect = new MtrlSelectDialog( "Mtrl Select [LOADED]", this, true );
-            ReplaceSelect = new MtrlSelectDialog( "Mtrl Select [REPLACED]", this, false );
+        public MtrlManager() : base( Loc.T( "Mtrl Editor" ), "Mtrl" ) {
+            SourceSelect = new MtrlSelectDialog( Loc.T( "Mtrl Select [LOADED]" ), this, true );
+            ReplaceSelect = new MtrlSelectDialog( Loc.T( "Mtrl Select [REPLACED]" ), this, false );
 
             try {
                 TileDiffuseFile = TextureDataFile.LoadFromLocal( Path.Combine( Plugin.RootLocation, "Files", "tile_orb_array.tex" ) );

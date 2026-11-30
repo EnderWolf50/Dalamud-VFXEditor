@@ -6,7 +6,7 @@ namespace VfxEditor.Select.Formats {
     public class ShpkSelectDialog : SelectDialog {
         public ShpkSelectDialog( string id, ShpkManager manager, bool isSourceDialog ) : base( id, "shpk", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new CommonTabShader( this, "Common", "Shpk-Common", SelectDataUtils.CommonShpkPath, ".shpk" )
+                new CommonTabShader( this, Loc.T( "Common" ), "Shpk-Common", SelectDataUtils.CommonShpkPath, ".shpk" )
             ] );
         }
     }

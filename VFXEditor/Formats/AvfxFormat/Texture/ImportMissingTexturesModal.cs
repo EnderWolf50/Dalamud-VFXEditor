@@ -10,7 +10,7 @@ namespace VfxEditor.Formats.AvfxFormat.Texture {
     public class ImportMissingTexturesModal : Modal {
         private readonly List<string> Paths;
 
-        public ImportMissingTexturesModal( List<string> paths ) : base( "Import Missing Textures", false ) {
+        public ImportMissingTexturesModal( List<string> paths ) : base( Loc.T( "Import Missing Textures" ), false ) {
             Paths = paths;
         }
 
@@ -21,7 +21,7 @@ namespace VfxEditor.Formats.AvfxFormat.Texture {
                 using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {
                     if( ImGui.Button( FontAwesomeIcon.Plus.ToIconString() ) ) {
                         var extension = path.Split( '.' )[^1].Trim( '\0' );
-                        FileBrowserManager.OpenFileModal( "Select a File", "Image files{.png,." + extension + ",.dds},.*", ( ok, res ) => {
+                        FileBrowserManager.OpenFileModal( Loc.T( "Select a File" ), "Image files{.png,." + extension + ",.dds},.*", ( ok, res ) => {
                             Show();
                             if( !ok ) return;
                             try {

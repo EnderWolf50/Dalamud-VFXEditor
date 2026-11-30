@@ -39,7 +39,7 @@ namespace VfxEditor.Formats.KdbFormat.Nodes.Types.TargetConstraint {
                 if( tab ) { BoneTable.Draw(); }
             }
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) {
                     using var _ = ImRaii.PushId( "Parameters" );
                     using var child = ImRaii.Child( "Child" );

@@ -12,7 +12,7 @@ namespace VfxEditor.PapFormat {
 
         private bool SkipUnanimated = true;
 
-        public PapGltfExportModal( PapMotion motion, string animationName, string exportPath ) : base( "Animation Export", true ) {
+        public PapGltfExportModal( PapMotion motion, string animationName, string exportPath ) : base( Loc.T( "Animation Export" ), true ) {
             Motion = motion;
             AnimationName = animationName;
             ExportPath = exportPath;
@@ -32,7 +32,7 @@ namespace VfxEditor.PapFormat {
                 SkipUnanimated,
                 ExportPath
             );
-            Dalamud.OkNotification( "Havok data exported" );
+            Dalamud.OkNotification( Loc.T( "Havok data exported" ) );
         }
     }
 }

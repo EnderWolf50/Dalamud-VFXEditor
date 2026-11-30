@@ -88,7 +88,7 @@ namespace VfxEditor.SklbFormat.Mapping {
         }
 
         private void DrawParameters() {
-            using var tabItem = ImRaii.TabItem( "Parameters" );
+            using var tabItem = ImRaii.TabItem( Loc.T( "Parameters" ) );
             if( !tabItem ) return;
 
             using var child = ImRaii.Child( "Child" );
@@ -107,7 +107,7 @@ namespace VfxEditor.SklbFormat.Mapping {
             using var _ = ImRaii.PushId( "SimpleMappings" );
 
             if( ImGui.Button( "Replace Skeleton" ) ) {
-                FileBrowserManager.OpenFileDialog( "Select a Skeleton", "Skeleton{.hkx,.sklb},.*", ( ok, res ) => {
+                FileBrowserManager.OpenFileDialog( Loc.T( "Select a Skeleton" ), "Skeleton{.hkx,.sklb},.*", ( ok, res ) => {
                     if( !ok ) return;
 
                     var hkxPath = res;

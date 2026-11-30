@@ -147,7 +147,7 @@ namespace VfxEditor.ScdFormat {
         }
 
         public void DrawTabs() {
-            if( ImGui.BeginTabItem( "Parameters" ) ) {
+            if( ImGui.BeginTabItem( Loc.T( "Parameters" ) ) ) {
                 using( var child = ImRaii.Child( "Child" ) ) {
                     Flags.Draw();
                 }

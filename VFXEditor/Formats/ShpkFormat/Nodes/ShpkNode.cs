@@ -83,7 +83,7 @@ namespace VfxEditor.Formats.ShpkFormat.Nodes {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            using( var tab = ImRaii.TabItem( "Parameters" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Parameters" ) ) ) {
                 if( tab ) DrawParameters();
             }
 
@@ -95,7 +95,7 @@ namespace VfxEditor.Formats.ShpkFormat.Nodes {
                 if( tab ) DrawKeys();
             }
 
-            using( var tab = ImRaii.TabItem( "Unknown" ) )
+            using( var tab = ImRaii.TabItem( Loc.T( "Unknown" ) ) )
             {
                 if( tab ) DrawUnknown();
             }
@@ -129,7 +129,7 @@ namespace VfxEditor.Formats.ShpkFormat.Nodes {
                 if( tab ) SceneKeyView.Draw();
             }
 
-            using( var tab = ImRaii.TabItem( "Material" ) ) {
+            using( var tab = ImRaii.TabItem( Loc.T( "Material" ) ) ) {
                 if( tab ) MaterialKeyView.Draw();
             }
 

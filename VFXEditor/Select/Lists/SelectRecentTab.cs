@@ -20,7 +20,7 @@ namespace VfxEditor.Select.Lists {
             using var style = ImRaii.PushStyle( ImGuiStyleVar.WindowPadding, DefaultWindowPadding );
             using var popup = ImRaii.Popup( "RecentPopup" );
             if( popup ) {
-                if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, "Delete" ) ) {
+                if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) {
                     Items.Remove( item );
                     Plugin.Configuration.Save();
                     return true;

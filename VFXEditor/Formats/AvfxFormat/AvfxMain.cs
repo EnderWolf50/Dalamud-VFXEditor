@@ -301,9 +301,9 @@ namespace VfxEditor.AvfxFormat {
             using var _ = ImRaii.PushId( "Avfx" );
             using var child = ImRaii.Child( "Child" );
 
-            ImGui.TextDisabled( $"Version {UiVersion[0]}.{UiVersion[1]}.{UiVersion[2]}.{UiVersion[3]}" );
+            ImGui.TextDisabled( Loc.F( "Version {0}.{1}.{2}.{3}", UiVersion[0], UiVersion[1], UiVersion[2], UiVersion[3] ) );
 
-            if( ImGui.InputFloat( "Revised Scale (Combined)", ref ScaleCombined ) ) {
+            if( ImGui.InputFloat( Loc.T( "Revised Scale (Combined)" ), ref ScaleCombined ) ) {
                 RevisedValuesScaleX.Value = ScaleCombined;
                 RevisedValuesScaleY.Value = ScaleCombined;
                 RevisedValuesScaleZ.Value = ScaleCombined;

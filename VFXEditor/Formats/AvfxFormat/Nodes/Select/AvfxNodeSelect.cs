@@ -194,7 +194,7 @@ namespace VfxEditor.AvfxFormat {
                 if( ImGui.Button( FontAwesomeIcon.Share.ToIconString() ) ) Plugin.AvfxManager.File.SelectItem( Selected );
             }
 
-            UiUtils.Tooltip( "Navigate to selected node" );
+            UiUtils.Tooltip( Loc.T( "Navigate to selected node" ) );
 
             if( !Name.StartsWith( "##" ) ) {
                 ImGui.SameLine();
@@ -206,7 +206,7 @@ namespace VfxEditor.AvfxFormat {
             using var combo = ImRaii.Combo( "##MainCombo", GetText() );
             if( !combo ) return;
 
-            if( ImGui.Selectable( "[NONE]", Selected == null ) ) CommandManager.Add( new AvfxNodeSelectCommand<T>( this, null ) ); // "None" selector
+            if( ImGui.Selectable( Loc.T( "[NONE]" ), Selected == null ) ) CommandManager.Add( new AvfxNodeSelectCommand<T>( this, null ) ); // "None" selector
             foreach( var item in Group.Items ) {
                 var cycle = Node.IsChildOf( item );
                 using var disabled = ImRaii.Disabled( cycle );

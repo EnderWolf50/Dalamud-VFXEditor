@@ -95,15 +95,15 @@ namespace VfxEditor.ScdFormat {
 
             using var _ = ImRaii.PushId( "Audio" );
 
-            if( ImGui.CollapsingHeader( "Settings" ) ) {
+            if( ImGui.CollapsingHeader( Loc.T( "Settings" ) ) ) {
                 using var indent = ImRaii.PushIndent( 10f );
 
-                ImGui.TextDisabled( "Audio player settings. These do not have any effect on the .scd file" );
-                if( ImGui.Checkbox( "Loop Music", ref Plugin.Configuration.LoopMusic ) ) Plugin.Configuration.Save();
-                if( ImGui.Checkbox( "Loop Sound Effects", ref Plugin.Configuration.LoopSoundEffects ) ) Plugin.Configuration.Save();
-                if( ImGui.Checkbox( "Simulate Loop Start/End", ref Plugin.Configuration.SimulateScdLoop ) ) Plugin.Configuration.Save();
+                ImGui.TextDisabled( Loc.T( "Audio player settings. These do not have any effect on the .scd file" ) );
+                if( ImGui.Checkbox( Loc.T( "Loop Music" ), ref Plugin.Configuration.LoopMusic ) ) Plugin.Configuration.Save();
+                if( ImGui.Checkbox( Loc.T( "Loop Sound Effects" ), ref Plugin.Configuration.LoopSoundEffects ) ) Plugin.Configuration.Save();
+                if( ImGui.Checkbox( Loc.T( "Simulate Loop Start/End" ), ref Plugin.Configuration.SimulateScdLoop ) ) Plugin.Configuration.Save();
                 ImGui.SetNextItemWidth( 50 );
-                if( ImGui.InputFloat( "Volume", ref Plugin.Configuration.ScdVolume ) ) {
+                if( ImGui.InputFloat( Loc.T( "Volume" ), ref Plugin.Configuration.ScdVolume ) ) {
                     Plugin.Configuration.Save();
                     Audio.ForEach( x => x.Player.UpdateVolume() );
                 }

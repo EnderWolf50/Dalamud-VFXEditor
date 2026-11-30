@@ -28,10 +28,10 @@ namespace VfxEditor.DirectX.Lights {
         public bool Draw() {
             var updated = false;
 
-            updated |= ImGui.InputFloat3( "Light Position", ref Position );
-            updated |= ImGui.ColorEdit3( "Light Color", ref Color );
-            updated |= ImGui.InputFloat( "Light Radius", ref Radius );
-            updated |= ImGui.InputFloat( "Light Falloff", ref Falloff );
+            updated |= ImGui.InputFloat3( Loc.T( "Light Position" ), ref Position );
+            updated |= ImGui.ColorEdit3( Loc.T( "Light Color" ), ref Color );
+            updated |= ImGui.InputFloat( Loc.T( "Light Radius" ), ref Radius );
+            updated |= ImGui.InputFloat( Loc.T( "Light Falloff" ), ref Falloff );
 
             return updated;
         }

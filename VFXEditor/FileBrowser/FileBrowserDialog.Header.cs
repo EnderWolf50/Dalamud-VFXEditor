@@ -109,7 +109,7 @@ namespace VfxEditor.FileBrowser {
             }
             else {
                 ImGui.SetNextItemWidth( ImGui.GetContentRegionAvail().X );
-                if( ImGui.InputTextWithHint( "##Search", "Search", ref SearchInput, 255 ) ) UpdateSearchedFiles();
+                if( ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref SearchInput, 255 ) ) UpdateSearchedFiles();
             }
         }
 
@@ -120,7 +120,7 @@ namespace VfxEditor.FileBrowser {
             var cancelSize = UiUtils.GetPaddedIconSize( FontAwesomeIcon.Times );
 
             ImGui.SetNextItemWidth( ImGui.GetContentRegionAvail().X - checkSize - cancelSize );
-            ImGui.InputTextWithHint( "##NewFolder", "New Folder Name", ref NewFolderInput, 255 );
+            ImGui.InputTextWithHint( "##NewFolder", Loc.T( "New Folder Name" ), ref NewFolderInput, 255 );
 
             using var font = ImRaii.PushFont( UiBuilder.IconFont );
 

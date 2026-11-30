@@ -87,7 +87,7 @@ namespace VfxEditor.TmbFormat {
                     if( UiUtils.DrawDragDrop( LuaEntries, lua, lua.Text, ref DraggingItem, "LUA", true ) ) break;
                 }
 
-                if( UiUtils.IconButton( FontAwesomeIcon.Plus, "New" ) ) {
+                if( UiUtils.IconButton( FontAwesomeIcon.Plus, Loc.T( "New" ) ) ) {
                     CommandManager.Add( new ListAddCommand<TmtrLuaEntry>( LuaEntries, new TmtrLuaEntry( File, this ) ) );
                 }
             }
@@ -107,7 +107,7 @@ namespace VfxEditor.TmbFormat {
             ImGui.Separator();
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
 
-            if( UiUtils.IconButton( FontAwesomeIcon.Plus, "New" ) ) ImGui.OpenPopup( "NewEntryPopup" );
+            if( UiUtils.IconButton( FontAwesomeIcon.Plus, Loc.T( "New" ) ) ) ImGui.OpenPopup( "NewEntryPopup" );
 
             if( ImGui.BeginPopup( "NewEntryPopup" ) ) {
                 DrawNewPopup();
@@ -191,7 +191,7 @@ namespace VfxEditor.TmbFormat {
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, new Vector2( 4, 4 ) ) ) {
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth( 200f );
-                resetScroll = ImGui.InputTextWithHint( "##Search", "Search", ref NewSearchInput, 255 );
+                resetScroll = ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref NewSearchInput, 255 );
             }
 
             ImGui.Separator();
@@ -216,7 +216,7 @@ namespace VfxEditor.TmbFormat {
         }
 
         private void ImportDialog() {
-            FileBrowserManager.OpenFileDialog( "Select a File", "TMB entry{.tmbentry},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "TMB entry{.tmbentry},.*", ( ok, res ) => {
                 if( !ok ) return;
                 try {
                     ImportEntry( System.IO.File.ReadAllBytes( res ) );

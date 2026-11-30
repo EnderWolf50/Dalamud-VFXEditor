@@ -4,9 +4,9 @@ using VfxEditor.Utils;
 
 namespace VfxEditor.Formats.ShpkFormat {
     public unsafe class ShpkManager : FileManager<ShpkDocument, ShpkFile, WorkspaceMetaBasic> {
-        public ShpkManager() : base( "Shpk Editor", "Shpk" ) {
-            SourceSelect = new ShpkSelectDialog( "Shpk Select [LOADED]", this, true );
-            ReplaceSelect = new ShpkSelectDialog( "Shpk Select [REPLACED]", this, false );
+        public ShpkManager() : base( Loc.T( "Shpk Editor" ), "Shpk" ) {
+            SourceSelect = new ShpkSelectDialog( Loc.T( "Shpk Select [LOADED]" ), this, true );
+            ReplaceSelect = new ShpkSelectDialog( Loc.T( "Shpk Select [REPLACED]" ), this, false );
         }
 
         protected override ShpkDocument GetNewDocument() => new( this, NewWriteLocation );

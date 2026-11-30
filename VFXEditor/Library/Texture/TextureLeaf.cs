@@ -28,13 +28,13 @@ namespace VfxEditor.Library.Texture {
         protected override void DrawTooltip() { }
 
         protected override void DrawEditing() {
-            ImGui.InputText( "Name", ref Name, 255 );
-            ImGui.InputText( "Path", ref Path, 255 );
-            ImGui.ColorEdit4( "Color", ref Color, ImGuiColorEditFlags.DisplayHex | ImGuiColorEditFlags.AlphaPreviewHalf | ImGuiColorEditFlags.AlphaBar );
+            ImGui.InputText( Loc.T( "Name" ), ref Name, 255 );
+            ImGui.InputText( Loc.T( "Path" ), ref Path, 255 );
+            ImGui.ColorEdit4( Loc.T( "Color" ), ref Color, ImGuiColorEditFlags.DisplayHex | ImGuiColorEditFlags.AlphaPreviewHalf | ImGuiColorEditFlags.AlphaBar );
         }
 
         protected override void DrawImport() {
-            if( UiUtils.IconSelectable( FontAwesomeIcon.Clipboard, "Copy" ) ) ImGui.SetClipboardText( Path );
+            if( UiUtils.IconSelectable( FontAwesomeIcon.Clipboard, Loc.T( "Copy" ) ) ) ImGui.SetClipboardText( Path );
         }
 
         protected override void DrawBody() {

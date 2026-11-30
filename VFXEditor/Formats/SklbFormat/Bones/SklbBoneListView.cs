@@ -22,7 +22,7 @@ namespace VfxEditor.Formats.SklbFormat.Bones {
                     ImGui.Text( FontAwesomeIcon.InfoCircle.ToIconString() );
                 }
                 ImGui.SameLine();
-                ImGui.Text( "Bones can be re-ordered by dragging them" );
+                ImGui.Text( Loc.T( "Bones can be re-ordered by dragging them" ) );
             }
 
             foreach( var (bone, idx) in Bones.WithIndex() ) {

@@ -51,7 +51,7 @@ namespace VfxEditor.Interop.Havok.Ui {
 
                 ImGui.SameLine();
                 if( ImGui.Button( FontAwesomeIcon.FileUpload.ToIconString() ) ) {
-                    FileBrowserManager.OpenFileDialog( "Select a File", ".sklb,.*", ( ok, res ) => {
+                    FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), ".sklb,.*", ( ok, res ) => {
                         if( !ok ) return;
                         SklbReplaced = false;
                         OnUpdate.Invoke( SimpleSklb.LoadFromLocal( res ) );
@@ -61,7 +61,7 @@ namespace VfxEditor.Interop.Havok.Ui {
 
             if( SklbReplaced ) {
                 ImGui.SameLine();
-                ImGui.TextColored( UiUtils.GREEN_COLOR, "Replaced" );
+                ImGui.TextColored( UiUtils.GREEN_COLOR, Loc.T( "Replaced" ) );
             }
         }
     }

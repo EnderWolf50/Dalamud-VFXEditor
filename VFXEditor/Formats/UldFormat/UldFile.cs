@@ -159,7 +159,7 @@ namespace VfxEditor.UldFormat {
             using var tabBar = ImRaii.TabBar( "Tabs", ImGuiTabBarFlags.NoCloseWithMiddleMouseButton );
             if( !tabBar ) return;
 
-            if( UiUtils.BeginTabItem<UldTexture>( "Textures" ) ) {
+            if( UiUtils.BeginTabItem<UldTexture>( Loc.T( "Textures" ) ) ) {
                 TextureList.Draw();
                 TextureSplitView.Draw();
                 ImGui.EndTabItem();

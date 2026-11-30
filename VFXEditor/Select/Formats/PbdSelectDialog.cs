@@ -5,7 +5,7 @@ namespace VfxEditor.Select.Formats {
     public class PbdSelectDialog : SelectDialog {
         public PbdSelectDialog( string id, PbdManager manager, bool isSourceDialog ) : base( id, "pbd", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new CommonTabPbd( this, "Common" ),
+                new CommonTabPbd( this, Loc.T( "Common" ) ),
             ] );
         }
     }

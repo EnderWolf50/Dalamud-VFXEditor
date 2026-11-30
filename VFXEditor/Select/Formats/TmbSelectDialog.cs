@@ -13,11 +13,11 @@ namespace VfxEditor.Select.Formats {
     public class TmbSelectDialog : SelectDialog {
         public TmbSelectDialog( string id, TmbManager manager, bool isSourceDialog ) : base( id, "tmb", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new ActionTabTmb( this, "Action" ),
-                new ActionTabTmbNonPlayer( this, "Non-Player Action" ),
-                new EmoteTabTmb( this, "Emote" ),
-                new NpcTabTmb( this, "Npc" ),
-                new CommonTabTmb( this, "Common" )
+                new ActionTabTmb( this, Loc.T( "Action" ) ),
+                new ActionTabTmbNonPlayer( this, Loc.T( "Non-Player Action" ) ),
+                new EmoteTabTmb( this, Loc.T( "Emote" ) ),
+                new NpcTabTmb( this, Loc.T( "Npc" ) ),
+                new CommonTabTmb( this, Loc.T( "Common" ) )
             ] );
         }
 

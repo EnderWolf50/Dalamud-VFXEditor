@@ -139,7 +139,7 @@ namespace VfxEditor.SklbFormat.Bones {
             var searchSet = GetSearchSet();
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
-                if( ImGui.Button( "Export" ) ) ImGui.OpenPopup( "ExportPopup" );
+                if( ImGui.Button( Loc.T( "Export" ) ) ) ImGui.OpenPopup( "ExportPopup" );
 
                 using( var popup = ImRaii.Popup( "ExportPopup" ) ) {
                     if( popup ) {
@@ -149,14 +149,14 @@ namespace VfxEditor.SklbFormat.Bones {
                 }
 
                 ImGui.SameLine();
-                if( ImGui.Button( "Replace" ) ) ImportDialog();
+                if( ImGui.Button( Loc.T( "Replace" ) ) ) ImportDialog();
 
                 ImGui.SameLine();
                 UiUtils.WikiButton( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations" );
             }
 
             ImGui.SameLine();
-            if( ImGui.Checkbox( "Show Bone Names", ref Plugin.Configuration.ShowBoneNames ) ) Plugin.Configuration.Save();
+            if( ImGui.Checkbox( Loc.T( "Show Bone Names" ), ref Plugin.Configuration.ShowBoneNames ) ) Plugin.Configuration.Save();
 
             ImGui.SameLine();
             ImGui.SetNextItemWidth( 200f );
@@ -181,7 +181,7 @@ namespace VfxEditor.SklbFormat.Bones {
                             CommandManager.Add( new ListAddCommand<SklbBone>( Bones, newBone ) );
                         }
                     }
-                    UiUtils.Tooltip( "Create new bone at root" );
+                    UiUtils.Tooltip( Loc.T( "Create new bone at root" ) );
 
                     // Expand
                     ImGui.SameLine();
@@ -190,11 +190,11 @@ namespace VfxEditor.SklbFormat.Bones {
                             expandAll = true;
                         }
                     }
-                    UiUtils.Tooltip( "Expand all tree nodes" );
+                    UiUtils.Tooltip( Loc.T( "Expand all tree nodes" ) );
 
                     // Search
                     ImGui.SameLine();
-                    ImGui.InputTextWithHint( "##Search", "Search", ref SearchText, 255 );
+                    ImGui.InputTextWithHint( "##Search", Loc.T( "Search" ), ref SearchText, 255 );
                 }
 
                 using var left = ImRaii.Child( "Left" );
@@ -237,7 +237,7 @@ namespace VfxEditor.SklbFormat.Bones {
                     Selected.DrawBody( Bones.IndexOf( Selected ) );
 
                     using var color = ImRaii.PushColor( ImGuiCol.Button, UiUtils.RED_COLOR );
-                    if( UiUtils.IconButton( FontAwesomeIcon.Trash, "Delete" ) ) DeleteBone( Selected );
+                    if( UiUtils.IconButton( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) DeleteBone( Selected );
                 }
 
                 SklbPreview.DrawInline();
@@ -247,10 +247,10 @@ namespace VfxEditor.SklbFormat.Bones {
         }
 
         private void DrawParentCombo( SklbBone bone ) {
-            using var combo = ImRaii.Combo( "Parent", bone.Parent == null ? "[NONE]" : bone.Parent.Name.Value );
+            using var combo = ImRaii.Combo( "Parent", bone.Parent == null ? Loc.T( "[NONE]" ) : bone.Parent.Name.Value );
             if( !combo ) return;
 
-            if( ImGui.Selectable( "[NONE]", bone.Parent == null ) ) {
+            if( ImGui.Selectable( Loc.T( "[NONE]" ), bone.Parent == null ) ) {
                 CommandManager.Add( new SklbBoneParentCommand( bone, null ) );
             }
 
@@ -291,7 +291,7 @@ namespace VfxEditor.SklbFormat.Bones {
             DragDrop( bone );
 
             if( ImGui.BeginPopupContextItem( "BonePopup" ) ) {
-                if( UiUtils.IconSelectable( FontAwesomeIcon.Plus, "Create sub-bone" ) ) {
+                if( UiUtils.IconSelectable( FontAwesomeIcon.Plus, Loc.T( "Create sub-bone" ) ) ) {
                     var newId = NEW_BONE_ID;
                     var newBone = new SklbBone( newId );
                     newBone.Name.Value = $"bone_{newId}";
@@ -302,7 +302,7 @@ namespace VfxEditor.SklbFormat.Bones {
                     CommandManager.Add( new CompoundCommand( commands ) );
                 }
 
-                if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, "Delete" ) ) {
+                if( UiUtils.IconSelectable( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) {
                     DeleteBone( bone );
                     ImGui.CloseCurrentPopup();
                 }
@@ -382,19 +382,19 @@ namespace VfxEditor.SklbFormat.Bones {
         // ======= IMPORT EXPORT ==========
 
         private void ExportHavok() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".hkx", "", "hkx", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".hkx", "", "hkx", ( ok, res ) => {
                 if( ok ) System.IO.File.Copy( Path, res, true );
             } );
         }
 
         private void ExportGltf() {
-            FileBrowserManager.SaveFileDialog( "Select a Save Location", ".gltf", "skeleton", "gltf", ( ok, res ) => {
+            FileBrowserManager.SaveFileDialog( Loc.T( "Select a Save Location" ), ".gltf", "skeleton", "gltf", ( ok, res ) => {
                 if( ok ) GltfSkeleton.ExportSkeleton( Bones, res );
             } );
         }
 
         private void ImportDialog() {
-            FileBrowserManager.OpenFileDialog( "Select a File", "Skeleton{.hkx,.gltf,.glb},.*", ( ok, res ) => {
+            FileBrowserManager.OpenFileDialog( Loc.T( "Select a File" ), "Skeleton{.hkx,.gltf,.glb},.*", ( ok, res ) => {
                 if( !ok ) return;
                 if( res.Contains( ".hkx" ) ) {
                     var importHavok = new HavokBones( res, true );

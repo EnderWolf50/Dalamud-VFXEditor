@@ -71,7 +71,7 @@ namespace VfxEditor.Formats.PbdFormat {
             using( var font = ImRaii.PushFont( UiBuilder.IconFont ) ) {
                 if( ImGui.Button( FontAwesomeIcon.Plus.ToIconString() ) ) AddNew( null );
             }
-            UiUtils.Tooltip( "Create new deformer at root" );
+            UiUtils.Tooltip( Loc.T( "Create new deformer at root" ) );
 
             using( var tree = ImRaii.Child( "Left" ) ) {
                 using var indent = ImRaii.PushStyle( ImGuiStyleVar.IndentSpacing, 9 );
@@ -92,7 +92,7 @@ namespace VfxEditor.Formats.PbdFormat {
 
             if( Selected != null ) {
                 using var color = ImRaii.PushColor( ImGuiCol.Button, UiUtils.RED_COLOR );
-                if( UiUtils.IconButton( FontAwesomeIcon.Trash, "Delete" ) ) Delete( Selected );
+                if( UiUtils.IconButton( FontAwesomeIcon.Trash, Loc.T( "Delete" ) ) ) Delete( Selected );
             }
 
             Selected?.Item.Draw();

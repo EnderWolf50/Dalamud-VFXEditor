@@ -6,11 +6,11 @@ namespace VfxEditor.Select.Formats {
     public class KdbSelectDialog : SelectDialog {
         public KdbSelectDialog( string id, KdbManager manager, bool isSourceDialog ) : base( id, "kdb", manager, isSourceDialog ) {
             GameTabs.AddRange( [
-                new SkeletonTabArmor( this, "Armor", "kdi", "kdb" ),
-                new SkeletonTabWeapon( this, "Weapon", "kdi", "kdb" ),
-                new SkeletonTabNpc( this, "Npc" , "kdi", "kdb"),
-                new CharacterTabSkeleton( this, "Character", "kdi", "kdb", true ),
-                new SkeletonTabMount( this, "Mount", "kdi", "kdb")
+                new SkeletonTabArmor( this, Loc.T( "Armor" ), "kdi", "kdb" ),
+                new SkeletonTabWeapon( this, Loc.T( "Weapon" ), "kdi", "kdb" ),
+                new SkeletonTabNpc( this, Loc.T( "Npc" ) , "kdi", "kdb"),
+                new CharacterTabSkeleton( this, Loc.T( "Character" ), "kdi", "kdb", true ),
+                new SkeletonTabMount( this, Loc.T( "Mount" ), "kdi", "kdb")
             ] );
         }
     }

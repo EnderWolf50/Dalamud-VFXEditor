@@ -15,7 +15,7 @@ namespace VfxEditor.Select {
         public static void DisplayNoVfx() {
             using( var style = ImRaii.PushColor( ImGuiCol.Text, UiUtils.DALAMUD_ORANGE ) ) {
                 ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
-                ImGui.TextWrapped( $"This item does not have a VFX. See the link below for information on adding one" );
+                ImGui.TextWrapped( Loc.T( "This item does not have a VFX. See the link below for information on adding one" ) );
             }
             UiUtils.WikiButton( "https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Adding-a-VFX-to-an-Item-Without-One" );
         }
@@ -48,9 +48,9 @@ namespace VfxEditor.Select {
         }
 
         public static void NpcThankYou() {
-            ImGui.TextDisabled( "Npc file list provided by ResLogger" );
+            ImGui.TextDisabled( Loc.T( "Npc file list provided by ResLogger" ) );
             ImGui.SameLine();
-            if( ImGui.SmallButton( "Github##ResLogger" ) ) UiUtils.OpenUrl( "https://github.com/lmcintyre/ResLogger2" );
+            if( ImGui.SmallButton( Loc.T( "Github##ResLogger" ) ) ) UiUtils.OpenUrl( "https://github.com/lmcintyre/ResLogger2" );
         }
     }
 }
