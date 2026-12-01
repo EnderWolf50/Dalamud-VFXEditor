@@ -22,9 +22,9 @@ namespace VfxEditor.Select.Tabs.Actions {
             var hdPath = Dalamud.TextureProvider.GetIconPath( new( Selected.Icon, hiRes: true ) );
 
             var paths = new Dictionary<string, string> {
-                { Loc.T( "Icon" ), path }
+                { "Icon", path }
             };
-            if( Dalamud.DataManager.FileExists( hdPath ) ) paths.Add( Loc.T( "HD Icon" ), hdPath );
+            if( Dalamud.DataManager.FileExists( hdPath ) ) paths.Add( "HD Icon", hdPath );
             Dialog.DrawPaths( paths, Selected.Name, SelectResultType.GameAction );
         }
     }

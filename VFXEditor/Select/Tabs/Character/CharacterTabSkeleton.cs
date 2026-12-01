@@ -32,15 +32,15 @@ namespace VfxEditor.Select.Tabs.Character {
 
             if( !HairFace ) return;
 
-            loaded.FacePaths = GetPaths( item, item.Data.FaceOptions, "face", Loc.T( "Face" ), item.Data.FaceToIcon );
-            loaded.HairPaths = GetPaths( item, item.Data.HairOptions, "hair", Loc.T( "Hair" ), item.Data.HairToIcon );
+            loaded.FacePaths = GetPaths( item, item.Data.FaceOptions, "face", "Face", item.Data.FaceToIcon );
+            loaded.HairPaths = GetPaths( item, item.Data.HairOptions, "hair", "Hair", item.Data.HairToIcon );
         }
 
         // ===== DRAWING ======
 
         protected override void DrawSelected() {
             if( Dalamud.DataManager.FileExists( Loaded.BodyPath ) )
-                Dialog.DrawPaths( Loaded.BodyPath, Loc.F( "{0} Body", Selected.Name ), SelectResultType.GameCharacter );
+                Dialog.DrawPaths( Loaded.BodyPath, $"{Selected.Name} Body", SelectResultType.GameCharacter );
 
             if( !HairFace ) return;
 

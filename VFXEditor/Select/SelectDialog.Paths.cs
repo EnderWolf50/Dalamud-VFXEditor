@@ -14,10 +14,10 @@ namespace VfxEditor.Select {
         public void DrawBgmSituation( string name, BgmSituationStruct situation, SelectResultType resultType ) {
             if( situation.IsSituation ) {
                 DrawPaths( new Dictionary<string, string>() {
-                    { Loc.T( "Day" ), situation.DayPath },
-                    { Loc.T( "Night" ), situation.NightPath },
-                    { Loc.T( "Battle" ), situation.BattlePath },
-                    { Loc.T( "Daybreak" ), situation.DaybreakPath }
+                    { "Day", situation.DayPath },
+                    { "Night", situation.NightPath },
+                    { "Battle", situation.BattlePath },
+                    { "Daybreak", situation.DaybreakPath }
                 }, name, resultType );
             }
             else DrawPaths( situation.Path, name, resultType );
@@ -37,6 +37,32 @@ namespace VfxEditor.Select {
                 return true;
             }
             return false;
+        }
+
+        // Path labels stay English in the data, since they become favourite and result names and IDs; this
+        // translates one where it is drawn: the whole label, a numbered one ("Pose 3" through "Pose {0}"),
+        // a suffixed one ("Hat (Right)" through "{0} (Right)"), or one whose leading word is a catalog key.
+        private static string DisplayLabel( string label ) {
+            if( string.IsNullOrEmpty( label ) ) return label;
+            var shown = Loc.T( label );
+            if( shown != label ) return shown;
+
+            var space = label.LastIndexOf( ' ' );
+            if( space > 0 && int.TryParse( label[( space + 1 )..], out _ ) ) {
+                var template = $"{label[..space]} {{0}}";
+                var translated = Loc.T( template );
+                if( translated != template ) return string.Format( translated, label[( space + 1 )..] );
+                var head = Loc.T( label[..space] );
+                if( head != label[..space] ) return head + label[space..];
+            }
+
+            var paren = label.LastIndexOf( " (", StringComparison.Ordinal );
+            if( paren > 0 && label.EndsWith( ')' ) ) {
+                var template = $"{{0}}{label[paren..]}";
+                var translated = Loc.T( template );
+                if( translated != template ) return string.Format( translated, DisplayLabel( label[..paren] ) );
+            }
+            return label;
         }
 
         // ========= HEADERS ========
@@ -71,7 +97,8 @@ namespace VfxEditor.Select {
                 }
 
                 using var style = ImRaii.PushStyle( ImGuiStyleVar.FramePadding, ImGui.GetStyle().FramePadding with { Y = 12f }, showIcon );
-                if( ImGui.CollapsingHeader( name, ImGuiTreeNodeFlags.DefaultOpen ) ) {
+                var shownName = DisplayLabel( name );
+                if( ImGui.CollapsingHeader( shownName == name ? name : $"{shownName}###{name}", ImGuiTreeNodeFlags.DefaultOpen ) ) {
                     style.Dispose();
                     DrawPaths( paths, resultName, resultType );
                 }
@@ -156,7 +183,7 @@ namespace VfxEditor.Select {
             DrawFavorite( path, resultName, resultType );
             if( !string.IsNullOrEmpty( label ) ) {
                 ImGui.SameLine();
-                ImGui.Text( label );
+                ImGui.Text( DisplayLabel( label ) );
             }
 
             using var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing );

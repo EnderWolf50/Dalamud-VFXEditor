@@ -6049,85 +6049,85 @@ e7b1c43bed	VFXEditor/Select/SelectDataUtils.cs	11	preserve	-	common_vfx
 520e3b8307	VFXEditor/Select/SelectDataUtils.cs	17	preserve	-	common_pap			
 1efe231843	VFXEditor/Select/SelectDataUtils.cs	19	parser	-	\\u0000([a-zA-Z0-9\\/_]*?)\\.avfx			
 724c8bb611	VFXEditor/Select/SelectDataUtils.cs	23	parser	-	\\u0000([a-zA-Z0-9\\/_]*?)\\.scd			
-00deba4f7c	VFXEditor/Select/SelectDataUtils.cs	30	translate	P1	Midlander M	Midlander=中原之民#Tribe:1:0	中原之民 男	
+00deba4f7c	VFXEditor/Select/SelectDataUtils.cs	30	translate	P1	Midlander M	Midlander=中原之民#Tribe:1:0	中原之民 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 b3fa158d10	VFXEditor/Select/SelectDataUtils.cs	30	preserve	-	c0101			
-cfe96b64b1	VFXEditor/Select/SelectDataUtils.cs	31	translate	P1	Midlander F	Midlander=中原之民#Tribe:1:0	中原之民 女	
+cfe96b64b1	VFXEditor/Select/SelectDataUtils.cs	31	translate	P1	Midlander F	Midlander=中原之民#Tribe:1:0	中原之民 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 cde16a9002	VFXEditor/Select/SelectDataUtils.cs	31	preserve	-	c0201			
-301f30dea1	VFXEditor/Select/SelectDataUtils.cs	32	translate	P1	Highlander M	Highlander=高地之民#Tribe:2:0	高地之民 男	
+301f30dea1	VFXEditor/Select/SelectDataUtils.cs	32	translate	P1	Highlander M	Highlander=高地之民#Tribe:2:0	高地之民 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 7839de4863	VFXEditor/Select/SelectDataUtils.cs	32	preserve	-	c0301			
-6c7834c5da	VFXEditor/Select/SelectDataUtils.cs	33	translate	P1	Highlander F	Highlander=高地之民#Tribe:2:0	高地之民 女	
+6c7834c5da	VFXEditor/Select/SelectDataUtils.cs	33	translate	P1	Highlander F	Highlander=高地之民#Tribe:2:0	高地之民 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 26fb987d5a	VFXEditor/Select/SelectDataUtils.cs	33	preserve	-	c0401			
-28d7b00bf2	VFXEditor/Select/SelectDataUtils.cs	34	translate	P1	Elezen M	Elezen=精靈族#Race:2:0	精靈族 男	
+28d7b00bf2	VFXEditor/Select/SelectDataUtils.cs	34	translate	P1	Elezen M	Elezen=精靈族#Race:2:0	精靈族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 27a6ce96f8	VFXEditor/Select/SelectDataUtils.cs	34	preserve	-	c0501			
-4fa3ca0f55	VFXEditor/Select/SelectDataUtils.cs	35	translate	P1	Elezen F	Elezen=精靈族#Race:2:0	精靈族 女	
+4fa3ca0f55	VFXEditor/Select/SelectDataUtils.cs	35	translate	P1	Elezen F	Elezen=精靈族#Race:2:0	精靈族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 ed0aa94012	VFXEditor/Select/SelectDataUtils.cs	35	preserve	-	c0601			
-faad14593f	VFXEditor/Select/SelectDataUtils.cs	36	translate	P1	Miqo'te M	Miqo'te=貓魅族#Race:4:0	貓魅族 男	
+faad14593f	VFXEditor/Select/SelectDataUtils.cs	36	translate	P1	Miqo'te M	Miqo'te=貓魅族#Race:4:0	貓魅族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 0170038c30	VFXEditor/Select/SelectDataUtils.cs	36	preserve	-	c0701			
-a9b0fb631c	VFXEditor/Select/SelectDataUtils.cs	37	translate	P1	Miqo'te F	Miqo'te=貓魅族#Race:4:0	貓魅族 女	
+a9b0fb631c	VFXEditor/Select/SelectDataUtils.cs	37	translate	P1	Miqo'te F	Miqo'te=貓魅族#Race:4:0	貓魅族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 273859266f	VFXEditor/Select/SelectDataUtils.cs	37	preserve	-	c0801			
-751d8cfa0e	VFXEditor/Select/SelectDataUtils.cs	38	translate	P1	Roegadyn M	Roegadyn=魯加族#Race:5:0	魯加族 男	
+751d8cfa0e	VFXEditor/Select/SelectDataUtils.cs	38	translate	P1	Roegadyn M	Roegadyn=魯加族#Race:5:0	魯加族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 c251f99edd	VFXEditor/Select/SelectDataUtils.cs	38	preserve	-	c0901			
-aae55004d1	VFXEditor/Select/SelectDataUtils.cs	39	translate	P1	Roegadyn F	Roegadyn=魯加族#Race:5:0	魯加族 女	
+aae55004d1	VFXEditor/Select/SelectDataUtils.cs	39	translate	P1	Roegadyn F	Roegadyn=魯加族#Race:5:0	魯加族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 e06bff5350	VFXEditor/Select/SelectDataUtils.cs	39	preserve	-	c1001			
-c2c6d52362	VFXEditor/Select/SelectDataUtils.cs	40	translate	P1	Lalafell M	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族 男	
+c2c6d52362	VFXEditor/Select/SelectDataUtils.cs	40	translate	P1	Lalafell M	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 84d8da891a	VFXEditor/Select/SelectDataUtils.cs	40	preserve	-	c1101			
-155ee1396c	VFXEditor/Select/SelectDataUtils.cs	41	translate	P1	Lalafell F	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族 女	
+155ee1396c	VFXEditor/Select/SelectDataUtils.cs	41	translate	P1	Lalafell F	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 514ea7ceee	VFXEditor/Select/SelectDataUtils.cs	41	preserve	-	c1201			
-a96defb9db	VFXEditor/Select/SelectDataUtils.cs	42	translate	P1	Au Ra M	Au Ra=敖龍族#Race:6:0	敖龍族 男	
+a96defb9db	VFXEditor/Select/SelectDataUtils.cs	42	translate	P1	Au Ra M	Au Ra=敖龍族#Race:6:0	敖龍族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 7ade6c40e1	VFXEditor/Select/SelectDataUtils.cs	42	preserve	-	c1301			
-2371055873	VFXEditor/Select/SelectDataUtils.cs	43	translate	P1	Au Ra F	Au Ra=敖龍族#Race:6:0	敖龍族 女	
+2371055873	VFXEditor/Select/SelectDataUtils.cs	43	translate	P1	Au Ra F	Au Ra=敖龍族#Race:6:0	敖龍族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 c4d0a4a94a	VFXEditor/Select/SelectDataUtils.cs	43	preserve	-	c1401			
-3f32e27706	VFXEditor/Select/SelectDataUtils.cs	44	translate	P1	Hrothgar M	Hrothgar=硌獅族#Race:7:0	硌獅族 男	
+3f32e27706	VFXEditor/Select/SelectDataUtils.cs	44	translate	P1	Hrothgar M	Hrothgar=硌獅族#Race:7:0	硌獅族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 605a13ce10	VFXEditor/Select/SelectDataUtils.cs	44	preserve	-	c1501			
-b33e45bd1f	VFXEditor/Select/SelectDataUtils.cs	45	translate	P1	Hrothgar F	Hrothgar=硌獅族#Race:7:0	硌獅族 女	
+b33e45bd1f	VFXEditor/Select/SelectDataUtils.cs	45	translate	P1	Hrothgar F	Hrothgar=硌獅族#Race:7:0	硌獅族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 04159b1c72	VFXEditor/Select/SelectDataUtils.cs	45	preserve	-	c1601			
-408c866dd3	VFXEditor/Select/SelectDataUtils.cs	46	translate	P1	Viera M	Viera=維艾拉族#Race:8:0	維艾拉族 男	
+408c866dd3	VFXEditor/Select/SelectDataUtils.cs	46	translate	P1	Viera M	Viera=維艾拉族#Race:8:0	維艾拉族 男	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 184271a0b9	VFXEditor/Select/SelectDataUtils.cs	46	preserve	-	c1701			
-4d2813c52f	VFXEditor/Select/SelectDataUtils.cs	47	translate	P1	Viera F	Viera=維艾拉族#Race:8:0	維艾拉族 女	
+4d2813c52f	VFXEditor/Select/SelectDataUtils.cs	47	translate	P1	Viera F	Viera=維艾拉族#Race:8:0	維艾拉族 女	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel); the data keeps the English as favourite name and ID, so the Character tab selectables stay English (kept list)
 1fa5b056c1	VFXEditor/Select/SelectDataUtils.cs	47	preserve	-	c1801			
-2341a012e4	VFXEditor/Select/SelectDataUtils.cs	51	translate	P1	Warrior	Warrior=戰士#ClassJob:21:0	戰士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+2341a012e4	VFXEditor/Select/SelectDataUtils.cs	51	translate	P1	Warrior	Warrior=戰士#ClassJob:21:0	戰士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 028e8ca2f2	VFXEditor/Select/SelectDataUtils.cs	51	internal-id	-	bt_2ax_emp			
-ec5aeff747	VFXEditor/Select/SelectDataUtils.cs	52	translate	P1	Paladin	Paladin=騎士#ClassJob:19:0	騎士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+ec5aeff747	VFXEditor/Select/SelectDataUtils.cs	52	translate	P1	Paladin	Paladin=騎士#ClassJob:19:0	騎士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 0faa53134b	VFXEditor/Select/SelectDataUtils.cs	52	internal-id	-	bt_swd_sld			
-25905ab8c1	VFXEditor/Select/SelectDataUtils.cs	53	translate	P1	Gunbreaker	Gunbreaker=絕槍戰士#ClassJob:37:0	絕槍戰士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+25905ab8c1	VFXEditor/Select/SelectDataUtils.cs	53	translate	P1	Gunbreaker	Gunbreaker=絕槍戰士#ClassJob:37:0	絕槍戰士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 d1fd52f628	VFXEditor/Select/SelectDataUtils.cs	53	internal-id	-	bt_2gb_emp			
-03a22b927f	VFXEditor/Select/SelectDataUtils.cs	54	translate	P1	Dark Knight	Dark Knight=暗黑騎士#Addon:1071:0;Dark Knight=暗騎士#Item:7689:0	暗黑騎士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+03a22b927f	VFXEditor/Select/SelectDataUtils.cs	54	translate	P1	Dark Knight	Dark Knight=暗黑騎士#Addon:1071:0;Dark Knight=暗騎士#Item:7689:0	暗黑騎士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 a3ffa32064	VFXEditor/Select/SelectDataUtils.cs	54	internal-id	-	bt_2sw_emp			
-ac277d25ba	VFXEditor/Select/SelectDataUtils.cs	55	translate	P1	Astrologian	Astrologian=占星術師#Addon:1072:0	占星術師	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+ac277d25ba	VFXEditor/Select/SelectDataUtils.cs	55	translate	P1	Astrologian	Astrologian=占星術師#Addon:1072:0	占星術師	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 0cf8cc7707	VFXEditor/Select/SelectDataUtils.cs	55	internal-id	-	bt_2gl_emp			
-e0eac0ecc4	VFXEditor/Select/SelectDataUtils.cs	56	translate	P1	Sage	Sage=賢者#ClassJob:40:0	賢者	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+e0eac0ecc4	VFXEditor/Select/SelectDataUtils.cs	56	translate	P1	Sage	Sage=賢者#ClassJob:40:0	賢者	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 19c71d8bef	VFXEditor/Select/SelectDataUtils.cs	56	internal-id	-	bt_2ff_emp			
-4ca0cfeb17	VFXEditor/Select/SelectDataUtils.cs	57	translate	P1	Scholar	Scholar=學者#Addon:8859:0	學者	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+4ca0cfeb17	VFXEditor/Select/SelectDataUtils.cs	57	translate	P1	Scholar	Scholar=學者#Addon:8859:0	學者	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 b1b925b75c	VFXEditor/Select/SelectDataUtils.cs	57	internal-id	-	bt_2bk_emp			
-0224affcc3	VFXEditor/Select/SelectDataUtils.cs	58	translate	P1	White Mage	white mage=白魔道士#ClassJob:24:0	白魔道士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+0224affcc3	VFXEditor/Select/SelectDataUtils.cs	58	translate	P1	White Mage	white mage=白魔道士#ClassJob:24:0	白魔道士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 d833747cf0	VFXEditor/Select/SelectDataUtils.cs	58	internal-id	-	bt_stf_sld			
-d7763b412f	VFXEditor/Select/SelectDataUtils.cs	59	translate	P1	Machinist	Machinist=機工士#Addon:1073:0	機工士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+d7763b412f	VFXEditor/Select/SelectDataUtils.cs	59	translate	P1	Machinist	Machinist=機工士#Addon:1073:0	機工士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 cc7dc7e0ff	VFXEditor/Select/SelectDataUtils.cs	59	internal-id	-	bt_2gn_emp			
-166a7bbe21	VFXEditor/Select/SelectDataUtils.cs	60	translate	P1	Dancer	Dancer=舞者#ClassJob:38:0	舞者	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+166a7bbe21	VFXEditor/Select/SelectDataUtils.cs	60	translate	P1	Dancer	Dancer=舞者#ClassJob:38:0	舞者	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 9a553f5efa	VFXEditor/Select/SelectDataUtils.cs	60	internal-id	-	bt_chk_chk			
-5abf4b6565	VFXEditor/Select/SelectDataUtils.cs	61	translate	P1	Bard	Bard=吟遊詩人#ClassJob:23:0	吟遊詩人	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+5abf4b6565	VFXEditor/Select/SelectDataUtils.cs	61	translate	P1	Bard	Bard=吟遊詩人#ClassJob:23:0	吟遊詩人	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 6592c4db9d	VFXEditor/Select/SelectDataUtils.cs	61	internal-id	-	bt_2bw_emp			
-196bc52bfe	VFXEditor/Select/SelectDataUtils.cs	62	translate	P1	Samurai	Samurai=武士#ClassJob:34:0	武士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+196bc52bfe	VFXEditor/Select/SelectDataUtils.cs	62	translate	P1	Samurai	Samurai=武士#ClassJob:34:0	武士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 bef7ae7d0d	VFXEditor/Select/SelectDataUtils.cs	62	internal-id	-	bt_2kt_emp			
-1b98f9a611	VFXEditor/Select/SelectDataUtils.cs	63	translate	P1	Dragoon	Dragoon=龍騎士#ClassJob:22:0	龍騎士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+1b98f9a611	VFXEditor/Select/SelectDataUtils.cs	63	translate	P1	Dragoon	Dragoon=龍騎士#ClassJob:22:0	龍騎士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 fc72ad2b6a	VFXEditor/Select/SelectDataUtils.cs	63	internal-id	-	bt_2sp_emp			
-29777f5aed	VFXEditor/Select/SelectDataUtils.cs	64	translate	P1	Monk	Monk=武僧#ClassJob:20:0	武僧	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+29777f5aed	VFXEditor/Select/SelectDataUtils.cs	64	translate	P1	Monk	Monk=武僧#ClassJob:20:0	武僧	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 05699639d1	VFXEditor/Select/SelectDataUtils.cs	64	internal-id	-	bt_clw_clw			
-9dca0199aa	VFXEditor/Select/SelectDataUtils.cs	65	translate	P1	Ninja	Ninja=忍者#ClassJob:30:0	忍者	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+9dca0199aa	VFXEditor/Select/SelectDataUtils.cs	65	translate	P1	Ninja	Ninja=忍者#ClassJob:30:0	忍者	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 af0351e39a	VFXEditor/Select/SelectDataUtils.cs	65	internal-id	-	bt_dgr_dgr			
-e2a9f50708	VFXEditor/Select/SelectDataUtils.cs	66	translate	P1	Reaper	Reaper=奪魂者#ClassJob:39:0	奪魂者	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+e2a9f50708	VFXEditor/Select/SelectDataUtils.cs	66	translate	P1	Reaper	Reaper=奪魂者#ClassJob:39:0	奪魂者	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 884b05afe1	VFXEditor/Select/SelectDataUtils.cs	66	internal-id	-	bt_2km_emp			
-8b568a2b68	VFXEditor/Select/SelectDataUtils.cs	67	translate	P1	Red Mage	red mage=赤魔道士#ClassJob:35:0	赤魔道士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+8b568a2b68	VFXEditor/Select/SelectDataUtils.cs	67	translate	P1	Red Mage	red mage=赤魔道士#ClassJob:35:0	赤魔道士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 bf325876ea	VFXEditor/Select/SelectDataUtils.cs	67	internal-id	-	bt_2rp_emp			
-0d77acfdb0	VFXEditor/Select/SelectDataUtils.cs	68	translate	P1	Black Mage	black mage=黑魔道士#ClassJob:25:0	黑魔道士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+0d77acfdb0	VFXEditor/Select/SelectDataUtils.cs	68	translate	P1	Black Mage	black mage=黑魔道士#ClassJob:25:0	黑魔道士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 3d7d428e96	VFXEditor/Select/SelectDataUtils.cs	68	internal-id	-	bt_jst_sld			
-39ec1ad332	VFXEditor/Select/SelectDataUtils.cs	69	translate	P1	Summoner	Summoner=召喚士#ClassJob:27:0	召喚士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+39ec1ad332	VFXEditor/Select/SelectDataUtils.cs	69	translate	P1	Summoner	Summoner=召喚士#ClassJob:27:0	召喚士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 c419601d4c	VFXEditor/Select/SelectDataUtils.cs	69	internal-id	-	bt_2bk_emp			
-68d5871d20	VFXEditor/Select/SelectDataUtils.cs	70	translate	P1	Blue Mage	blue mage=青魔道士#ClassJob:36:0	青魔道士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+68d5871d20	VFXEditor/Select/SelectDataUtils.cs	70	translate	P1	Blue Mage	blue mage=青魔道士#ClassJob:36:0	青魔道士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 d2c9d10772	VFXEditor/Select/SelectDataUtils.cs	70	internal-id	-	bt_rod_emp			
-1718bf2aad	VFXEditor/Select/SelectDataUtils.cs	71	translate	P1	Pictomancer	Pictomancer=繪靈法師#ClassJob:42:0	繪靈法師	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+1718bf2aad	VFXEditor/Select/SelectDataUtils.cs	71	translate	P1	Pictomancer	Pictomancer=繪靈法師#ClassJob:42:0	繪靈法師	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 89b1a114a5	VFXEditor/Select/SelectDataUtils.cs	71	internal-id	-	bt_brs_plt			
-845a5976ef	VFXEditor/Select/SelectDataUtils.cs	72	translate	P1	Viper	Viper=毒蛇劍士#ClassJob:41:0	毒蛇劍士	wrapped at use: VFXEditor/Select/Tabs/Job/JobRow.cs:13, VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs:36
+845a5976ef	VFXEditor/Select/SelectDataUtils.cs	72	translate	P1	Viper	Viper=毒蛇劍士#ClassJob:41:0	毒蛇劍士	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100 (emote per-job headers, DisplayLabel); the Job tab selectables stay English (kept list)
 a7bb3a35c8	VFXEditor/Select/SelectDataUtils.cs	72	internal-id	-	bt_bld_bld			
 b6485d662d	VFXEditor/Select/SelectDataUtils.cs	76	internal-id	-	Black Mage	black mage=黑魔道士#ClassJob:25:0		
 479ee76f0a	VFXEditor/Select/SelectDataUtils.cs	76	preserve	-	bt_stf_sld			
@@ -6169,25 +6169,29 @@ b10a5edfa3	VFXEditor/Select/SelectDialog.PathTab.cs	115	parser	-	\\
 e85da19843	VFXEditor/Select/SelectDialog.PathTab.cs	115	parser	-	/			
 8a99301afa	VFXEditor/Select/SelectDialog.PathTab.cs	117	internal-id	-	[GAME] 			
 9f801867ba	VFXEditor/Select/SelectDialog.PathTab.cs	118	preserve	-				
-2b524112f7	VFXEditor/Select/SelectDialog.Paths.cs	17	translate	P1	Day		白天	
-c3d9dd4c05	VFXEditor/Select/SelectDialog.Paths.cs	18	translate	P1	Night		夜晚	
-df6c43b05d	VFXEditor/Select/SelectDialog.Paths.cs	19	translate	P1	Battle	Battle=戰鬥#Addon:663:0	戰鬥	
-4b2ddf1aef	VFXEditor/Select/SelectDialog.Paths.cs	20	translate	P1	Daybreak		破曉	
-171e50e76e	VFXEditor/Select/SelectDialog.Paths.cs	48	preserve	-	#{0}			
-17c9174222	VFXEditor/Select/SelectDialog.Paths.cs	88	preserve	-	#{0}			
-a2a9e22eec	VFXEditor/Select/SelectDialog.Paths.cs	93	preserve	-	#{0}			
-e7663b1285	VFXEditor/Select/SelectDialog.Paths.cs	114	internal-id	-	Table			
-872da00572	VFXEditor/Select/SelectDialog.Paths.cs	119	internal-id	-				
-7f4a5be5df	VFXEditor/Select/SelectDialog.Paths.cs	120	internal-id	-				
-ecf5d95e86	VFXEditor/Select/SelectDialog.Paths.cs	121	internal-id	-				
-f9578e6942	VFXEditor/Select/SelectDialog.Paths.cs	122	internal-id	-				
-07b4fac38b	VFXEditor/Select/SelectDialog.Paths.cs	123	internal-id	-				
-bfe8952a8f	VFXEditor/Select/SelectDialog.Paths.cs	134	preserve	-	{0} {1}			
-dfc54c58bd	VFXEditor/Select/SelectDialog.Paths.cs	134	preserve	-	{0} ({1})			
-13b80512ca	VFXEditor/Select/SelectDialog.Paths.cs	141	parser	-	BGM_Null			
-6367bf62df	VFXEditor/Select/SelectDialog.Paths.cs	145	preserve	-	|			
-1dbf0a4163	VFXEditor/Select/SelectDialog.Paths.cs	165	parser	-	/action.pap			
-c219b2af1b	VFXEditor/Select/SelectDialog.Paths.cs	166	translate	P1	Be careful about modifying this file, as it contains dozens of animations for every job		修改此檔案時請小心，因為它包含所有特職的數十個動畫	
+2b524112f7	VFXEditor/Select/SelectDialog.Paths.cs	17	translate	P1	Day		白天	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+c3d9dd4c05	VFXEditor/Select/SelectDialog.Paths.cs	18	translate	P1	Night		夜晚	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+df6c43b05d	VFXEditor/Select/SelectDialog.Paths.cs	19	translate	P1	Battle	Battle=戰鬥#Addon:663:0	戰鬥	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+4b2ddf1aef	VFXEditor/Select/SelectDialog.Paths.cs	20	translate	P1	Daybreak		破曉	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+fdc9364b9c	VFXEditor/Select/SelectDialog.Paths.cs	52	preserve	-	{0} {{0}}			
+bb1bccdd8e	VFXEditor/Select/SelectDialog.Paths.cs	59	parser	-	 (			
+ccae60cfac	VFXEditor/Select/SelectDialog.Paths.cs	61	preserve	-	{{0}}{0}			
+171e50e76e	VFXEditor/Select/SelectDialog.Paths.cs	74	preserve	-	#{0}			
+35051b174e	VFXEditor/Select/SelectDialog.Paths.cs	101	preserve	-	{0}			
+17c9174222	VFXEditor/Select/SelectDialog.Paths.cs	115	preserve	-	#{0}			
+a2a9e22eec	VFXEditor/Select/SelectDialog.Paths.cs	120	preserve	-	#{0}			
+e7663b1285	VFXEditor/Select/SelectDialog.Paths.cs	141	internal-id	-	Table			
+872da00572	VFXEditor/Select/SelectDialog.Paths.cs	146	internal-id	-				
+7f4a5be5df	VFXEditor/Select/SelectDialog.Paths.cs	147	internal-id	-				
+ecf5d95e86	VFXEditor/Select/SelectDialog.Paths.cs	148	internal-id	-				
+f9578e6942	VFXEditor/Select/SelectDialog.Paths.cs	149	internal-id	-				
+07b4fac38b	VFXEditor/Select/SelectDialog.Paths.cs	150	internal-id	-				
+bfe8952a8f	VFXEditor/Select/SelectDialog.Paths.cs	161	preserve	-	{0} {1}			
+dfc54c58bd	VFXEditor/Select/SelectDialog.Paths.cs	161	preserve	-	{0} ({1})			
+13b80512ca	VFXEditor/Select/SelectDialog.Paths.cs	168	parser	-	BGM_Null			
+6367bf62df	VFXEditor/Select/SelectDialog.Paths.cs	172	preserve	-	|			
+1dbf0a4163	VFXEditor/Select/SelectDialog.Paths.cs	192	parser	-	/action.pap			
+c219b2af1b	VFXEditor/Select/SelectDialog.Paths.cs	193	translate	P1	Be careful about modifying this file, as it contains dozens of animations for every job		修改此檔案時請小心，因為它包含所有特職的數十個動畫	
 bb37a97ddc	VFXEditor/Select/SelectDialog.cs	69	preserve	-				
 5634e57521	VFXEditor/Select/SelectDialog.cs	70	preserve	-				
 82affe96f9	VFXEditor/Select/SelectDialog.cs	71	preserve	-				
@@ -6222,25 +6226,25 @@ fad3b70f75	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	52	preserve	-
 073d95bb97	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	30	parser	-	normal_hit			
 5a62dfc6a1	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	31	translate	P1	{0} (Target)		{0}（目標）	
 e88b472b47	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	7	internal-id	-	Action-Pap			
-b95c6cc5e5	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	21	translate	P1	Start		開始	
-74717a5e94	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	22	translate	P1	End		結束	
-eacc3ba61e	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	23	translate	P1	Hit		命中	
+b95c6cc5e5	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	21	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+74717a5e94	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	22	translate	P1	End		結束	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+eacc3ba61e	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	23	translate	P1	Hit		命中	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 e87ae2d0f1	VFXEditor/Select/Tabs/Actions/ActionTabPapNonPlayer.cs	6	internal-id	-	Action-Pap-NonPlayer			
 42ac54a6ab	VFXEditor/Select/Tabs/Actions/ActionTabScd.cs	7	internal-id	-	Action-Scd			
 27b181b2a7	VFXEditor/Select/Tabs/Actions/ActionTabTex.cs	7	internal-id	-	Action-Tex			
-1f4a8285e1	VFXEditor/Select/Tabs/Actions/ActionTabTex.cs	25	translate	P1	Icon		圖示	
-c0f411dcaa	VFXEditor/Select/Tabs/Actions/ActionTabTex.cs	27	translate	P1	HD Icon		高解析度圖示	
+1f4a8285e1	VFXEditor/Select/Tabs/Actions/ActionTabTex.cs	25	translate	P1	Icon		圖示	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+c0f411dcaa	VFXEditor/Select/Tabs/Actions/ActionTabTex.cs	27	translate	P1	HD Icon		高解析度圖示	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 266e91e510	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	7	internal-id	-	Action-Tmb			
-8a0627dde5	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	23	translate	P1	Start		開始	
-ca36c2a241	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	24	translate	P1	End		結束	
-334d72d83a	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	25	translate	P1	Hit		命中	
-d834d80693	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	26	translate	P1	Weapon		武器	
+8a0627dde5	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	23	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+ca36c2a241	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	24	translate	P1	End		結束	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+334d72d83a	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	25	translate	P1	Hit		命中	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+d834d80693	VFXEditor/Select/Tabs/Actions/ActionTabTmb.cs	26	translate	P1	Weapon		武器	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 aac9692361	VFXEditor/Select/Tabs/Actions/ActionTabTmbNonPlayer.cs	6	internal-id	-	Action-Tmb-NonPlayer			
 d429524a5a	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	9	internal-id	-	Action-Vfx			
 fd7344c464	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	38	internal-id	-	CopyTmb			
 1f78a99700	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	43	preserve	-	TMB:			
-81e740a4f0	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	51	translate	P1	Cast	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0	詠唱	cast VFX; neither 詠唱時間 (cast time) nor 投影 fits
-bf76586d07	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	52	translate	P1	Start		開始	
+81e740a4f0	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	51	translate	P1	Cast	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0	詠唱	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+bf76586d07	VFXEditor/Select/Tabs/Actions/ActionTabVfx.cs	52	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 98207b3bd7	VFXEditor/Select/Tabs/Actions/ActionTabVfxNonPlayer.cs	6	internal-id	-	Action-Vfx-NonPlayer			
 e92381d7ae	VFXEditor/Select/Tabs/Bgm/BgmRow.cs	12	parser	-	music/			
 d64c985432	VFXEditor/Select/Tabs/Bgm/BgmRow.cs	12	parser	-				
@@ -6272,11 +6276,11 @@ cd16615ff0	VFXEditor/Select/Tabs/Character/CharacterRow.cs	63	internal-id	-	mt_{
 10375dad25	VFXEditor/Select/Tabs/Character/CharacterRow.cs	69	internal-id	-	chara/human/{0}/obj/{1}/{2}{3:D4}/model/{4}{5}{6:D4}_{7}.mdl			
 07a02a7aa7	VFXEditor/Select/Tabs/Character/CharacterTab.cs	6	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
 3a3f5c70e2	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	16	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
-ade4ba2ed6	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	24	translate	P1	Face		臉部	
-29f61e8797	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	25	translate	P1	Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	身體	
-0826915d41	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	26	translate	P1	Hair		髮型	
-f9961bd947	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	27	translate	P1	Ear		耳部	
-29c6793699	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	28	translate	P1	Tail		尾巴	
+ade4ba2ed6	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	24	translate	P1	Face		臉部	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+29f61e8797	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	25	translate	P1	Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	身體	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+0826915d41	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	26	translate	P1	Hair		髮型	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+f9961bd947	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	27	translate	P1	Ear		耳朵	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+29c6793699	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	28	translate	P1	Tail		尾巴	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 5c21e91e10	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	35	internal-id	-	Tabs			
 18f5422cad	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	38	translate	P1	Faces	Face=臉部#Lobby:238:3	臉部	
 7f4ece1bfe	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	42	translate	P1	Bodies	Body=身體#Addon:741:0	身體	
@@ -6286,19 +6290,19 @@ f9961bd947	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	27	translate	P1	Ea
 b43fc2cfd4	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	64	preserve	-	{0} {1}			
 d552d6a09d	VFXEditor/Select/Tabs/Character/CharacterTabMdl.cs	70	preserve	-	{0} {1}			
 9769f9051a	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	16	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
-5712fd45c9	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	24	translate	P1	Face		臉部	
+5712fd45c9	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	24	translate	P1	Face		臉部	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 9c559dd5c0	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	24	preserve	-	fac_a			
 5fe3f0634a	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	24	preserve	-	etc_a			
 909abac03d	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	24	preserve	-	iri_a			
-ac2271eb6f	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	25	translate	P1	Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	身體	
+ac2271eb6f	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	25	translate	P1	Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	身體	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 9a1bf32fa3	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	25	preserve	-	a			
-50fb587bd3	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	26	translate	P1	Hair		髮型	
+50fb587bd3	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	26	translate	P1	Hair		髮型	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 040ea5b0d6	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	26	preserve	-	hir_a			
 651de8aa74	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	26	preserve	-	acc_b			
-bedf2b2f43	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	27	translate	P1	Ear		耳部	
+bedf2b2f43	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	27	translate	P1	Ear		耳朵	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 efc2f1ee6f	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	27	preserve	-	fac_a			
 16cb01b51c	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	27	preserve	-	a			
-d5bf70f447	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	28	translate	P1	Tail		尾巴	
+d5bf70f447	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	28	translate	P1	Tail		尾巴	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 0ba7253442	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	28	preserve	-	a			
 3a6029d841	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	35	internal-id	-	Tabs			
 df180b8c06	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	38	translate	P1	Faces	Face=臉部#Lobby:238:3	臉部	
@@ -6312,29 +6316,29 @@ ee56ad68c7	VFXEditor/Select/Tabs/Character/CharacterTabMtrl.cs	72	preserve	-	{0}
 ba0ec4be59	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	34	internal-id	-	resident/idle			
 e272993735	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	35	internal-id	-	resident/move_a			
 a6967571f7	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	36	internal-id	-	resident/move_b			
-7015a7ccfd	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	37	translate	P1	Idle		待機	
-39f5a85330	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	38	translate	P1	Move A		移動 A	
-e3419f9a79	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	39	translate	P1	Move B		移動 B	
+7015a7ccfd	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	37	translate	P1	Idle		待機	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+39f5a85330	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	38	translate	P1	Move A		移動 A	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+e3419f9a79	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	39	translate	P1	Move B		移動 B	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 fd63892b11	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	43	preserve	-				
 0d4bec301e	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	44	preserve	-				
-41cbc4cb24	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	46	translate	P1	Pose {0}	pose=姿勢#glossary	姿勢 {0}	
-e0542e758c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	47	translate	P1	Start		開始	
-9b3c80dbc4	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	48	translate	P1	Loop		循環	
+41cbc4cb24	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	46	translate	P1	Pose {0}	pose=姿勢#glossary	姿勢 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+e0542e758c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	47	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+9b3c80dbc4	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	48	translate	P1	Loop		循環	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 667e7660cc	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	55	preserve	-	j_			
 bde4724f16	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	56	preserve	-	j_			
-083f304858	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	58	translate	P1	Ground Sit Pose {0}	pose=姿勢#glossary	席地而坐的姿勢 {0}	
-338616dbfe	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	59	translate	P1	Start		開始	
-e440506d9a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	60	translate	P1	Loop		循環	
+083f304858	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	58	translate	P1	Ground Sit Pose {0}	pose=姿勢#glossary	席地而坐的姿勢 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+338616dbfe	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	59	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+e440506d9a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	60	translate	P1	Loop		循環	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 5c2cb340d0	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	67	preserve	-	s_			
 2cb497e7e2	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	68	preserve	-	s_			
-01d64e6932	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	70	translate	P1	Chair Sit Pose {0}	pose=姿勢#glossary	坐在椅子上的姿勢 {0}	
-f28ab2120c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	71	translate	P1	Start		開始	
-e544a2275a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	72	translate	P1	Loop		循環	
+01d64e6932	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	70	translate	P1	Chair Sit Pose {0}	pose=姿勢#glossary	坐在椅子上的姿勢 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+f28ab2120c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	71	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+e544a2275a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	72	translate	P1	Loop		循環	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 7be45d49ed	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	79	preserve	-	onm_			
 1e5baae807	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	80	preserve	-	onm_			
-8cbc862094	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	82	translate	P1	Fashion Accessory Pose {0}	Fashion Accessory=時尚配件#Addon:13675:0;pose=姿勢#glossary	時尚配件姿勢 {0}	
-ba67450496	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	83	translate	P1	Start		開始	
-0278c59445	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	84	translate	P1	Loop		循環	
+8cbc862094	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	82	translate	P1	Fashion Accessory Pose {0}	Fashion Accessory=時尚配件#Addon:13675:0;pose=姿勢#glossary	時尚配件姿勢 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+ba67450496	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	83	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+0278c59445	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	84	translate	P1	Loop		循環	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 0cdfff3313	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	89	internal-id	-	emote/jmn			
 6366e1f149	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	90	internal-id	-	event_base/event_base_ground_start			
 0d205c39c2	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	91	internal-id	-	emote/sit			
@@ -6345,20 +6349,20 @@ d9b0366c50	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	95	internal-id	-	c
 8c326d564c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	120	translate	P1	General		一般	
 cb2b87f4ad	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	124	translate	P1	Poses		姿勢	
 d2f8a78ecc	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	128	translate	P1	Ground Sit		席地而坐	
-2a8c5e526a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	130	translate	P1	Ground Start		席地而坐開始	
-ff0990801d	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	131	translate	P1	Ground Sit Default		席地而坐預設	
+2a8c5e526a	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	130	translate	P1	Ground Start		席地而坐開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+ff0990801d	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	131	translate	P1	Ground Sit Default		預設席地坐姿	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 cb27af7481	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	139	translate	P1	Chair Sit		坐椅子	
-96995c951c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	141	translate	P1	Chair Start		坐椅子開始	
-23eb8996f6	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	142	translate	P1	Chair Sit Default		坐椅子預設	
+96995c951c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	141	translate	P1	Chair Start		坐椅子開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+23eb8996f6	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	142	translate	P1	Chair Sit Default		預設椅子坐姿	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 1835e092c3	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	150	translate	P1	Fashion Accessory	Fashion Accessory=時尚配件#Addon:13675:0	時尚配件	
 92572928f6	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	156	translate	P1	Faces	Face=臉部#Lobby:238:3	臉部	
 9fa4be3688	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	18	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
 e2f4627d08	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	30	internal-id	-	chara/human/{0}/skeleton/base/b0001/{1}_{2}b0001.{3}	skeleton=骨架#glossary		
 e0ec28fc41	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	35	internal-id	-	face			
-af02e11012	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	35	translate	P1	Face		臉部	
+af02e11012	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	35	translate	P1	Face		臉部	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 2429edba11	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	36	internal-id	-	hair			
-d574855b0b	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	36	translate	P1	Hair		髮型	
-53c89ab5f8	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	43	translate	P1	{0} Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	{0} 身體	
+d574855b0b	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	36	translate	P1	Hair		髮型	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+53c89ab5f8	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	43	preserve	-	{0} Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0		result name: becomes favourite and source/replacement names, so it stays English
 2511e55aa3	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	49	internal-id	-	Tabs			
 752ce7d5e4	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	52	translate	P1	Hair	Hairstyle=髮型#Lobby:234:3	髮型	
 d1395e9ce5	VFXEditor/Select/Tabs/Character/CharacterTabSkeleton.cs	57	translate	P1	Face	Face=臉部#Lobby:238:3	臉部	
@@ -6557,10 +6561,10 @@ f2bdf63f8f	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	32	preserve	-	b{0:D4}
 88d82e2ccf	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	53	internal-id	-	chara/weapon/{0}/animation/s{1:D4}/body/material.pap			
 46746fbfea	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	12	internal-id	-	Item-Mdl	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 cee30eb7d4	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	19	preserve	-				
-20b4e2f938	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	42	translate	P1	{0} (Right)		{0}（右）	
+20b4e2f938	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	42	translate	P1	{0} (Right)		{0}（右）	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 2699077f4f	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	43	parser	-	_rir			
 58d6f942f1	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	43	parser	-	_ril			
-d8ddf9365e	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	44	translate	P1	{0} (Left)		{0}（左）	
+d8ddf9365e	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	44	translate	P1	{0} (Left)		{0}（左）	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 9b557abf9f	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	15	internal-id	-	Item-Mtrl	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 815bd370d8	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	39	preserve	-	a			
 e8bee1121d	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	40	preserve	-	b			
@@ -6590,17 +6594,17 @@ e5d6224942	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	31	parser	-	{0}
 794e639ee6	VFXEditor/Select/Tabs/Job/JobTab.cs	38	internal-id	-	{0}/resident/move_a.pap			
 b77d354c10	VFXEditor/Select/Tabs/Job/JobTab.cs	39	internal-id	-	{0}/resident/move_b.pap			
 bbe675df97	VFXEditor/Select/Tabs/Job/JobTab.cs	40	internal-id	-	{0}/resident/sub.pap			
-9d19361942	VFXEditor/Select/Tabs/Job/JobTab.cs	43	translate	P1	Idle		待機	
-ca6c50cc0e	VFXEditor/Select/Tabs/Job/JobTab.cs	44	translate	P1	Move A		移動 A	
-90ba5ec7cc	VFXEditor/Select/Tabs/Job/JobTab.cs	45	translate	P1	Move B		移動 B	
-d3566ca815	VFXEditor/Select/Tabs/Job/JobTab.cs	46	translate	P1	Draw Weapon	Draw Weapon=亮出武器#Emote:238:0	亮出武器	
+9d19361942	VFXEditor/Select/Tabs/Job/JobTab.cs	43	translate	P1	Idle		待機	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+ca6c50cc0e	VFXEditor/Select/Tabs/Job/JobTab.cs	44	translate	P1	Move A		移動 A	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+90ba5ec7cc	VFXEditor/Select/Tabs/Job/JobTab.cs	45	translate	P1	Move B		移動 B	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+d3566ca815	VFXEditor/Select/Tabs/Job/JobTab.cs	46	translate	P1	Draw Weapon	Draw Weapon=亮出武器#Emote:238:0	亮出武器	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 e62351a840	VFXEditor/Select/Tabs/Job/JobTab.cs	51	internal-id	-	{0}/emote/b_pose01_start.pap			
 6613fad6ef	VFXEditor/Select/Tabs/Job/JobTab.cs	52	internal-id	-	{0}/emote/b_pose01_loop.pap			
-486db1469f	VFXEditor/Select/Tabs/Job/JobTab.cs	56	translate	P1	Start		開始	
-179b43667a	VFXEditor/Select/Tabs/Job/JobTab.cs	57	translate	P1	Loop		循環	
+486db1469f	VFXEditor/Select/Tabs/Job/JobTab.cs	56	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+179b43667a	VFXEditor/Select/Tabs/Job/JobTab.cs	57	translate	P1	Loop		循環	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 24031e8a85	VFXEditor/Select/Tabs/Job/JobTab.cs	66	internal-id	-	{0}/battle/auto_attack{1}.pap			
 ddd63603ea	VFXEditor/Select/Tabs/Job/JobTab.cs	67	internal-id	-	{0}/battle/auto_attack_shot{1}.pap			
-da993d7678	VFXEditor/Select/Tabs/Job/JobTab.cs	74	translate	P1	Auto-Attack {0}	Auto-attack=物理自動攻擊#Addon:286:0;Auto-attack=自動攻擊#Addon:9609:0	自動攻擊 {0}	
+da993d7678	VFXEditor/Select/Tabs/Job/JobTab.cs	74	translate	P1	Auto-Attack {0}	Auto-attack=物理自動攻擊#Addon:286:0;Auto-attack=自動攻擊#Addon:9609:0	自動攻擊 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 71a84b9a4c	VFXEditor/Select/Tabs/Job/JobTab.cs	88	internal-id	-	Tabs			
 3fb172026e	VFXEditor/Select/Tabs/Job/JobTab.cs	91	translate	P1	General		一般	
 19a7a62855	VFXEditor/Select/Tabs/Job/JobTab.cs	95	translate	P1	Poses		姿勢	
@@ -6614,10 +6618,10 @@ b11797ccd7	VFXEditor/Select/Tabs/JournalCutscene/JournalCutsceneTab.cs	28	preser
 33b070cc62	VFXEditor/Select/Tabs/Mounts/MountRow.cs	32	internal-id	-	mt_{0}/resident/mount.pap			
 85efcdbd1d	VFXEditor/Select/Tabs/Mounts/MountRow.cs	34	internal-id	-	mt_{0}/resident/mount0{1}.pap			
 de5882c1ed	VFXEditor/Select/Tabs/Mounts/MountTab.cs	6	internal-id	-	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
-8db544bc49	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	10	translate	P1	Seat {0}		座位 {0}	
-84e62c211f	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	15	translate	P1	{0} Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	{0} 坐騎	
-99c1470fc7	VFXEditor/Select/Tabs/Mounts/MountTabScd.cs	11	translate	P1	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	坐騎	
-cb3cbc909b	VFXEditor/Select/Tabs/Mounts/MountTabScd.cs	12	translate	P1	Bgm		背景音樂	
+8db544bc49	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	10	translate	P1	Seat {0}		座位 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+84e62c211f	VFXEditor/Select/Tabs/Mounts/MountTabPap.cs	15	preserve	-	{0} Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		result name: becomes favourite and source/replacement names, so it stays English
+99c1470fc7	VFXEditor/Select/Tabs/Mounts/MountTabScd.cs	11	translate	P1	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	坐騎	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+cb3cbc909b	VFXEditor/Select/Tabs/Mounts/MountTabScd.cs	12	translate	P1	Bgm		背景音樂	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 ee8b1063a9	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	31	preserve	-				
 8d3db2dcef	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	35	log	-	Error loading IMC file 			
 224c615c93	VFXEditor/Select/Tabs/Mounts/MountTabVfx.cs	42	translate	P1	Variant: 		變體：	
@@ -6668,35 +6672,35 @@ e884666a41	VFXEditor/Select/Tabs/Skeleton/SkeletonTabArmor.cs	29	preserve	-	{0}{
 8c2ecaa306	VFXEditor/Select/Tabs/Skeleton/SkeletonTabArmor.cs	31	internal-id	-	chara/human/{0}/skeleton/{1}/{2}/{3}_{4}{5}.{6}	skeleton=骨架#glossary		
 6c7285058e	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	10	internal-id	-	Skeleton-Weapon	skeleton=骨架#glossary		
 a93f06d622	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	34	preserve	-	p{0:D4}			
-d320361e09	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	36	translate	P1	Base	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0	基礎	
+d320361e09	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	36	translate	P1	Base	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0	基礎	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 5b3a1dc179	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	36	internal-id	-	chara/weapon/{0}/skeleton/base/b0001/{1}_{2}b0001.{3}	skeleton=骨架#glossary		
-853ffcffe4	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	37	translate	P1	Part		部件	
+853ffcffe4	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	37	translate	P1	Part		部件	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 a9caa83b82	VFXEditor/Select/Tabs/Skeleton/SkeletonTabWeapon.cs	37	internal-id	-	chara/weapon/{0}/skeleton/parts/{1}/{2}_{3}{4}.{5}	skeleton=骨架#glossary		
 c5e4178840	VFXEditor/Select/Tabs/Statuses/StatusRow.cs	31	preserve	-				
 3084596a3e	VFXEditor/Select/Tabs/Statuses/StatusRow.cs	31	internal-id	-	vfx/common/eff/{0}.avfx			
 ceb770abe2	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	7	internal-id	-	Status-Tex			
-f88412bf69	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	23	translate	P1	Icon		圖示	
-ea136577f8	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	25	translate	P1	HD Icon		高解析度圖示	
+f88412bf69	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	23	translate	P1	Icon		圖示	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+ea136577f8	VFXEditor/Select/Tabs/Statuses/StatusTabTex.cs	25	translate	P1	HD Icon		高解析度圖示	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 c0ab442f45	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	7	internal-id	-	Status-Vfx			
-4f680e5a71	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	23	translate	P1	Hit		命中	
-4799ed306e	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	27	translate	P1	Loop {0}		循環 {0}	
-321df4c86e	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	7	translate	P1	Au Ra	Au Ra=敖龍族#Race:6:0	敖龍族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+4f680e5a71	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	23	translate	P1	Hit		命中	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+4799ed306e	VFXEditor/Select/Tabs/Statuses/StatusTabVfx.cs	27	translate	P1	Loop {0}		循環 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
+321df4c86e	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	7	preserve	-	Au Ra	Au Ra=敖龍族#Race:6:0	敖龍族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 fe9620fadd	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	7	internal-id	-	aur			
-a25d5e00b6	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	8	translate	P1	Elezen	Elezen=精靈族#Race:2:0	精靈族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+a25d5e00b6	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	8	preserve	-	Elezen	Elezen=精靈族#Race:2:0	精靈族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 7dc9d10267	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	8	internal-id	-	ele			
-d4bbd82ac0	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	9	translate	P1	Highlander	Highlander=高地之民#Tribe:2:0	高地之民	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+d4bbd82ac0	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	9	preserve	-	Highlander	Highlander=高地之民#Tribe:2:0	高地之民	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 df9db392d9	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	9	internal-id	-	hil			
-2a9b019243	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	10	translate	P1	Lalafell	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+2a9b019243	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	10	preserve	-	Lalafell	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 e95e2b68ad	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	10	internal-id	-	lal			
-39ff9d10ff	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	11	translate	P1	Midlander	Midlander=中原之民#Tribe:1:0	中原之民	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+39ff9d10ff	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	11	preserve	-	Midlander	Midlander=中原之民#Tribe:1:0	中原之民	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 d49cd9287c	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	11	internal-id	-	mid			
-246deac8b4	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	12	translate	P1	Miqo'te	Miqo'te=貓魅族#Race:4:0	貓魅族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+246deac8b4	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	12	preserve	-	Miqo'te	Miqo'te=貓魅族#Race:4:0	貓魅族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 970d490c50	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	12	internal-id	-	miq			
-2fc46d9d1c	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	13	translate	P1	Roegadyn	Roegadyn=魯加族#Race:5:0	魯加族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+2fc46d9d1c	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	13	preserve	-	Roegadyn	Roegadyn=魯加族#Race:5:0	魯加族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 c7a86ebf04	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	13	internal-id	-	rog			
-99f62eb8fb	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	14	translate	P1	Hrothgar	Hrothgar=硌獅族#Race:7:0	硌獅族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+99f62eb8fb	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	14	preserve	-	Hrothgar	Hrothgar=硌獅族#Race:7:0	硌獅族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 ab15277d02	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	14	internal-id	-	ros			
-6fc41bc68b	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	15	translate	P1	Viera	Viera=維艾拉族#Race:8:0	維艾拉族	wrapped at use: VFXEditor/Select/Tabs/Voice/VoiceRow.cs:15
+6fc41bc68b	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	15	preserve	-	Viera	Viera=維艾拉族#Race:8:0	維艾拉族	Voice tab selectable and selection header; ISelectItem.GetName is also the search text, so it stays English (kept list)
 cf8278c505	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	15	internal-id	-	vie			
 4593e8ee1a	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	19	internal-id	-	ja			
 f780df1e6c	VFXEditor/Select/Tabs/Voice/VoiceTab.cs	20	internal-id	-	en			

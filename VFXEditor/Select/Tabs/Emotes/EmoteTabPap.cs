@@ -33,7 +33,7 @@ namespace VfxEditor.Select.Tabs.Emotes {
                 else if( type == EmoteRowType.PerJob ) {
                     // chara/human/c0101/animation/a0001/bt_swd_sld/emote/battle01.pap
                     entry.JobData = SelectDataUtils.JobAnimationIds.ToDictionary(
-                        x => Loc.T( x.Key ),
+                        x => x.Key,
                         x => SelectDataUtils.FileExistsFilter( SelectDataUtils.GetAllSkeletonPaths( $"{x.Value}/{key}.pap" ) )
                     );
                 }

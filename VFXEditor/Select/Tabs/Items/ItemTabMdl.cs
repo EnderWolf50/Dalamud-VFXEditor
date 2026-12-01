@@ -39,9 +39,9 @@ namespace VfxEditor.Select.Tabs.Items {
                 if( armor.Type == ItemType.RFinger ) {
                     var newArmorPaths = new Dictionary<string, string>();
                     foreach( var (name, path) in loaded.ArmorPaths ) {
-                        newArmorPaths[Loc.F( "{0} (Right)", name )] = path;
+                        newArmorPaths[$"{name} (Right)"] = path;
                         var leftPath = path.Replace( "_rir", "_ril" );
-                        if( Dalamud.DataManager.FileExists( leftPath ) ) newArmorPaths[Loc.F( "{0} (Left)", name )] = leftPath;
+                        if( Dalamud.DataManager.FileExists( leftPath ) ) newArmorPaths[$"{name} (Left)"] = leftPath;
                     }
                     loaded.ArmorPaths = newArmorPaths;
                 }

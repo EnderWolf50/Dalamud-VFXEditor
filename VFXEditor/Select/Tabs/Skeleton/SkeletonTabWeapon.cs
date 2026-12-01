@@ -33,8 +33,8 @@ namespace VfxEditor.Select.Tabs.Skeleton {
 
             var partString = $"p{item.Ids.WeaponBody:D4}";
             loaded = SelectDataUtils.FileExistsFilter( new() {
-                { Loc.T( "Base" ), $"chara/weapon/{item.ModelString}/skeleton/base/b0001/{Prefix}_{item.ModelString}b0001.{Extension}" },
-                { Loc.T( "Part" ), $"chara/weapon/{item.ModelString}/skeleton/parts/{partString}/{Prefix}_{item.ModelString}{partString}.{Extension}" }
+                { "Base", $"chara/weapon/{item.ModelString}/skeleton/base/b0001/{Prefix}_{item.ModelString}b0001.{Extension}" },
+                { "Part", $"chara/weapon/{item.ModelString}/skeleton/parts/{partString}/{Prefix}_{item.ModelString}{partString}.{Extension}" }
             } );
         }
 
