@@ -6016,6 +6016,7 @@ d534b43ed3	VFXEditor/Select/Lists/SelectListTab.cs	67	preserve	-	[
 32b8081ff9	VFXEditor/Select/Lists/SelectListTab.cs	67	parser	-				
 e8f1d5ce1b	VFXEditor/Select/Lists/SelectListTab.cs	67	preserve	-	]			
 28b3b1e037	VFXEditor/Select/Lists/SelectListTab.cs	70	preserve	-	]			
+3fd15d20cb	VFXEditor/Select/Lists/SelectListTab.cs	72	preserve	-	{0}			
 897ea5e502	VFXEditor/Select/Lists/SelectRecentTab.cs	18	internal-id	-	RecentPopup			
 7871367fc6	VFXEditor/Select/Lists/SelectRecentTab.cs	21	preserve	-	RecentPopup			
 fd6bc293b6	VFXEditor/Select/Lists/SelectRecentTab.cs	23	translate	P1	Delete		刪除	

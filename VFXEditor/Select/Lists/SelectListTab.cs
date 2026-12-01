@@ -67,7 +67,9 @@ namespace VfxEditor.Select.Lists {
             ImGui.TextDisabled( "[" + item.Type.ToString().ToUpper().Replace( "GAME", "" ) + "]" );
 
             ImGui.TableNextColumn();
-            ImGui.Selectable( string.IsNullOrEmpty( item.Name ) ? item.DisplayString.Split( "]" )[^1] : item.Name, false, ImGuiSelectableFlags.SpanAllColumns );
+            var rowName = string.IsNullOrEmpty( item.Name ) ? item.DisplayString.Split( "]" )[^1] : item.Name;
+            var shownRowName = SelectDialog.DisplayLabel( rowName );
+            ImGui.Selectable( shownRowName == rowName ? rowName : $"{shownRowName}###{rowName}", false, ImGuiSelectableFlags.SpanAllColumns );
 
             if( PostRow( item, idx ) ) return true;
 
