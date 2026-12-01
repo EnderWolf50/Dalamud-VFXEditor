@@ -133,7 +133,7 @@ namespace VfxEditor.Select {
 
                                 ImGui.SameLine();
                                 ImGui.SetCursorPosY( ImGui.GetCursorPosY() + ( itemHeight - ImGui.GetTextLineHeight() ) / 2f );
-                                ImGui.Text( item.GetName() );
+                                ImGui.Text( Loc.T( item.GetName() ) );
                             }
 
 
@@ -141,7 +141,7 @@ namespace VfxEditor.Select {
                         ImGui.SetCursorPos( endPos );
                     }
                     else {
-                        if( ImGui.Selectable( item.GetName(), Selected == item ) && Selected != item ) Select( item );
+                        if( ImGui.Selectable( Loc.Label( item.GetName() ), Selected == item ) && Selected != item ) Select( item );
                     }
 
                     idx++;

@@ -8,7 +8,7 @@ using System.Numerics;
 namespace VfxEditor.Utils.Gltf {
     [Serializable]
     public class ExcludedBonesConfiguration {
-        public string Name = "New Exclude List";
+        public string Name = Loc.T( "New Exclude List" );
         public List<ExcludedBoneConfiguration> Bones = [];
 
         public void Draw() {

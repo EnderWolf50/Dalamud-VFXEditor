@@ -6,7 +6,7 @@ using VfxEditor.FileManager.Interfaces;
 
 namespace VfxEditor.Ui.Export.Penumbra {
     public class PenumbraGroup {
-        private string Name = "New Group";
+        private string Name = Loc.T( "New Group" );
         private string Type = "Single";
         private int Priority = 0;
 
@@ -34,9 +34,9 @@ namespace VfxEditor.Ui.Export.Penumbra {
 
             using( var style = ImRaii.PushStyle( ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemInnerSpacing ) ) {
                 ImGui.SetNextItemWidth( 100 );
-                if( ImGui.BeginCombo( "##Type", Type ) ) {
-                    if( ImGui.Selectable( Loc.T( "Single" ) ) ) Type = Loc.T( "Single" );
-                    if( ImGui.Selectable( Loc.T( "Multi" ) ) ) Type = Loc.T( "Multi" );
+                if( ImGui.BeginCombo( "##Type", Loc.T( Type ) ) ) {
+                    if( ImGui.Selectable( Loc.T( "Single" ) ) ) Type = "Single";
+                    if( ImGui.Selectable( Loc.T( "Multi" ) ) ) Type = "Multi";
                     ImGui.EndCombo();
                 }
 

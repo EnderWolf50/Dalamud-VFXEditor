@@ -140,7 +140,7 @@ namespace VfxEditor.Ui.Export {
         private PenumbraMeta GetMeta() => new() {
             Name = ModName,
             Author = Author,
-            Description = "Exported from VFXEditor",
+            Description = Loc.T( "Exported from VFXEditor" ),
             Version = Version
         };
 

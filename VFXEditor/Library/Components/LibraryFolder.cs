@@ -114,7 +114,7 @@ namespace VfxEditor.Library.Components {
             if( !popup ) return false;
 
             if( UiUtils.IconSelectable( FontAwesomeIcon.FolderPlus, Loc.T( "New Sub-Folder" ) ) ) {
-                var newFolder = new LibraryFolder( this, "New Folder", UiUtils.RandomString( 12 ), [] );
+                var newFolder = new LibraryFolder( this, Loc.T( "New Folder" ), UiUtils.RandomString( 12 ), [] );
                 Add( newFolder );
                 library.Save();
                 return true;
