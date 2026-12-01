@@ -45,7 +45,7 @@ namespace VfxEditor.Select.Tabs.Emotes {
                         race.FaceOptions
                             .Select( id => (id, $"chara/human/{race.Id}/animation/f{id:D4}/nonresident/{key}.pap") )
                             .Where( x => Dalamud.DataManager.FileExists( x.Item2 ) )
-                            .Select( x => (Loc.F( "Face {0}", x.id ), race.FaceToIcon.TryGetValue( x.id, out var icon ) ? icon : 0, x.Item2) )
+                            .Select( x => ($"Face {x.id}", race.FaceToIcon.TryGetValue( x.id, out var icon ) ? icon : 0, x.Item2) )
                             .ToList()
                     );
                 }

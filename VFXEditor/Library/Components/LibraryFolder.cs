@@ -26,6 +26,8 @@ namespace VfxEditor.Library.Components {
 
         public LibraryFolder( LibraryFolder parent, LibraryProps props ) : this( parent, props.Name, props.Id, props.Children ) { }
 
+        private string ShownName => Name == "New Folder" ? Loc.T( "New Folder" ) : Name;
+
         public List<LibraryProps> ChildrenToProps() => Children.Select( x => x.ToProps() ).ToList();
 
         public void Add( LibraryGeneric item ) {
@@ -58,7 +60,7 @@ namespace VfxEditor.Library.Components {
                         ImGuiTreeNodeFlags.Framed
                     );
                 }
-                DragDrop( library, Name, ref listModified );
+                DragDrop( library, ShownName, ref listModified );
 
                 if( DrawPopup( library ) ) listModified = true;
 
@@ -68,7 +70,7 @@ namespace VfxEditor.Library.Components {
                 }
 
                 ImGui.SameLine();
-                ImGui.Text( Name );
+                ImGui.Text( ShownName );
             }
 
             if( !open ) return listModified;
@@ -114,7 +116,7 @@ namespace VfxEditor.Library.Components {
             if( !popup ) return false;
 
             if( UiUtils.IconSelectable( FontAwesomeIcon.FolderPlus, Loc.T( "New Sub-Folder" ) ) ) {
-                var newFolder = new LibraryFolder( this, Loc.T( "New Folder" ), UiUtils.RandomString( 12 ), [] );
+                var newFolder = new LibraryFolder( this, "New Folder", UiUtils.RandomString( 12 ), [] );
                 Add( newFolder );
                 library.Save();
                 return true;

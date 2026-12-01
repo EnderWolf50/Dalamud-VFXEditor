@@ -94,7 +94,7 @@ namespace VfxEditor.Select.Tabs.Character {
             var facePaths = item.Data.FaceOptions
                 .Select( id => (id, $"chara/human/{item.SkeletonId}/animation/f{id:D4}/resident/face.pap") )
                 .Where( x => Dalamud.DataManager.FileExists( x.Item2 ) )
-                .Select( x => (Loc.F( "Face {0}", x.id ), item.Data.FaceToIcon.TryGetValue( x.id, out var icon ) ? icon : 0, x.Item2) )
+                .Select( x => ($"Face {x.id}", item.Data.FaceToIcon.TryGetValue( x.id, out var icon ) ? icon : 0, x.Item2) )
                 .ToList();
 
             loaded = new SelectedPap {

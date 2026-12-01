@@ -6,7 +6,7 @@ using VfxEditor.Ui.Interfaces;
 
 namespace VfxEditor.Ui.Export.Penumbra {
     public class PenumbraOption : IUiItem {
-        private string Name = Loc.T( "New Option" );
+        private string Name = "New Option";
         private bool Default = false;
         private int Priority = 0;
 
@@ -55,5 +55,7 @@ namespace VfxEditor.Ui.Export.Penumbra {
         public bool GetDefault() => Default;
 
         public string GetName() => Name;
+
+        public string GetDisplayName() => Name == "New Option" ? Loc.T( "New Option" ) : Name;
     }
 }

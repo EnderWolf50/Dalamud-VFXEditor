@@ -38,7 +38,7 @@ namespace VfxEditor.Select.Tabs.Items {
             var doubleHand = ( category == 1 || category == 84 || category == 107 || category == 110 ); // MNK, NIN, DNC, VPR weapons
 
             SubItem = new ItemRowWeapon(
-                Loc.F( "{0} (Offhand)", Name ),
+                $"{Name} (Offhand)",
                 item.RowId,
                 Icon,
                 doubleHand ? Ids with { Id1 = Ids.Id1 + 50 } : SecondaryIds,

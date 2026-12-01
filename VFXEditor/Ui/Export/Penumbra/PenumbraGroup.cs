@@ -6,7 +6,7 @@ using VfxEditor.FileManager.Interfaces;
 
 namespace VfxEditor.Ui.Export.Penumbra {
     public class PenumbraGroup {
-        private string Name = Loc.T( "New Group" );
+        private string Name = "New Group";
         private string Type = "Single";
         private int Priority = 0;
 
@@ -82,6 +82,8 @@ namespace VfxEditor.Ui.Export.Penumbra {
         }
 
         public string GetName() => Name;
+
+        public string GetDisplayName() => Name == "New Group" ? Loc.T( "New Group" ) : Name;
 
 
     }

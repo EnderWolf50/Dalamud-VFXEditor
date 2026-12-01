@@ -84,13 +84,13 @@ namespace VfxEditor.Ui.Export {
 
         protected override void OnDraw() {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 2 );
-            if( ImGui.BeginCombo( "##Group", Selected == null ? Loc.T( "Default Mod" ) : Selected.GetName() ) ) {
+            if( ImGui.BeginCombo( "##Group", Selected == null ? Loc.T( "Default Mod" ) : Selected.GetDisplayName() ) ) {
                 using( var color = ImRaii.PushColor( ImGuiCol.Text, ImGui.GetColorU32( ImGuiCol.TextDisabled ) ) ) {
                     if( ImGui.Selectable( Loc.T( "Default Mod" ) ) ) Selected = null;
                 }
 
                 foreach( var (group, idx) in Groups.WithIndex() ) {
-                    if( ImGui.Selectable( $"{group.GetName()}###{idx}" ) ) Selected = group;
+                    if( ImGui.Selectable( $"{group.GetDisplayName()}###{idx}" ) ) Selected = group;
                 }
                 ImGui.EndCombo();
             }

@@ -5690,17 +5690,19 @@ f6667f3799	VFXEditor/Interop/ResourceLoader.Vfx.cs	51	log	-	New Static: {0} {1:X
 deae009ce5	VFXEditor/Interop/ResourceLoader.Vfx.cs	65	log	-	New Actor: {0} {1:X8}			
 78511baddb	VFXEditor/Interop/ResourceLoader.Vfx.cs	78	log	-	Trigger {0} on {1:X8}, timeline: {2:X8}			
 4d27e9c36b	VFXEditor/Interop/Structs/Vfx/StaticVfx.cs	8	preserve	-	Client.System.Scheduler.Instance.VfxObject			
-a896ddae82	VFXEditor/Library/Components/LibraryFolder.cs	50	internal-id	-	Child			
-5097145b7d	VFXEditor/Library/Components/LibraryFolder.cs	55	internal-id	-				
-84b096eb50	VFXEditor/Library/Components/LibraryFolder.cs	86	preserve	-	EndChild			
-c2bb7c6fc6	VFXEditor/Library/Components/LibraryFolder.cs	111	internal-id	-	Popup			
-6a2abe7646	VFXEditor/Library/Components/LibraryFolder.cs	113	internal-id	-	Popup			
-88a7868373	VFXEditor/Library/Components/LibraryFolder.cs	116	translate	P1	New Sub-Folder	folder=資料夾#glossary	新增子資料夾	
-0f1930e865	VFXEditor/Library/Components/LibraryFolder.cs	117	translate	P1	New Folder	folder=資料夾#glossary	新資料夾	kept decision 575; default folder name, created in the UI language
-5943457a06	VFXEditor/Library/Components/LibraryFolder.cs	123	translate	P1	Delete		刪除	
-8581e3b582	VFXEditor/Library/Components/LibraryFolder.cs	125	translate	P1	Delete Folder	folder=資料夾#glossary	刪除資料夾	
-b18732763a	VFXEditor/Library/Components/LibraryFolder.cs	126	translate	P1	Are you sure you want to delete this folder?	folder=資料夾#glossary	確定要刪除此資料夾嗎？	
-7da2aba5cd	VFXEditor/Library/Components/LibraryFolder.cs	136	internal-id	-				
+d37d086d79	VFXEditor/Library/Components/LibraryFolder.cs	29	parser	-	New Folder			
+4910a65d86	VFXEditor/Library/Components/LibraryFolder.cs	29	translate	P1	New Folder	folder=資料夾#glossary	新資料夾	
+a896ddae82	VFXEditor/Library/Components/LibraryFolder.cs	52	internal-id	-	Child			
+5097145b7d	VFXEditor/Library/Components/LibraryFolder.cs	57	internal-id	-				
+84b096eb50	VFXEditor/Library/Components/LibraryFolder.cs	88	preserve	-	EndChild			
+c2bb7c6fc6	VFXEditor/Library/Components/LibraryFolder.cs	113	internal-id	-	Popup			
+6a2abe7646	VFXEditor/Library/Components/LibraryFolder.cs	115	internal-id	-	Popup			
+88a7868373	VFXEditor/Library/Components/LibraryFolder.cs	118	translate	P1	New Sub-Folder	folder=資料夾#glossary	新增子資料夾	
+0f1930e865	VFXEditor/Library/Components/LibraryFolder.cs	119	translate	P1	New Folder	folder=資料夾#glossary	新資料夾	kept decision 575, replaced by breakage item 18: the default folder name is saved in English; wrapped at use: VFXEditor/Library/Components/LibraryFolder.cs:29 (ShownName)
+5943457a06	VFXEditor/Library/Components/LibraryFolder.cs	125	translate	P1	Delete		刪除	
+8581e3b582	VFXEditor/Library/Components/LibraryFolder.cs	127	translate	P1	Delete Folder	folder=資料夾#glossary	刪除資料夾	
+b18732763a	VFXEditor/Library/Components/LibraryFolder.cs	128	translate	P1	Are you sure you want to delete this folder?	folder=資料夾#glossary	確定要刪除此資料夾嗎？	
+7da2aba5cd	VFXEditor/Library/Components/LibraryFolder.cs	138	internal-id	-				
 1dec619c97	VFXEditor/Library/Components/LibraryLeaf.cs	75	internal-id	-	Popup			
 ae424663c7	VFXEditor/Library/Components/LibraryLeaf.cs	77	internal-id	-	Popup			
 54a45efde7	VFXEditor/Library/Components/LibraryLeaf.cs	82	translate	P1	Edit		編輯	
@@ -5849,12 +5851,13 @@ c62c8e75d9	VFXEditor/Select/Base/SelectTab.cs	95	internal-id	-
 7ff9fdac6d	VFXEditor/Select/Base/SelectTab.cs	96	internal-id	-				
 5d9a78e09f	VFXEditor/Select/Base/SelectTab.cs	101	internal-id	-	Tree			
 a9fa548af5	VFXEditor/Select/Base/SelectTab.cs	117	internal-id	-				
-c8f322fd76	VFXEditor/Select/Base/SelectTab.cs	155	translate	P1	Select an item...	!Select an Item=選擇道具#Addon:1818:0	請選擇項目……	
-256f3cb9c1	VFXEditor/Select/Base/SelectTab.cs	160	internal-id	-	Child			
-baa7b1583f	VFXEditor/Select/Base/SelectTab.cs	175	log	-	Loading 			
-f5f8cc58d2	VFXEditor/Select/Base/SelectTab.cs	182	log	-	Error Loading: 			
-b55fbc559f	VFXEditor/Select/Base/SelectTab.cs	216	internal-id	-	Child			
-ed4de484d5	VFXEditor/Select/Base/SelectTab.cs	222	translate	P1	No data found		找不到資料	
+e4a34c99fa	VFXEditor/Select/Base/SelectTab.cs	145	preserve	-	{0}			
+c8f322fd76	VFXEditor/Select/Base/SelectTab.cs	156	translate	P1	Select an item...	!Select an Item=選擇道具#Addon:1818:0	請選擇項目……	
+256f3cb9c1	VFXEditor/Select/Base/SelectTab.cs	161	internal-id	-	Child			
+baa7b1583f	VFXEditor/Select/Base/SelectTab.cs	176	log	-	Loading 			
+f5f8cc58d2	VFXEditor/Select/Base/SelectTab.cs	183	log	-	Error Loading: 			
+b55fbc559f	VFXEditor/Select/Base/SelectTab.cs	217	internal-id	-	Child			
+ed4de484d5	VFXEditor/Select/Base/SelectTab.cs	223	translate	P1	No data found		找不到資料	
 808cc1e6e3	VFXEditor/Select/Data/RacialData.cs	38	preserve	-	/			
 c1b14c8a49	VFXEditor/Select/Data/RacialData.cs	42	parser	-	face			
 e1838b6fd2	VFXEditor/Select/Data/RacialData.cs	43	parser	-	zear			
@@ -6224,7 +6227,7 @@ cc194659cf	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	51	internal-id	-	{0}/{1
 9f6f7e6d48	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	51	preserve	-				
 fad3b70f75	VFXEditor/Select/Tabs/Actions/ActionRowPap.cs	52	preserve	-				
 073d95bb97	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	30	parser	-	normal_hit			
-5a62dfc6a1	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	31	translate	P1	{0} (Target)		{0}（目標）	
+5a62dfc6a1	VFXEditor/Select/Tabs/Actions/ActionRowVfx.cs	31	translate	P1	{0} (Target)		{0}（目標）	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites (suffix through the {0} (Target) template)
 e88b472b47	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	7	internal-id	-	Action-Pap			
 b95c6cc5e5	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	21	translate	P1	Start		開始	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
 74717a5e94	VFXEditor/Select/Tabs/Actions/ActionTabPap.cs	22	translate	P1	End		結束	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, 186 (DisplayLabel; the data keeps the English as favourite name and ID)
@@ -6344,7 +6347,7 @@ ba67450496	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	83	translate	P1	St
 0d205c39c2	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	91	internal-id	-	emote/sit			
 d8db1191cd	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	92	internal-id	-	event_base/event_base_chair_start			
 d9b0366c50	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	95	internal-id	-	chara/human/{0}/animation/f{1:D4}/resident/face.pap			
-0d75c0a6fb	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	97	translate	P1	Face {0}	Face=臉部#Lobby:238:3	臉部 {0}	
+0d75c0a6fb	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	97	translate	P1	Face {0}	Face=臉部#Lobby:238:3	臉部 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, :186 through DisplayLabel; the label stays English in result and favourite names
 7ddd6fcf61	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	117	internal-id	-	Tabs			
 8c326d564c	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	120	translate	P1	General		一般	
 cb2b87f4ad	VFXEditor/Select/Tabs/Character/CharacterTabPap.cs	124	translate	P1	Poses		姿勢	
@@ -6381,7 +6384,7 @@ eb5a41b697	VFXEditor/Select/Tabs/Common/CommonTabPap.cs	14	parser	-	/animation/
 deae622312	VFXEditor/Select/Tabs/Common/CommonTabPap.cs	14	parser	-				
 3d51028cfa	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	3	internal-id	-	Common-Pbd	Common=共通#Addon:3662:0		
 58236b7d36	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	8	internal-id	-	chara/xls/boneDeformer/human.pbd			
-aad931f760	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	8	translate	P1	Human		人類	
+aad931f760	VFXEditor/Select/Tabs/Common/CommonTabPbd.cs	8	translate	P1	Human		人類	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 fbaaf5b649	VFXEditor/Select/Tabs/Common/CommonTabShader.cs	19	parser	-				
 8b03150c68	VFXEditor/Select/Tabs/Common/CommonTabShader.cs	19	parser	-	shader/			
 b3666c4e09	VFXEditor/Select/Tabs/Common/CommonTabShader.cs	19	parser	-				
@@ -6400,37 +6403,37 @@ c790ff86f3	VFXEditor/Select/Tabs/Common/CommonTabUld.cs	13	parser	-	.uld
 f3e410ab85	VFXEditor/Select/Tabs/Common/CommonTabUld.cs	13	parser	-				
 7c64c05159	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	7	internal-id	-	Common-Vfx	Common=共通#Addon:3662:0		
 c2955d810b	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	13	internal-id	-	vfx/action/ab_swd_abl020/eff/abi_swd020c1t.avfx			
-27fa907a8f	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	13	translate	P1	Passage of Arms	Passage of Arms=武裝戍衛#Action:7385:0	武裝戍衛	
+27fa907a8f	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	13	translate	P1	Passage of Arms	Passage of Arms=武裝戍衛#Action:7385:0	武裝戍衛	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 5b235ee45b	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	14	internal-id	-	vfx/action/ab_2gn026/eff/ab_2gn026c0c.avfx			
-058d14985a	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	14	translate	P1	Flamethrower	Flamethrower=火焰噴射器#Action:7418:0	火焰噴射器	
+058d14985a	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	14	translate	P1	Flamethrower	Flamethrower=火焰噴射器#Action:7418:0	火焰噴射器	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 5003f36804	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	15	internal-id	-	vfx/action/ab_2kt008/eff/ab_2kt008c1t.avfx			
-7bf6d7da94	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	15	translate	P1	Meditate	Meditate=默想#Action:7497:0	默想	
+7bf6d7da94	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	15	translate	P1	Meditate	Meditate=默想#Action:7497:0	默想	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 305f258f22	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	16	internal-id	-	vfx/aoz/mgc_rod084/eff/mgc_rod084c0d1.avfx			
-3f20f80dc6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	16	translate	P1	Chelonian Gate	Chelonian Gate=玄結界#Action:23273:0	玄結界	
+3f20f80dc6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	16	translate	P1	Chelonian Gate	Chelonian Gate=玄結界#Action:23273:0	玄結界	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 9e0663c37c	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	17	internal-id	-	vfx/common/eff/2sw_dd_field01s.avfx			
-d2b5d1f20d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	17	translate	P1	Salted Earth	Salted Earth=腐穢大地#Action:3639:0	腐穢大地	
+d2b5d1f20d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	17	translate	P1	Salted Earth	Salted Earth=腐穢大地#Action:3639:0	腐穢大地	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 8eccab2d04	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	18	internal-id	-	vfx/common/eff/mgc_dg05d1d0t.avfx			
-6a8a7fddd3	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	18	translate	P1	Doton	Doton=土遁之術#Action:2270:0	土遁之術	
+6a8a7fddd3	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	18	translate	P1	Doton	Doton=土遁之術#Action:2270:0	土遁之術	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 37966a23be	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	19	internal-id	-	vfx/common/eff/ab_dgr025c1t.avfx			
-a5e096cc34	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	19	translate	P1	Ten Chi Jin	Ten Chi Jin=天地人#Action:7403:0	天地人	
+a5e096cc34	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	19	translate	P1	Ten Chi Jin	Ten Chi Jin=天地人#Action:7403:0	天地人	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 3e3ec899ef	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	20	internal-id	-	vfx/action/ab_clw_abl026/eff/ab_clw026c0t.avfx			
-292048b2be	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	20	translate	P1	Anatman	Anatman=無我#Action:16475:0	無我	
+292048b2be	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	20	translate	P1	Anatman	Anatman=無我#Action:16475:0	無我	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 7e323a42ba	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	21	internal-id	-	vfx/monster/m7103/eff/m7103sp_01c0h.avfx			
-12424880d6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	21	translate	P1	Stellar Explosion	Stellar Explosion=星體爆炸#Action:7441:0	星體爆炸	
+12424880d6	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	21	translate	P1	Stellar Explosion	Stellar Explosion=星體爆炸#Action:7441:0	星體爆炸	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 2dfe52cb26	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	22	internal-id	-	chara/monster/m7103/obj/body/b0001/vfx/eff/vm0001.avfx			
-c72beac634	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	22	translate	P1	Earthly Star	Earthly Star=地星#Action:7439:0	地星	
+c72beac634	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	22	translate	P1	Earthly Star	Earthly Star=地星#Action:7439:0	地星	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 87dd13b365	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	23	internal-id	-	vfx/common/eff/abi_bari1c0h.avfx			
-48e4788515	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	23	translate	P1	Collective Unconscious	Collective Unconscious=命運之輪#Action:3613:0	命運之輪	
+48e4788515	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	23	translate	P1	Collective Unconscious	Collective Unconscious=命運之輪#Action:3613:0	命運之輪	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 7b0319e067	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	24	internal-id	-	vfx/common/eff/abi_cnj022g.avfx			
-ce8730df4c	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	24	translate	P1	Asylum	Asylum=庇護所#Action:3569:0	庇護所	
+ce8730df4c	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	24	translate	P1	Asylum	Asylum=庇護所#Action:3569:0	庇護所	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 a8a14a5c32	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	25	internal-id	-	vfx/common/eff/abi_swl053g.avfx			
-f53697e80d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	25	translate	P1	Sacred Soil	Sacred Soil=野戰治療陣#Action:188:0	野戰治療陣	
+f53697e80d	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	25	translate	P1	Sacred Soil	Sacred Soil=野戰治療陣#Action:188:0	野戰治療陣	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 694c2ab731	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	26	internal-id	-	vfx/common/eff/m7004sp_05d0t.avfx			
-d6e860ed85	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	26	translate	P1	Earthen Fury	Earthen Fury=大地之怒#Action:652:0	大地之怒	
+d6e860ed85	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	26	translate	P1	Earthen Fury	Earthen Fury=大地之怒#Action:652:0	大地之怒	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 cdb800b0a9	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	27	internal-id	-	vfx/common/eff/m7005sp_32d0t.avfx			
-fe9fe40c86	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	27	translate	P1	Slipstream	Slipstream=螺旋氣流#Action:659:0	螺旋氣流	
+fe9fe40c86	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	27	translate	P1	Slipstream	Slipstream=螺旋氣流#Action:659:0	螺旋氣流	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 e6a60776a3	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	28	internal-id	-	vfx/common/eff/ab_chk012c0c.avfx			
-c5de0b7ab1	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	28	translate	P1	Improvisation	Improvisation=即興表演#Action:16014:0	即興表演	
+c5de0b7ab1	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	28	translate	P1	Improvisation	Improvisation=即興表演#Action:16014:0	即興表演	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites
 26d8f58663	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	32	internal-id	-	vfx/common/eff/{0}.avfx			
 df48253a3a	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	36	parser	-	bgcommon/			
 4ffeff4796	VFXEditor/Select/Tabs/Common/CommonTabVfx.cs	36	parser	-				
@@ -6473,7 +6476,7 @@ ed4bfd1919	VFXEditor/Select/Tabs/Emotes/EmoteTab.cs	6	internal-id	-	Emote	Emote=
 aa4496e910	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	30	internal-id	-	bt_common/{0}.pap			
 38bd017f7e	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	37	internal-id	-	{0}/{1}.pap			
 1a49b407e8	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	46	internal-id	-	chara/human/{0}/animation/f{1:D4}/nonresident/{2}.pap			
-0a73daeaf9	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	48	translate	P1	Face {0}	Face=臉部#Lobby:238:3	臉部 {0}	
+0a73daeaf9	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	48	translate	P1	Face {0}	Face=臉部#Lobby:238:3	臉部 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, :186 through DisplayLabel; the label stays English in result and favourite names
 d918c79b6c	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	60	internal-id	-	Tabs			
 a3d74e83fe	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	68	internal-id	-	Child			
 5c9a16c748	VFXEditor/Select/Tabs/Emotes/EmoteTabPap.cs	70	preserve	-	{0} {1}			
@@ -6556,7 +6559,7 @@ a8b64f152b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	25	preserve	-	w{0:D4}
 212023b54d	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	29	preserve	-				
 c8aecca34a	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	31	preserve	-	w{0:D4}			
 f2bdf63f8f	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	32	preserve	-	b{0:D4}			
-643715712b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	41	translate	P1	{0} (Offhand)		{0}（副手）	
+643715712b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	41	translate	P1	{0} (Offhand)		{0}（副手）	wrapped at use: VFXEditor/Select/Base/SelectTab.cs:136, :144, :163, :218 through SelectDialog.DisplayLabel; the name stays English for search, results and favourites (suffix through the {0} (Offhand) template)
 0974e6fd2b	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	50	internal-id	-	chara/weapon/{0}/obj/body/{1}/material/v{2:D4}/mt_{3}{4}_{5}.mtrl			
 88d82e2ccf	VFXEditor/Select/Tabs/Items/ItemRowWeapon.cs	53	internal-id	-	chara/weapon/{0}/animation/s{1:D4}/body/material.pap			
 46746fbfea	VFXEditor/Select/Tabs/Items/ItemTabMdl.cs	12	internal-id	-	Item-Mdl	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
@@ -6579,8 +6582,8 @@ de818219b2	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	61	log	-	Error loading IMC
 fa4efdb5f7	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	88	preserve	-	B			
 3dda071c3c	VFXEditor/Select/Tabs/Items/ItemTabMtrl.cs	89	preserve	-	C			
 27233da971	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	8	internal-id	-	Item-Pap	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
-f5a5c0e6ba	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	17	translate	P1	Motion		動作	
-d2fc36530b	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	29	translate	P1	Material {0}	!Material=必要素材#Addon:10372:0	材質 {0}	
+f5a5c0e6ba	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	17	translate	P1	Motion		動作	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, :186 through DisplayLabel; the label stays English in result and favourite names
+d2fc36530b	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	29	translate	P1	Material {0}	!Material=必要素材#Addon:10372:0	材質 {0}	wrapped at use: VFXEditor/Select/SelectDialog.Paths.cs:100, :186 through DisplayLabel; the label stays English in result and favourite names
 08561a99a4	VFXEditor/Select/Tabs/Items/ItemTabPap.cs	33	log	-	Error loading IMC file 			
 4f2a9a9b8e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	15	internal-id	-	Item-Vfx	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
 b720ec698e	VFXEditor/Select/Tabs/Items/ItemTabVfx.cs	31	parser	-	{0}			
@@ -6776,7 +6779,7 @@ e32da4b0ad	VFXEditor/Ui/Export/ExportDialog.cs	31	internal-id	-
 65065c979a	VFXEditor/Ui/Export/ExportDialog.cs	31	translate	P1	Version		版本	
 ed14fe49d5	VFXEditor/Ui/Export/ExportDialog.cs	34	translate	P1	Export		匯出	
 71653a907c	VFXEditor/Ui/Export/ExportDialog.cs	41	internal-id	-	Child			
-c45bfc12fe	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	9	translate	P1	New Group		新群組	kept decision 576; default Penumbra group name, created in the UI language
+c45bfc12fe	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	9	translate	P1	New Group		新群組	kept decision 576, replaced by breakage item 18: the default group name is saved and exported in English; wrapped at use: VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs:86 (GetDisplayName)
 ee3dc5c154	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	10	internal-id	-	Single			kept decision 321: Penumbra group type value, stays English; translated where drawn: VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs:36
 3980d7b85f	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	33	internal-id	-				
 64bf552362	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	33	translate	P1	Name		名稱	
@@ -6786,12 +6789,16 @@ d236d60c36	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	38	external-schema	-	Si
 9330c422a1	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	39	translate	P1	Multi		多選	
 96d66684a6	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	39	external-schema	-	Multi			Penumbra group type value written into the exported mod; translated where drawn: VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs:36 (combo preview), :38-39 (items)
 5ba61bc6f4	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	45	translate	P1	Priority		優先度	
-01b6db3fa2	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	9	translate	P1	New Option		新選項	kept decision 577; default Penumbra option name, created in the UI language
+b6b9a58561	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	86	parser	-	New Group			
+1a93fc2705	VFXEditor/Ui/Export/Penumbra/PenumbraGroup.cs	86	translate	P1	New Group		新群組	
+01b6db3fa2	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	9	translate	P1	New Option		新選項	kept decision 577, replaced by breakage item 18: the default option name is saved and exported in English; wrapped at use: VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs:59 (GetDisplayName)
 4762667d95	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	26	internal-id	-				
 6ea42542ae	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	26	translate	P1	Name		名稱	
 b468a6b2e0	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	28	translate	P1	Default		預設	
 617706117f	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	32	translate	P1	Priority		優先度	
 985854b7f9	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	46	preserve	-	{0}/{1}			
+44b71b76af	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	59	parser	-	New Option			
+47e7cdd07c	VFXEditor/Ui/Export/Penumbra/PenumbraOption.cs	59	translate	P1	New Option		新選項	
 b66c825b6a	VFXEditor/Ui/Export/Penumbra/PenumbraOptionSplitView.cs	6	internal-id	-	Option			
 9cdd5c3e77	VFXEditor/Ui/Export/PenumbraDialog.cs	22	preserve	-				
 36222a5ee2	VFXEditor/Ui/Export/PenumbraDialog.cs	23	preserve	-				

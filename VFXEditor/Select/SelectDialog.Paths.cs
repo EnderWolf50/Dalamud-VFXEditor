@@ -39,10 +39,10 @@ namespace VfxEditor.Select {
             return false;
         }
 
-        // Path labels stay English in the data, since they become favourite and result names and IDs; this
+        // Path labels and select item names stay English in the data, since they become favourite and result names and IDs; this
         // translates one where it is drawn: the whole label, a numbered one ("Pose 3" through "Pose {0}"),
         // a suffixed one ("Hat (Right)" through "{0} (Right)"), or one whose leading word is a catalog key.
-        private static string DisplayLabel( string label ) {
+        internal static string DisplayLabel( string label ) {
             if( string.IsNullOrEmpty( label ) ) return label;
             var shown = Loc.T( label );
             if( shown != label ) return shown;
