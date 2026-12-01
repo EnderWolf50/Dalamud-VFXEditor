@@ -9,21 +9,33 @@ namespace VFXEditor.Formats.TextureFormat {
         public static ScratchImage Parse( Stream data ) {
             using var r = new BinaryReader( data );
             var header = r.ReadStructure<TexFile.TexHeader>();
+            // Backport of upstream b56c430b and 945f25c2 (API 14): the material editor's bundled
+            // tile and sphere textures are 2D arrays, which ToDimension maps to Unknown.
+            var isArray = header.Type == TexFile.Attribute.TextureType2DArray;
 
             var meta = header.ToTexMeta();
             if( meta.Format == DXGIFormat.Unknown )
                 throw new Exception( $"Could not convert format {header.Format} to DXGI Format." );
 
-            if( meta.Dimension == TexDimension.Unknown )
+            if( meta.Dimension == TexDimension.Unknown && !isArray )
                 throw new Exception( $"Could not obtain dimensionality from {header.Type}." );
 
             meta.MipLevels = CountMipLevels( data, in meta, in header );
             if( meta.MipLevels == 0 )
                 throw new Exception( "Could not load file. Image is corrupted and does not contain enough data for its size." );
 
+            if( isArray ) {
+                // Each surface holds one mip of every slice, so the first surface is mip 0 of slices 0..ArraySize-1; only mip 0 is read.
+                var arrayScratch = ScratchImage.Initialize2D( meta.Format, header.Width, header.Height, header.ArraySize, 1 );
+                for( var i = 0; i < header.ArraySize; i++ ) {
+                    CopyData( arrayScratch.GetImage( 0, i, 0 ).Span, r );
+                }
+                return arrayScratch;
+            }
+
             var scratch = ScratchImage.Initialize( meta );
 
-            CopyData( scratch, r );
+            CopyData( scratch.Pixels, r );
 
             return scratch;
         }
@@ -113,12 +125,12 @@ namespace VFXEditor.Formats.TextureFormat {
             }
         }
 
-        private static unsafe void CopyData( ScratchImage image, BinaryReader r ) {
-            fixed( byte* ptr = image.Pixels ) {
-                var span = new Span<byte>( ptr, image.Pixels.Length );
+        private static unsafe void CopyData( ReadOnlySpan<byte> bytes, BinaryReader r ) {
+            fixed( byte* ptr = bytes ) {
+                var span = new Span<byte>( ptr, bytes.Length );
                 var readBytes = r.Read( span );
-                if( readBytes < image.Pixels.Length )
-                    throw new Exception( $"Invalid data length {readBytes} < {image.Pixels.Length}." );
+                if( readBytes < bytes.Length )
+                    throw new Exception( $"Invalid data length {readBytes} < {bytes.Length}." );
             }
         }
 
