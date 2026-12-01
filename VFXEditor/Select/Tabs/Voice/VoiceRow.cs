@@ -12,6 +12,6 @@ namespace VfxEditor.Select.Tabs.Voice {
             Name = name;
         }
 
-        public string GetName() => Name;
+        public string GetName() => Loc.T( Name );
     }
 }

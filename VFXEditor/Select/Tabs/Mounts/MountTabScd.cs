@@ -8,8 +8,8 @@ namespace VfxEditor.Select.Tabs.Mounts {
 
         protected override void DrawSelected() {
             Dialog.DrawPaths( new Dictionary<string, string>() {
-                { "Mount", Selected.Sound },
-                { "Bgm", Selected.Bgm },
+                { Loc.T( "Mount" ), Selected.Sound },
+                { Loc.T( "Bgm" ), Selected.Bgm },
             }, Selected.Name, SelectResultType.GameMount );
         }
     }

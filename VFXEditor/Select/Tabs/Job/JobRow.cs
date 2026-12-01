@@ -10,6 +10,6 @@ namespace VfxEditor.Select.Tabs.Job {
             Id = id;
         }
 
-        public string GetName() => Name;
+        public string GetName() => Loc.T( Name );
     }
 }

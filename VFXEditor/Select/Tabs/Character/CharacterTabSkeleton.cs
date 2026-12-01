@@ -32,8 +32,8 @@ namespace VfxEditor.Select.Tabs.Character {
 
             if( !HairFace ) return;
 
-            loaded.FacePaths = GetPaths( item, item.Data.FaceOptions, "face", "Face", item.Data.FaceToIcon );
-            loaded.HairPaths = GetPaths( item, item.Data.HairOptions, "hair", "Hair", item.Data.HairToIcon );
+            loaded.FacePaths = GetPaths( item, item.Data.FaceOptions, "face", Loc.T( "Face" ), item.Data.FaceToIcon );
+            loaded.HairPaths = GetPaths( item, item.Data.HairOptions, "hair", Loc.T( "Hair" ), item.Data.HairToIcon );
         }
 
         // ===== DRAWING ======

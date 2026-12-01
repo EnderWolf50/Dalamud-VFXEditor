@@ -20,10 +20,10 @@ namespace VfxEditor.Select.Tabs.Actions {
 
         protected override void DrawSelected() {
             Dialog.DrawPaths( new Dictionary<string, string>() {
-                { "Start",  Selected.StartTmbPath },
-                { "End",  Selected.EndTmbPath },
-                { "Hit",  Selected.HitTmbPath },
-                { "Weapon",  Selected.WeaponTmbPath },
+                { Loc.T( "Start" ),  Selected.StartTmbPath },
+                { Loc.T( "End" ),  Selected.EndTmbPath },
+                { Loc.T( "Hit" ),  Selected.HitTmbPath },
+                { Loc.T( "Weapon" ),  Selected.WeaponTmbPath },
 
             }, Selected.Name, SelectResultType.GameAction );
         }

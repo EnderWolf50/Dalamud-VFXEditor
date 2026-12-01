@@ -44,8 +44,8 @@ namespace VfxEditor.Select.Tabs.Character {
                 var loop = item.GetLoopPap( i, "" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
                     poses.Add( Loc.F( "Pose {0}", i ), new Dictionary<string, string>() {
-                        { "Start", start },
-                        { "Loop", loop }
+                        { Loc.T( "Start" ), start },
+                        { Loc.T( "Loop" ), loop }
                     } );
                 }
             }
@@ -56,8 +56,8 @@ namespace VfxEditor.Select.Tabs.Character {
                 var loop = item.GetLoopPap( i, "j_" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
                     groundSitPoses.Add( Loc.F( "Ground Sit Pose {0}", i ), new Dictionary<string, string>() {
-                        { "Start", start },
-                        { "Loop", loop }
+                        { Loc.T( "Start" ), start },
+                        { Loc.T( "Loop" ), loop }
                     } );
                 }
             }
@@ -68,8 +68,8 @@ namespace VfxEditor.Select.Tabs.Character {
                 var loop = item.GetLoopPap( i, "s_" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
                     chairSitPoses.Add( Loc.F( "Chair Sit Pose {0}", i ), new Dictionary<string, string>() {
-                        { "Start", start },
-                        { "Loop", loop }
+                        { Loc.T( "Start" ), start },
+                        { Loc.T( "Loop" ), loop }
                     } );
                 }
             }
@@ -80,8 +80,8 @@ namespace VfxEditor.Select.Tabs.Character {
                 var loop = item.GetOrnamentLoopPap( i, "onm_" );
                 if( Dalamud.DataManager.FileExists( start ) && Dalamud.DataManager.FileExists( loop ) ) {
                     ornamentPoses.Add( Loc.F( "Fashion Accessory Pose {0}", i ), new Dictionary<string, string>() {
-                        { "Start", start },
-                        { "Loop", loop }
+                        { Loc.T( "Start" ), start },
+                        { Loc.T( "Loop" ), loop }
                     } );
                 }
             }
@@ -127,8 +127,8 @@ namespace VfxEditor.Select.Tabs.Character {
             }
             if( ImGui.BeginTabItem( Loc.T( "Ground Sit" ) ) ) {
                 Dialog.DrawPaths( new Dictionary<string, string>() {
-                    { "Ground Start", Loaded.GroundStart },
-                    { "Ground Sit Default", Loaded.Jmn },
+                    { Loc.T( "Ground Start" ), Loaded.GroundStart },
+                    { Loc.T( "Ground Sit Default" ), Loaded.Jmn },
                 }, Selected.Name, SelectResultType.GameCharacter );
 
                 ImGui.Separator();
@@ -138,8 +138,8 @@ namespace VfxEditor.Select.Tabs.Character {
             }
             if( ImGui.BeginTabItem( Loc.T( "Chair Sit" ) ) ) {
                 Dialog.DrawPaths( new Dictionary<string, string>() {
-                    { "Chair Start", Loaded.ChairStart },
-                    { "Chair Sit Default", Loaded.Sit },
+                    { Loc.T( "Chair Start" ), Loaded.ChairStart },
+                    { Loc.T( "Chair Sit Default" ), Loaded.Sit },
                 }, Selected.Name, SelectResultType.GameCharacter );
 
                 ImGui.Separator();

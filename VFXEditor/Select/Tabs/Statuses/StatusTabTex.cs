@@ -20,7 +20,7 @@ namespace VfxEditor.Select.Tabs.Statuses {
             var hd = Dalamud.TextureProvider.GetIconPath( new( Selected.Icon, hiRes: true ) );
 
             var paths = new Dictionary<string, string>() {
-                { "Icon", icon }
+                { Loc.T( "Icon" ), icon }
             };
             if( Dalamud.DataManager.FileExists( hd ) ) paths[Loc.T( "HD Icon" )] = hd;
 

@@ -21,11 +21,11 @@ namespace VfxEditor.Select.Tabs.Character {
 
         public override void LoadSelection( CharacterRow item, out SelectedMdl loaded ) {
             loaded = new() {
-                Faces = GetPart( "Face", CharacterPart.Face, item, item.Data.FaceOptions, item.Data.FaceToIcon ),
-                Bodies = GetPart( "Body", CharacterPart.Body, item, item.Data.BodyOptions ),
-                Hairs = GetPart( "Hair", CharacterPart.Hair, item, item.Data.HairOptions, item.Data.HairToIcon ),
-                Ears = GetPart( "Ear", CharacterPart.Ear, item, item.Data.EarOptions, item.Data.FeatureToIcon ),
-                Tails = GetPart( "Tail", CharacterPart.Tail, item, item.Data.TailOptions, item.Data.FeatureToIcon )
+                Faces = GetPart( Loc.T( "Face" ), CharacterPart.Face, item, item.Data.FaceOptions, item.Data.FaceToIcon ),
+                Bodies = GetPart( Loc.T( "Body" ), CharacterPart.Body, item, item.Data.BodyOptions ),
+                Hairs = GetPart( Loc.T( "Hair" ), CharacterPart.Hair, item, item.Data.HairOptions, item.Data.HairToIcon ),
+                Ears = GetPart( Loc.T( "Ear" ), CharacterPart.Ear, item, item.Data.EarOptions, item.Data.FeatureToIcon ),
+                Tails = GetPart( Loc.T( "Tail" ), CharacterPart.Tail, item, item.Data.TailOptions, item.Data.FeatureToIcon )
             };
         }
 

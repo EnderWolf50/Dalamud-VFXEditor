@@ -48,8 +48,8 @@ namespace VfxEditor.Select.Tabs.Actions {
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
 
             Dialog.DrawPaths( new Dictionary<string, string>() {
-                { "Cast", Selected.CastVfxPath },
-                { "Start", Selected.StartVfxPath }
+                { Loc.T( "Cast" ), Selected.CastVfxPath },
+                { Loc.T( "Start" ), Selected.StartVfxPath }
             }, string.IsNullOrEmpty( Loaded.OriginalPath ) ? [] : Loaded.Paths, Selected.Name, SelectResultType.GameAction );
         }
     }

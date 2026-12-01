@@ -14,10 +14,10 @@ namespace VfxEditor.Select {
         public void DrawBgmSituation( string name, BgmSituationStruct situation, SelectResultType resultType ) {
             if( situation.IsSituation ) {
                 DrawPaths( new Dictionary<string, string>() {
-                    { "Day", situation.DayPath },
-                    { "Night", situation.NightPath },
-                    { "Battle", situation.BattlePath },
-                    { "Daybreak", situation.DaybreakPath }
+                    { Loc.T( "Day" ), situation.DayPath },
+                    { Loc.T( "Night" ), situation.NightPath },
+                    { Loc.T( "Battle" ), situation.BattlePath },
+                    { Loc.T( "Daybreak" ), situation.DaybreakPath }
                 }, name, resultType );
             }
             else DrawPaths( situation.Path, name, resultType );
