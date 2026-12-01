@@ -167,7 +167,7 @@ namespace VfxEditor {
         [NonSerialized]
         public bool WriteLocationError = false;
 
-        public Configuration() : base( Loc.Label( "Settings" ), false, new( 300, 200 ), Plugin.WindowSystem ) { }
+        public Configuration() : base( "Settings", false, new( 300, 200 ), Plugin.WindowSystem ) { }
 
         public void Setup() {
             UpdateHideSettings();

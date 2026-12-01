@@ -11,7 +11,7 @@ e51da874ee	VFXEditor/Data/Configuration.cs	63	preserve	-	pluginConfigs
 14690ae155	VFXEditor/Data/Configuration.cs	64	preserve	-	VFXEditor			
 ccbb3fd81c	VFXEditor/Data/Configuration.cs	67	preserve	-				
 8e041ef752	VFXEditor/Data/Configuration.cs	165	internal-id	-	vfx/custom/			
-f1c3be892c	VFXEditor/Data/Configuration.cs	170	translate	P1	Settings		設定	kept decision 75; window title through Loc.Label, ID unchanged
+f1c3be892c	VFXEditor/Data/Configuration.cs	170	preserve	-	Settings			window title: Configuration is a Window that Dalamud serializes, so WindowName is saved to VFXEditor.json; a translated title would persist into English mode
 f0a006b934	VFXEditor/Data/Configuration.cs	178	log	-	Write location: {0}			
 df852efa52	VFXEditor/Data/Configuration.cs	258	internal-id	-	Settings			
 a830938ded	VFXEditor/Data/Configuration.cs	260	internal-id	-	Tabs			

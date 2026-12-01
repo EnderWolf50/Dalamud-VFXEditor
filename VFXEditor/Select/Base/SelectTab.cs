@@ -159,7 +159,7 @@ namespace VfxEditor.Select {
         protected virtual void DrawInner() {
             using var child = ImRaii.Child( "Child" );
 
-            ImGui.Text( Selected.GetName() );
+            ImGui.Text( Loc.T( Selected.GetName() ) );
             ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
             if( ISelectItemWithIcon.HasIcon( Selected, out var iconId ) ) DrawIcon( iconId );
             DrawSelected();
@@ -214,7 +214,7 @@ namespace VfxEditor.Select {
         protected override void DrawInner() {
             if( Loaded != null ) {
                 using var child = ImRaii.Child( "Child" );
-                ImGui.Text( Selected.GetName() );
+                ImGui.Text( Loc.T( Selected.GetName() ) );
                 ImGui.SetCursorPosY( ImGui.GetCursorPosY() + 5 );
                 if( ISelectItemWithIcon.HasIcon( Selected, out var iconId ) ) DrawIcon( iconId );
                 DrawSelected();
