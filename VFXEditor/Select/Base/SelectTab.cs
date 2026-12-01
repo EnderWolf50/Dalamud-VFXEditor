@@ -54,7 +54,7 @@ namespace VfxEditor.Select {
             }
         }
 
-        protected virtual bool CheckMatch( T item, string searchInput ) => SelectUiUtils.Matches( item.GetName(), searchInput );
+        protected virtual bool CheckMatch( T item, string searchInput ) => SelectUiUtils.Matches( item.GetName(), searchInput ) || ( this is not VfxEditor.Select.Penumbra.SelectPenumbraTab && SelectUiUtils.Matches( SelectDialog.DisplayLabel( item.GetName() ), searchInput ) );
 
         protected abstract void DrawSelected();
 
