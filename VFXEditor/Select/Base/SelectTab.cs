@@ -141,7 +141,7 @@ namespace VfxEditor.Select {
                         ImGui.SetCursorPos( endPos );
                     }
                     else {
-                        var shownName = SelectDialog.DisplayLabel( item.GetName() );
+                        var shownName = this is VfxEditor.Select.Penumbra.SelectPenumbraTab ? item.GetName() : SelectDialog.DisplayLabel( item.GetName() );
                         if( ImGui.Selectable( shownName == item.GetName() ? shownName : $"{shownName}###{item.GetName()}", Selected == item ) && Selected != item ) Select( item );
                     }
 
